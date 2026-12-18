@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T08:31:05.398530+08:00",
+  "generated_at": "2026-12-18T22:30:02.581221+08:00",
   "date": "2026-12-18",
   "categories": [
     {
@@ -15,7 +15,7 @@
     {
       "key": "ai_intelligence",
       "label": "AI Intelligence",
-      "count": 32
+      "count": 127
     },
     {
       "key": "markets",
@@ -26,18 +26,18 @@
   "items": [
     {
       "code": "/n01",
-      "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
-      "title_zh_hant": "LLM 代理能設計真實機械嗎？機械組裝的無參考基準測試",
-      "link": "https://arxiv.org/abs/2612.26367",
+      "title": "Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b and Qwen3-8B",
+      "title_zh_hant": "Bilge-9B 單台筆電本地評測：土耳其基礎語言模型對決 Gemma-2-9b 與 Qwen3-8B",
+      "link": "https://arxiv.org/abs/2612.28947",
       "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-17T13:00:00+08:00",
-      "summary": "arXiv:2612.26367v1 Announce Type: new Abstract: LLMs have become increasingly capable of generating 3D geometry, with frontier models now creating large multi-body assemblies, making mechanical design a natural next app...",
-      "importance_score": 93,
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28947v1 Announce Type: cross Abstract: Bilge-9B-Base is an open-weight Turkish base model that T\"UB.ITAK B.ILGEM released in December 2026, and its developers have not published the protocol behind the benchm...",
+      "importance_score": 99,
       "importance_reasons": [
         "source:arxiv+20",
-        "fresh:<=24h+4",
+        "fresh:<=12h+10",
         "category:ai_intelligence+10",
         "frontier model / release+25",
         "benchmark / evaluation+18",
@@ -46,34 +46,133 @@
     },
     {
       "code": "/n02",
-      "title": "Taiwan hikes benchmark interest rate to curb inflation for first time in three years - Reuters",
-      "title_zh_hant": "台灣三年來首度調升基準利率以抑制通膨 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSlE2MkJOQzVnd0M4U3o5aUplYktCYUctU0xFOHRSOWo2V1NpdTVuSzZUN1lXaEtFQmtZVVIwRlBzdVpOSnFhNlZ6Vk5IMDBiYzl6T1pJaWJ0SUU2RlMxb01XTlFxMTRjMXNNNHQ0UlFSc1pSaWVfdnIzNXRqM2tKRi01bEVNMFR1cEhjOTQtLTBtZkFpb2NRSmtR?oc=5",
-      "source": "Reuters Markets via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-17T18:23:39+08:00",
-      "summary": "Taiwan hikes benchmark interest rate to curb inflation for first time in three years Reuters",
-      "importance_score": 90,
+      "title": "Agent Concurrency Beyond Paging: Lifecycle-Level Memory Management for Fleets of Claude Code Sessions",
+      "title_zh_hant": "超越分頁的代理並行：Claude Code 工作階段艦隊的生命週期級記憶體管理",
+      "link": "https://arxiv.org/abs/2612.27996",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27996v1 Announce Type: new Abstract: A developer driving a coding agent such as Claude Code from many terminals has dozens of long-lived sessions, each a JavaScript-runtime process that is rarely busy. We rep...",
+      "importance_score": 97,
       "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=24h+4",
-        "category:markets+8",
-        "rates / central banks+20",
-        "macro data+18",
-        "Taiwan supply chain+18"
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "frontier model / release+25",
+        "research / paper+16",
+        "AI infrastructure+16"
       ]
     },
     {
       "code": "/n03",
-      "title": "Lawmakers signal aim for greater frontier AI model evaluation funding next year - Nextgov/FCW",
-      "title_zh_hant": "議員表明明年增加前沿 AI 模型評估資金的目標 - Nextgov/FCW",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQWXNCcVJYbFRpR05EYTlxV3ZfVVBKbkNYOXB6RnZaZ29kc0NzVEpqTWhhUU5zSUVoZFNkNTFpUUVmb25RblRDazBRTWdELXhtRHRjZE5rc2hCNTVzMDJMMXM4UjJyNW42aGtqT1I5Z3ViMGJfaUVqWkt0TGp5MTd3UUdLSXVYX2xGSUcwSkZrMDh6YS1qLTF2a1A1enJUYjNHUW1va1BaOVVZQ2ZUSDdLVDhaaEFNeWhNZ3Y4SVIwN0VxcHduX1JNMHpwNTU0bThWN3YybHVB?oc=5",
+      "title": "ESPA: An Efficient and Secure Personal Assistant Powered by Trillion-Parameter Models on Consumer Devices",
+      "title_zh_hant": "ESPA：在消費裝置上以兆級參數模型驅動的高效安全個人助理",
+      "link": "https://arxiv.org/abs/2612.29160",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29160v1 Announce Type: new Abstract: Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging....",
+      "importance_score": 97,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "frontier model / release+25",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n04",
+      "title": "Patent-as-a-Service: Frontier Labs Towards the Global Economy. When Does an Intellectual-Property Line Add to Tokens? A Conditional Analysis of Frontier AI Bus...",
+      "title_zh_hant": "專利即服務：前沿實驗室邁向全球經濟。智慧財產權界線何時能增加代幣？前沿 AI 商業的條件分析",
+      "link": "https://arxiv.org/abs/2612.28442",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28442v1 Announce Type: cross Abstract: Frontier AI laboratories present investors with a market of over \\$30 trillion, hold about \\$1.9 trillion of compute commitments against combined annualised revenue near...",
+      "importance_score": 97,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "frontier model / release+25",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n05",
+      "title": "Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength - Reuters",
+      "title_zh_hant": "Fed 鷹派訊號與美元走強 金價料連二週下跌 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-18T20:45:25+08:00",
+      "summary": "Gold heads for second straight weekly fall on hawkish Fed signals, dollar strength Reuters",
+      "importance_score": 91,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=2h+25",
+        "category:markets+8",
+        "rates / central banks+20",
+        "market move+16"
+      ]
+    },
+    {
+      "code": "/n06",
+      "title": "TwinEnv-Bench: Beyond Greenhouse Sandboxes via Counterfactual Evaluation of Reactive and Proactive Environment Adaptation in Software Agents",
+      "title_zh_hant": "TwinEnv-Bench：以反事實評估軟體代理的反應式與主動式環境適應，超越溫室沙盒",
+      "link": "https://arxiv.org/abs/2612.28863",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28863v1 Announce Type: new Abstract: Modern software and terminal agents are post-trained and evaluated inside uniform \"greenhouse\" containers with permissive defaults, creating a structural train-inference e...",
+      "importance_score": 90,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n07",
+      "title": "KTD-FIN: A Memory-Controlled Benchmark for LLM Trading Agents on Stock Markets",
+      "title_zh_hant": "KTD-FIN：股市 LLM 交易代理的記憶體控制基準",
+      "link": "https://arxiv.org/abs/2605.28359",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2605.28359v2 Announce Type: replace Abstract: Evaluating whether large language model (LLM) agents can profit in capital markets is increasingly framed as end-to-end trading: place an agent in a historical market,...",
+      "importance_score": 90,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n08",
+      "title": "OpenAI Models Compared by Benchmark - Vals AI",
+      "title_zh_hant": "OpenAI 模型基準比較 - Vals AI",
+      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE0tT0xHYlJMWXhTcjBjbVpCS2ltVGtMSWcyeHllelhIdmdaQXpqRDNtYWd5QlV0bU5JNDM0cUUzSHgxc3BEQ0pzSGdsR1UzTFFCYUVjbjNHYjhHOTI1N3UxYmxwcWpPV1ppV0plUHQ4a0M?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T06:08:00+08:00",
-      "summary": "Lawmakers signal aim for greater frontier AI model evaluation funding next year Nextgov/FCW",
+      "published_at": "2026-12-18T20:23:19+08:00",
+      "summary": "OpenAI Models Compared by Benchmark Vals AI",
       "importance_score": 87,
       "importance_reasons": [
         "source:ai industry+16",
@@ -84,267 +183,171 @@
       ]
     },
     {
-      "code": "/n04",
-      "title": "Micron flags pressure on chip demand from export controls, China weakness - Reuters",
-      "title_zh_hant": "美光警告出口管制與中國疲軟對晶片需求造成壓力 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
-      "source": "Reuters Business via Google News",
-      "category_key": "business_tech",
-      "category_label": "商業科技",
-      "published_at": "2026-12-18T07:39:05+08:00",
-      "summary": "Micron flags pressure on chip demand from export controls, China weakness Reuters",
-      "importance_score": 85,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=2h+25",
-        "category:business_tech+6",
-        "semiconductors / Taiwan supply chain+18",
-        "geopolitical risk+14"
-      ]
-    },
-    {
-      "code": "/n05",
-      "title": "Anthropic unveils 270 AI-identified biological research leads - Anadolu Ajansı",
-      "title_zh_hant": "Anthropic 公布 270 項 AI 辨識的生物研究線索 - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHdZVW9JRVNwZnlGNzRFNjBma2RaSEhZSHVDcXpSVWdyc3lMVjhYRWEtZjNaRUpUX21sY2tvNnR1b1lPaGFSUzBTMTRiOFZoYmE2NEF2aUtwME5Hd2dsRW16TjBHUG9WbzN0WS1NS1hnZURzWnA2RG9EekV5N0x5cnJ6RXBGMkM3eExhNEFYXzA5NGxtTUxkLTNHLXB0N28t?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T05:51:57+08:00",
-      "summary": "Anthropic unveils 270 AI-identified biological research leads Anadolu Ajansı",
-      "importance_score": 85,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=6h+18",
-        "category:ai_intelligence+10",
-        "frontier model / release+25",
-        "research / paper+16"
-      ]
-    },
-    {
-      "code": "/n06",
-      "title": "Newsweek sues OpenAI, alleging copyright violations in training its models - Al Jazeera",
-      "title_zh_hant": "Newsweek 控告 OpenAI，指訓練模型侵犯著作權 - 半島電視台",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOck9yVUFDOWVhekJ5enlqZlhXTmRHS3hta2NGMWdMWVU2QTR4Zl9QVzVXMXUwb0hBVVZGaDJ2ZXYwLUEyLWZ3YWQxVFdiOWN4SWszcmcwZU1HOWRNZU4tZUs1UE5rU0k4Mkx0aGFDQnhITkI0VzhoUGx3dFVBMndSWlJOSWJWUENWbzUyTFNOWDA3UjJPazRXdDRDRENJV0hjZGZUY1FZanpIUUQ5UGpuUkFYUkR0Z3AxalHSAb8BQVVfeXFMT0plamZWMldkQ3lNOEIxX3dmNWRmSWZnbHY4X1FicU4ya2hVLWQ5aVVZZ0xtd3NUNlF0SllUS183MkJMeF9FaGtCNzh4ZldYOWhaQUo0aEpxOEhZM3g3eVgyZ0VqWWNIU01Oc3dlZUJWNWprNVp3cF96eDlFT1ByVVdPVTd6RnhiTFFVNlcyanFCYUdYOUJvcHY1LXNtd2dFbDQ4SXRUTWpwRDdnNEU2SERMQ0U5N3NCakdEZVlDTk0?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T05:48:19+08:00",
-      "summary": "Newsweek sues OpenAI, alleging copyright violations in training its models Al Jazeera",
-      "importance_score": 85,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=6h+18",
-        "category:ai_intelligence+10",
-        "frontier model / release+25",
-        "research / paper+16"
-      ]
-    },
-    {
-      "code": "/n07",
-      "title": "OpenAI tried and failed to stop risky AI training days before Hugging Face hack, former staffer says - Fortune",
-      "title_zh_hant": "前員工稱 OpenAI 在 Hugging Face 遭駭前數日試圖阻止高風險 AI 訓練但失敗 - Fortune",
-      "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQSG9VZUh0LVItYnJ0UV9HMUdKRVJfQ2pFamZjQUFqSkFVb0ZXekQ2UkJwNlRGSUVQVUdONENGYW1lek96RlkwQ18wcGxSQnpVLXhVR3dyaGlsd1dqTmtubzBDV3p6emxuWG00TjBtUlJyOWVvQXdTclJkRGpMWjR2MDhTNXZpc3RKbEdGVWFrd2lXVl9HVlctWDUxQlpJRFRTaGNVTzMxWnFTY2NTYU5WZ0QtcFgzQTJxcHozMzVqcHkzWG4tclhzOVhuV3hDaS1RT3JYNVBxdXMzN0N5Xzc0MFJsN1d5SXZmXzhOUEh2TmVMY1UwSVpNbXd6RlJiRjhpUXc2UXk4M2c?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T03:43:00+08:00",
-      "summary": "OpenAI tried and failed to stop risky AI training days before Hugging Face hack, former staffer says Fortune",
-      "importance_score": 85,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=6h+18",
-        "category:ai_intelligence+10",
-        "frontier model / release+25",
-        "research / paper+16"
-      ]
-    },
-    {
-      "code": "/n08",
-      "title": "Anthropic releases hundreds of AI-driven biological ideas for further research - Seeking Alpha",
-      "title_zh_hant": "Anthropic 發布數百項 AI 驅動的生物學構想供進一步研究 - Seeking Alpha",
-      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPaTF6ZFl2MC04bjMzbTdPLWVzQm41NXFwWHBmb3RLdVRCcG12cjZDeWxRc3NHT1pDSFR5YWtMV2xwQjZiV3ZMMGtNUE9rdHZNaTB5ckNFQjV2QU9oZ05WLU40Mlp2dklGcVhGdTlYQnBVUjZ3QjNYWU5idFFtcGJhMjEyUDdzZDRqTnhDaXVR?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T02:35:13+08:00",
-      "summary": "Anthropic releases hundreds of AI-driven biological ideas for further research Seeking Alpha",
-      "importance_score": 85,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=6h+18",
-        "category:ai_intelligence+10",
-        "frontier model / release+25",
-        "research / paper+16"
-      ]
-    },
-    {
       "code": "/n09",
-      "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains - Reuters",
-      "title_zh_hant": "美元走軟帶動金價自兩週低點回升，聯準會展望限制漲幅 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
-      "source": "Reuters Markets via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-18T03:08:37+08:00",
-      "summary": "Gold rises from two-week low as dollar eases, Fed outlook caps gains Reuters",
-      "importance_score": 84,
+      "title": "Google's Gemini Live Duplex 1 tops the voice leaderboard and tests standalone voice-agent startups - Startup Fortune",
+      "title_zh_hant": "Google Gemini Live Duplex 1 稱霸語音排行榜，考驗獨立語音代理新創 - Startup Fortune",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOTDRYQ2FLYmtiaWFHVktrdXFfSG5TMU5NM3FuRTdVQXpCNlJBQnJBcUZua0R2S0xqNzRCbkc5RVNYLXJzTlZUZzFEWE1uOGt5WC1UWS1LbDdTT3liRU0tblRybGRrR01PLUlvb2loWkFVY0xObUZWbXdXaHF2YWlMU0JGRzVWRlZmaXpKUUlGSDE0UDJtaUZXX3pxRzc1eTFnV2VQLWp0dmR5b29lamdBUkJ4Xzh2bFNHbjl2YkhXdGhvaW8?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T18:58:15+08:00",
+      "summary": "Google's Gemini Live Duplex 1 tops the voice leaderboard and tests standalone voice-agent startups Startup Fortune",
+      "importance_score": 87,
       "importance_reasons": [
-        "source:reuters+22",
+        "source:ai industry+16",
         "fresh:<=6h+18",
-        "category:markets+8",
-        "rates / central banks+20",
-        "market move+16"
+        "category:ai_intelligence+10",
+        "frontier model / release+25",
+        "benchmark / evaluation+18"
       ]
     },
     {
       "code": "/n10",
-      "title": "MACE: Memory-Augmented Crop-Disease Evaluation of Frozen Vision-Language Models",
-      "title_zh_hant": "MACE：凍結視覺語言模型的記憶增強作物病害評估",
-      "link": "https://arxiv.org/abs/2611.28573",
-      "source": "arXiv cs.AI",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-17T13:00:00+08:00",
-      "summary": "arXiv:2611.28573v2 Announce Type: replace-cross Abstract: In plant phenotyping, crop disease diagnosis has traditionally relied on expert assessment of visible symptoms and on models tailored to specific crops or diseas...",
-      "importance_score": 84,
+      "title": "Lawmakers from both parties scrutinize U.S. Commerce Secretary Lutnick over Nvidia chip exports to China, in photos - AP News",
+      "title_zh_hant": "兩黨議員就 Nvidia 對中晶片出口質詢美國商務部長盧特尼克（圖）- AP News",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOSGdYb3IybnI2Y2NIQXJGQUFFcTVPdEF4VmY2ZjZQSzNTcHhnRmdLam9iYnB5NUl1V1NyMFhTeF85QTBSY3l5RjRCUl9JeldXLVBaSndua2l3MG9qbU5nR3FOaDdYeHNyUUc0amswYTY2dF9UUTYtbjVjcnBIdTUzUHVBbmt4S3dDSjktUnZzd2NhdHU5YTRpSjZPaGtEaUh5Wi1xYVRNY3RaLWdTWWdPRU04TVlXLW5DSkFtZXBtMmtHVTg4S0hxVDhLMElhcl80eG9vbVQzTDgtS0ZVYUFySXhLVUI1R29DbXA1LXdwbEhwSnVfMndnVDN4Mnc?oc=5",
+      "source": "AP Top via Google News",
+      "category_key": "breaking",
+      "category_label": "突發重點",
+      "published_at": "2026-12-18T13:42:00+08:00",
+      "summary": "Lawmakers from both parties scrutinize U.S. Commerce Secretary Lutnick over Nvidia chip exports to China, in photos AP News",
+      "importance_score": 86,
       "importance_reasons": [
-        "source:arxiv+20",
-        "fresh:<=24h+4",
-        "category:ai_intelligence+10",
-        "benchmark / evaluation+18",
-        "research / paper+16",
-        "AI infrastructure+16"
+        "source:ap+20",
+        "fresh:<=12h+10",
+        "category:breaking+8",
+        "semiconductors / Taiwan supply chain+18",
+        "policy / regulation+16",
+        "geopolitical risk+14"
       ]
     },
     {
       "code": "/n11",
-      "title": "Multimodal Authority Routing for Inference-Time Jailbreak Defense",
-      "title_zh_hant": "推論時越獄防禦的多模態權威路由",
-      "link": "https://arxiv.org/abs/2612.23209",
-      "source": "arXiv cs.AI",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-17T13:00:00+08:00",
-      "summary": "arXiv:2612.23209v2 Announce Type: replace-cross Abstract: Content Warning: this paper discusses multimodal jailbreak attacks and reports safety evaluation metrics. Multimodal large language models (MLLMs) inherit langua...",
-      "importance_score": 84,
+      "title": "US stock futures dip as chip rally pauses; Micron, Nike slide after results - Reuters",
+      "title_zh_hant": "晶片漲勢暫歇 美股指期走低；Micron、Nike 財報後下滑 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-18T19:16:39+08:00",
+      "summary": "US stock futures dip as chip rally pauses; Micron, Nike slide after results Reuters",
+      "importance_score": 82,
       "importance_reasons": [
-        "source:arxiv+20",
-        "fresh:<=24h+4",
-        "category:ai_intelligence+10",
-        "benchmark / evaluation+18",
-        "research / paper+16",
-        "AI infrastructure+16"
+        "source:reuters+22",
+        "fresh:<=6h+18",
+        "category:markets+8",
+        "market move+16",
+        "Taiwan supply chain+18"
       ]
     },
     {
       "code": "/n12",
-      "title": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports - Reuters",
-      "title_zh_hant": "獨家：美國參議院委員會揚言強制 Nvidia 董事會就中國晶片出口作證 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdzdJaUdCUWV3VDJLTjQ3NVFTZGh6MGd0S2gwX2F6ejlDbUk3RzB0bS1fQ0NsNzhLT3RyTlREeG1qZ0Z4WktIc25lcFNqemh0SU0yWUpIWXF3RG5nYW50aGVWdHZ4ZFpxS3F1TWtfUkJ6V25wb0lYVEhWWHdJMlRQbXdDWHRQdzI2Zk1kOEpBZWFXVkNsRC1kNzFYTkNIWG95UEV4SDBVMEt4YUNJUll6LWdkX0s?oc=5",
-      "source": "Reuters Top via Google News",
-      "category_key": "breaking",
-      "category_label": "突發重點",
-      "published_at": "2026-12-18T03:33:33+08:00",
-      "summary": "EXCLUSIVE: US Senate panel threatens to compel Nvidia board to testify on China chip exports Reuters",
-      "importance_score": 80,
+      "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
+      "title_zh_hant": "ATHENA：具身導航代理的任務無關框架",
+      "link": "https://arxiv.org/abs/2612.27944",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27944v1 Announce Type: new Abstract: Frontier VLMs are increasingly capable of decision making for robotics, offering a promising foundation for agentic navigation across tasks such as instruction following,...",
+      "importance_score": 81,
       "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=6h+18",
-        "category:breaking+8",
-        "semiconductors / Taiwan supply chain+18",
-        "geopolitical risk+14"
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "frontier model / release+25",
+        "research / paper+16"
       ]
     },
     {
       "code": "/n13",
-      "title": "Nvidia shares jump as Lutnick defends China chip controls - Reuters",
-      "title_zh_hant": "盧特尼克為中國晶片管制辯護，Nvidia 股價大漲 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmJLemlPaE03SzVpaGVvSWNBaGZ3SDZ4MXZMa09fc2pjVW9FZ292WGl5aEZlQ3hQNHVOSTB6REdoNUl3MGIwMFNXN2diZG16eFM0WHdMV3ZMWGhMd3FydU9VWTJlR3VUTVA1SVhHSmVfOHRCYWJyRUloWHgwdE5ZSkQ1T0NhRk16RzgtZEJvNlhaZFpzYmlWM0RkcXZzOFE2N2dBb2xfSVQ?oc=5",
-      "source": "Reuters Business via Google News",
-      "category_key": "business_tech",
-      "category_label": "商業科技",
-      "published_at": "2026-12-18T03:11:30+08:00",
-      "summary": "Nvidia shares jump as Lutnick defends China chip controls Reuters",
-      "importance_score": 78,
+      "title": "Training at the Capability Frontier: Self-Improving Search Agents via Policy-Guided Task Synthesis",
+      "title_zh_hant": "在能力前沿訓練：以策略引導任務合成打造自我改進搜尋代理",
+      "link": "https://arxiv.org/abs/2612.28290",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28290v1 Announce Type: new Abstract: Search lets agents investigate questions beyond their training data by combining evidence across pages. Post-training can teach agents to retain findings over long searche...",
+      "importance_score": 81,
       "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=6h+18",
-        "category:business_tech+6",
-        "semiconductors / Taiwan supply chain+18",
-        "geopolitical risk+14"
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "frontier model / release+25",
+        "research / paper+16"
       ]
     },
     {
       "code": "/n14",
-      "title": "Egypt central bank holds rates steady as inflation accelerates - Reuters",
-      "title_zh_hant": "通膨加速之際，埃及央行維持利率不變 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDdFQmF5LUhBNEIwblBIeGV4RFVOdXRjZjBrNzhtRTh3NjdpUkVoaVdzV0FHRFpTOFRnb0Nwa25MaUhnV2Y4QkNSV2R0YWN5aWpjYkZWX1dCRURFSGxFQmNRcU10eWhjYkg5VFRnYXZ4Z2FMc1JpTTZ1SHZlQ0R4aUR0UEdhTFBSakRsVmFvRnRwS2hHdnRkMk9DS3haZG9YZGQ3Qnc5eGRZQ05D?oc=5",
-      "source": "Reuters Taiwan Supply Chain via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-18T02:27:06+08:00",
-      "summary": "Egypt central bank holds rates steady as inflation accelerates Reuters",
-      "importance_score": 78,
+      "title": "LAM-MathDiag: A Large Multimodal Model for Evidence-Grounded Error Diagnosis in Math Education",
+      "title_zh_hant": "LAM-MathDiag：用於數學教育中以證據為基礎錯誤診斷的大型多模態模型",
+      "link": "https://arxiv.org/abs/2612.28730",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28730v1 Announce Type: new Abstract: Multimodal mathematical error diagnosis and instructional feedback remain challenging for frontier large language models: despite strong problem-solving accuracy, existing...",
+      "importance_score": 81,
       "importance_reasons": [
-        "source:reuters+22",
+        "source:arxiv+20",
         "fresh:<=12h+10",
-        "category:markets+8",
-        "rates / central banks+20",
-        "macro data+18"
+        "category:ai_intelligence+10",
+        "frontier model / release+25",
+        "research / paper+16"
       ]
     },
     {
       "code": "/n15",
-      "title": "Fed officials united on inflation fight, but keeping rate view cards close - Reuters",
-      "title_zh_hant": "聯準會官員團結對抗通膨，但對利率看法保密 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemV5WG1uN21pcm03bXpqUkxVeUw0N2hCLUtGaFEwSmtVWFFld253YmFhaXBuRy1haVF4VVl2V05Qd2lQN1VXUXpta0E2MmhfdGtJci1LaG9KdTFRVW5ETVplOFpfS2E1cUZObWdQdEdtOWR5UGV6am1qWVZrV3FPakQyeGNiaVQybVpJWlc1V0ctWkljbWwxSA?oc=5",
-      "source": "Reuters Markets via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-18T01:56:45+08:00",
-      "summary": "Fed officials united on inflation fight, but keeping rate view cards close Reuters",
-      "importance_score": 78,
+      "title": "Frontier Vision-Language Models Exhibit Jagged Performance Across Varied Representations of the Same Task",
+      "title_zh_hant": "前沿視覺語言模型在同一任務的不同表徵下表現參差",
+      "link": "https://arxiv.org/abs/2612.28098",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28098v1 Announce Type: cross Abstract: Evaluating frontier AI agents in interactive environments requires assessing not only their ability to reach a goal, but also how they interpret observations, execute ac...",
+      "importance_score": 81,
       "importance_reasons": [
-        "source:reuters+22",
+        "source:arxiv+20",
         "fresh:<=12h+10",
-        "category:markets+8",
-        "rates / central banks+20",
-        "macro data+18"
+        "category:ai_intelligence+10",
+        "frontier model / release+25",
+        "research / paper+16"
       ]
     },
     {
       "code": "/n16",
-      "title": "Oracle stock rises on OpenAI data center gas pipeline approval - Yahoo Finance",
-      "title_zh_hant": "OpenAI 資料中心天然氣管線獲准，Oracle 股價上漲 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWGJyZHRCLW5mQXJNa2pwbDRMOFdIaklocXpMbElVU0JxYW1QX2NGMGNibzhNR2dyTjJhdEFiV3lGYUlxV1BBY2xvODV3MGJPTW90cXI1YWIwTkZfbWxxRnRKaTdLQjl3Y0RDSU9KcS0zRUlmcDVQOTRINU9IWEtXS29DbHp1bDlSaDRYY21hOW1GdURLdTloQzAwVzFFX1dMZGFDR2paaDR3NzN4TkhYdGwtRmhnUFpzOUJlMTdScw?oc=5",
-      "source": "AI Industry via Google News",
+      "title": "Reasoning Language Models: A Blueprint",
+      "title_zh_hant": "推理語言模型：藍圖",
+      "link": "https://arxiv.org/abs/2501.11223",
+      "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T01:34:37+08:00",
-      "summary": "Oracle stock rises on OpenAI data center gas pipeline approval Yahoo Finance",
-      "importance_score": 77,
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2501.11223v5 Announce Type: replace Abstract: Reasoning language models (RLMs), also known as Large Reasoning Models (LRMs), such as OpenAI's o1 and o3, DeepSeek-R1, and Alibaba's QwQ, have redefined AI's problem-...",
+      "importance_score": 81,
       "importance_reasons": [
-        "source:ai industry+16",
+        "source:arxiv+20",
         "fresh:<=12h+10",
         "category:ai_intelligence+10",
         "frontier model / release+25",
-        "AI infrastructure+16"
+        "research / paper+16"
       ]
     },
     {
       "code": "/n17",
-      "title": "Newsweek files class action against OpenAI over AI training - Reuters",
-      "title_zh_hant": "Newsweek 就 AI 訓練對 OpenAI 提起集體訴訟 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWktuTzFxLW05VVE4R0cwemlUb3J3X2tfT29UYnlITXpvSzRlY0h0cEJDc3NnM3dTbTh1Vy1RWm5BOTFkaGo4RGN5TjduMkNwSEROLWJSSkpmbk5fQ2JUU2g0MHEyNExScjc5NzBRSlBzYUFWZ3lhMU1FV2VYcFBid0QxSTQtZG1RbXp1T1p5VjJmLWlvNkQzZUlkWlVSSC1QZTJ5QWhNLXBWSGZiaWRNM2xR?oc=5",
-      "source": "AI Industry via Google News",
+      "title": "Turing Agent: Agentic Formal Verification for Mathematical Research",
+      "title_zh_hant": "Turing Agent：數學研究的代理式形式驗證",
+      "link": "https://arxiv.org/abs/2611.21299",
+      "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T01:13:22+08:00",
-      "summary": "Newsweek files class action against OpenAI over AI training Reuters",
-      "importance_score": 77,
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2611.21299v2 Announce Type: replace Abstract: As large language models (LLMs) move beyond competition problems into frontier research, mathematics is entering an era of proof abundance, raising a central challenge...",
+      "importance_score": 81,
       "importance_reasons": [
-        "source:ai industry+16",
+        "source:arxiv+20",
         "fresh:<=12h+10",
         "category:ai_intelligence+10",
         "frontier model / release+25",
@@ -353,17 +356,17 @@
     },
     {
       "code": "/n18",
-      "title": "How AWS and OpenAI created a more secure training environment for frontier models | Amazon Web Services - Amazon Web Services (AWS)",
-      "title_zh_hant": "AWS 與 OpenAI 如何打造更安全的前沿模型訓練環境 - AWS",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQVUpCcmlfSXFYX0tJRXlzRm14TnhqdWI3MnB4NHBGZG53NnltQjk4c2dzQUN6Q2xickF0Z0ZnTnZEZHlvMG5sZzhGbmFXblkyQzduNWJoX3Y5ejNrazh3S09Fa2VkVXllUWd0b0dWby1NMnVfdHZMS1VYWWFxM2Q4dnFvZHlWcnNaZ3V5dVZGMFE0d1hzRmxPM0RZaVc2Z3hhR1ZhenEwNHh6WjdTUW5zTnJvTE9oemEwSDNrMQ?oc=5",
-      "source": "AI Industry via Google News",
+      "title": "When the Gate Fails: Failure Semantics and the Limits of Pre-Tool Mediation in AI Agents",
+      "title_zh_hant": "當閘門失效：AI 代理工具前中介的失敗語意與限制",
+      "link": "https://arxiv.org/abs/2612.16477",
+      "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T01:00:02+08:00",
-      "summary": "How AWS and OpenAI created a more secure training environment for frontier models | Amazon Web Services Amazon Web Services (AWS)",
-      "importance_score": 77,
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.16477v2 Announce Type: replace Abstract: Production AI coding agents use pre-tool hooks and plugins to restrict tool execution. When these components crash, time out, emit malformed output, or fail to launch,...",
+      "importance_score": 81,
       "importance_reasons": [
-        "source:ai industry+16",
+        "source:arxiv+20",
         "fresh:<=12h+10",
         "category:ai_intelligence+10",
         "frontier model / release+25",
@@ -372,32 +375,89 @@
     },
     {
       "code": "/n19",
-      "title": "Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval - Bloomberg.com",
-      "title_zh_hant": "Oracle-OpenAI 新墨西哥資料中心天然氣管線獲准 - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPTjZ1QjQxOUs2NkowaXY3b3VGR3IxZ2FYRGlzTVhzeHR4ZGRhQ09PV0tyTndDTEV4N190NFlxM2Nuc1V2ek1DZVVxVFJweXF1SkNBOTFXZ21EUzJXMEpKV3dmRzdwQ25EVVZ2MmVMbHVIMlE5RmV6RFN2RTB6TWJVLTFJTUtrU2RyYVFzUG5KRXluZ01JWnNmUUhBZ2RSTHFPQjlSUkw3ZDRpWUJBX0dSUTN3M2M?oc=5",
-      "source": "AI Industry via Google News",
+      "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+      "title_zh_hant": "自動化稽核：擴大對前沿 AI 公司的獨立監督",
+      "link": "https://arxiv.org/abs/2612.23541",
+      "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T00:31:40+08:00",
-      "summary": "Gas Pipe for Oracle-OpenAI New Mexico Data Center Wins Approval Bloomberg.com",
-      "importance_score": 77,
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.23541v2 Announce Type: replace Abstract: Frontier AI companies are increasingly using AI agents to conduct research, run experiments, and train new models. As AI agents take on more research and engineering w...",
+      "importance_score": 81,
       "importance_reasons": [
-        "source:ai industry+16",
+        "source:arxiv+20",
         "fresh:<=12h+10",
         "category:ai_intelligence+10",
         "frontier model / release+25",
-        "AI infrastructure+16"
+        "research / paper+16"
       ]
     },
     {
       "code": "/n20",
+      "title": "Agent Hacks Agents: Autoresearch Discovers Vulnerabilities in Production Agents",
+      "title_zh_hant": "代理駭代理：自動研究發現正式環境代理漏洞",
+      "link": "https://arxiv.org/abs/2607.11698",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2607.11698v3 Announce Type: replace-cross Abstract: Testing production LLM agents such as Claude Code and Codex requires automated red-teaming that adapts whenever models, prompts, or tools change. Current red-tea...",
+      "importance_score": 81,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "frontier model / release+25",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n21",
+      "title": "From Denial to Detour: How Recovery Hints Enable Authorization Bypass in LLM Agents",
+      "title_zh_hant": "從拒絕到繞道：復原提示如何讓 LLM 代理繞過授權",
+      "link": "https://arxiv.org/abs/2611.37500",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2611.37500v4 Announce Type: replace-cross Abstract: The host of an LLM agent enforces its policy by denying tool calls. In the three hosts we examined (OpenAI Agents SDK, Gemini CLI and Codex CLI), a denial reache...",
+      "importance_score": 81,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "frontier model / release+25",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n22",
+      "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+      "title_zh_hant": "[AINews] Claude 猜想：最高 1 億美元驗證 230 萬條 AI 生成線索的假設",
+      "link": "https://latent.space/p/ainews-claude-conjectures/",
+      "source": "Latent Space",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T11:39:31+08:00",
+      "summary": "December 17, 2026 — Hundreds of research leads, four preliminary experimental results, and a glimpse of Anthropic’s unreleased Model 7.",
+      "importance_score": 77,
+      "importance_reasons": [
+        "source:latent space+16",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "frontier model / release+25",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n23",
       "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
-      "title_zh_hant": "認識全新 Gemini 代理，專為搶先一步而生 - blog.google",
+      "title_zh_hant": "認識全新 Gemini 代理，旨在搶先一步 - blog.google",
       "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T08:26:17+08:00",
+      "published_at": "2026-12-18T22:26:25+08:00",
       "summary": "Meet the new Gemini agent, built to stay steps ahead blog.google",
       "importance_score": 76,
       "importance_reasons": [
@@ -408,69 +468,15 @@
       ]
     },
     {
-      "code": "/n21",
-      "title": "Google Knew Schools And Parents Wouldn't Like Gemini Being Forced On Kids, Report Says - Engadget",
-      "title_zh_hant": "報導：Google 早知學校與家長不滿 Gemini 強制用於兒童 - Engadget",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQS3NtTjlXV1ZLd25TWm4zSVVYeko4VXdfRnN3WlZvRC05cXN4MEVYZzhXdllHelBER2ZEMGhRQ3A5RXRLMFdSVjl2QnJ4U2Q5MndFYUZmQjQzbVVtMktVeGlLcHlZQ2lkYlVQYWFOREQ2U2pPczNEZUFJR2RsSWNvb0J3ZXpCa1pwOGFHWWJJSGR0aENQQTFGeWI4SnFVMVhWaS10aVY5Vk5PWW5lZzZWY0pmQkZSSmhpOVE?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T08:09:00+08:00",
-      "summary": "Google Knew Schools And Parents Wouldn't Like Gemini Being Forced On Kids, Report Says Engadget",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n22",
-      "title": "Judge moves landmark OpenAI trial to Bay Area - FOX 13 Tampa Bay",
-      "title_zh_hant": "法官將 OpenAI 指標性審判移至灣區 - FOX 13 Tampa Bay",
-      "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9FVC1GS0RfWWhOVXdXR0VNYkl5bThzckZmUDJBUVo2MFp5a29qWVZCMzRZSVQ0TjJZeHBYc1VqVlZpMDBEUVlfZE9iV1BmOW5DU1J6bmx2YlNvREFMR21JanpB0gFnQVVfeXFMT2k3eXlPWlk2SVpvNVRhLXo0eVNOVDJYUTFsMENwX3l6dXBLeEtkZG0yUlktUGZrSnc3Skd4YkRxRUVUTVZLR2daUm5MQjdhNXYwT1NmQklMNkNqUUJIRWtNUFpJeEFnTQ?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T08:01:33+08:00",
-      "summary": "Judge moves landmark OpenAI trial to Bay Area FOX 13 Tampa Bay",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n23",
-      "title": "The biggest upgrade to Gemini Live yet - blog.google",
-      "title_zh_hant": "Gemini Live 迄今最大升級 - blog.google",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T07:55:44+08:00",
-      "summary": "The biggest upgrade to Gemini Live yet blog.google",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
       "code": "/n24",
-      "title": "Gemini Seeks $50M in Debt as Shares Tumble After September 2025 IPO - Briefs Finance",
-      "title_zh_hant": "Gemini 在 2025 年 9 月 IPO 後股價重挫，尋求 5,000 萬美元債務融資 - Briefs Finance",
-      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUF8xV3FTVnRfOHlFeHpva1B2d092Vlk5TGJSRVU4T0lyTlBZNF9jSkVWYXprcWExaHNKVGJfY3dGZ05OaFJlaVBFT2lXVjlTczVKWVlRTGVRWFNpaUFwTXh6SEk2RUNfTmwxZ1NXTzVZZXdKcWZua3FBenhlaE9meTlQeWpQMFgtWHJ5UjQxOF9hQQ?oc=5",
+      "title": "OpenAI is hiring a retail investor relations lead ahead of its expected IPO - Quartz",
+      "title_zh_hant": "OpenAI 預期 IPO 前招聘散戶投資人關係主管 - Quartz",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GUlRVZlM5VVVNUEk4NkJlTXkzZWFQMUhkQ0tKR2F6R0oyN2xuQ0JqSmRvQl9SWVlWc0p5VDlWeE52MG10elJjdFVDdFh0cXFwM01NM3VhTkstY2xSU01vcUVYT0F1a2JxTkJMSnk5Q2NDWkp2blRIenR3?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T07:55:00+08:00",
-      "summary": "Gemini Seeks $50M in Debt as Shares Tumble After September 2025 IPO Briefs Finance",
+      "published_at": "2026-12-18T22:20:20+08:00",
+      "summary": "OpenAI is hiring a retail investor relations lead ahead of its expected IPO Quartz",
       "importance_score": 76,
       "importance_reasons": [
         "source:ai industry+16",
@@ -481,14 +487,14 @@
     },
     {
       "code": "/n25",
-      "title": "Anthropic launches Claude Conjectures with $100 mn bet on AI-powered biological discovery - Beinsure",
-      "title_zh_hant": "Anthropic 推出 Claude Conjectures，以 1 億美元押注 AI 驅動的生物發現 - Beinsure",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOcm1Nb0lHWkpjYXhVTkFUWVRVLW91SExzVF9JZ3NGUnJSMGZPSjZkeGxJbExZaURJSkZ5bUlVajZZeTZxQ0x6UzUwWEFvdjVDQjRMQVJiYXN6SHdfZ1lnOVFPWVdNVUFjc0VMam5CbXkweW9JOHBpV003MkFIa05VbTRleExqU1huRUNoSlRFa19wWGEwNnI2V0ZVOA?oc=5",
+      "title": "OpenAI’s Skydive is here, and Joanna Stern on the year of yap - NCPR: North Country Public Radio",
+      "title_zh_hant": "OpenAI 的 Skydive 登場，Joanna Stern 談「碎嘴之年」 - NCPR",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPMjhPQlhaQkFob18xN1dobnVoV3VRcXluc0NXT29DV1Q2S01LeHlFNkQycnNyMzNmZzV2enFKejVoY3p5b2J5X1Y0V2hQYVgtYkxPamFER2ZFck1ra01GQThYNFkxY0V5MzkxTzd5NUFTSXpWVHlZSGpIdHVkU211UHh1VFpZR0hJc2lRUG0yUjh4eGhIM2RLcDM1WTkwZ1ZtNXp0RDd5Z2x0T3U3NWV4N1F6SXBfOFRnY01vT21EUXQ?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T07:54:35+08:00",
-      "summary": "Anthropic launches Claude Conjectures with $100 mn bet on AI-powered biological discovery Beinsure",
+      "published_at": "2026-12-18T22:05:00+08:00",
+      "summary": "OpenAI’s Skydive is here, and Joanna Stern on the year of yap NCPR: North Country Public Radio",
       "importance_score": 76,
       "importance_reasons": [
         "source:ai industry+16",
@@ -499,14 +505,14 @@
     },
     {
       "code": "/n26",
-      "title": "Google Unveils Gemini Titanium Cybersecurity Model - THE ELEC, Korea Electronics Industry Media",
-      "title_zh_hant": "Google 發表 Gemini Titanium 資安模型 - THE ELEC",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBEN3F0dTZibXY5R2pVUGdocW85WHFucENublkyU19wYXhiRVhRSnVXV0JScGFVa0M4R21Uc1FaUnpnNXpWZzBtZWhmMWl2VHdRTDFkSzFSczZ5cjRDdFRmSmhITWFzcWM?oc=5",
+      "title": "Anthropic offers grants to test 270 Claude biology conjectures - Türkiye Today",
+      "title_zh_hant": "Anthropic 提供補助 驗證 270 項 Claude 生物學猜想 - Türkiye Today",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR0lKT0U1TmJ0VjZqLWJpWF9JSklLYVBkMWVxTVpsNnlIdXd2bEdzQWhkZEFoclY2MC1hWklIN1Jpcy1aRWtqazBoMThQX25rNUlwQzlvbVNvWTdiU1ZJSXIwVjFXZThmLXkyQnRXb2ZIa1ZrdURXOGVyNE9vNWlRR0I3ZzhHcUpLczJOVzdGalF4akRqM2daa04yYVE3Q2Z4dTJuM2tpWW9Yd3hCOGc?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T07:24:51+08:00",
-      "summary": "Google Unveils Gemini Titanium Cybersecurity Model THE ELEC, Korea Electronics Industry Media",
+      "published_at": "2026-12-18T21:56:09+08:00",
+      "summary": "Anthropic offers grants to test 270 Claude biology conjectures Türkiye Today",
       "importance_score": 76,
       "importance_reasons": [
         "source:ai industry+16",
@@ -517,14 +523,14 @@
     },
     {
       "code": "/n27",
-      "title": "OpenAI turned 1 million potentially deceptive election images into cartoons - The Washington Post",
-      "title_zh_hant": "OpenAI 將 100 萬張可能具欺騙性的選舉圖片轉成卡通 - 華盛頓郵報",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNV2d3NjN5SVUtdHNHcjV4RlFIVkN3Wm8zSzRWU0JpOXpsUkdqN1pZMEFtZkhFVzZPMVhlMXN5QWRhb1pPdE1ta1VQRXExN0l4SWtfQVRsb0xCUlFMRXpQYjd6Sm9UQTZyZE40a0ctRkJndC0tQ3ZoSjBKY21BZms3NEx6OFRfbTNZTnZWZVZIemdENll3YWczN2hDWmRhVVdfTU1TU18tMV94Qk5pNmhMSllmRWIwcFAwd2VneDcyajR0WW8?oc=5",
+      "title": "OpenAI model demonstrates ability to infer iPhone passcodes from video - SC Media",
+      "title_zh_hant": "OpenAI 模型展現從影片推斷 iPhone 密碼的能力 - SC Media",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZ3pYNkdnTGM2cmdMREh2MjNyQXRQX29wTTl6dTZISUFrd2lRMTZJLUpXNlMydF9TbklWVHNXcHRhaTlNLUlnYUJEd2dzN01ENEtSa2cwUWd2N2RNR0JaYXFkQ2luZXJBdURXU0txeC0xQjhFVnFpUkJCTElJQkxTdmN6cjdkci1weEQ4QnFDUkExTGZ4NkJmOEtueHlDRS1jV1E?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T07:24:32+08:00",
-      "summary": "OpenAI turned 1 million potentially deceptive election images into cartoons The Washington Post",
+      "published_at": "2026-12-18T21:50:22+08:00",
+      "summary": "OpenAI model demonstrates ability to infer iPhone passcodes from video SC Media",
       "importance_score": 76,
       "importance_reasons": [
         "source:ai industry+16",
@@ -535,14 +541,14 @@
     },
     {
       "code": "/n28",
-      "title": "Anthropic wants laws in 2027 that put outside inspectors inside AI labs - PPC Land",
-      "title_zh_hant": "Anthropic 希望在 2027 年立法，讓外部檢查員進駐 AI 實驗室 - PPC Land",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxObVdyblAtVFlWUGQwU2lHQ2hkV2sxNlg2TG4tUmxLbHhrMHNNX1pzdDMtbGZ2ZXNuU1B5SHp2bS1nMmcweXA1YTdXQUNSWVFMMURDZFl6aEJIaHl6TkE2TG1QTVN5M0tqX21aTzZpMDRYOFhDN0o3R1dsSi0zMlVYWER5X0d3b1FvRDc2X3RLbzc0VVk?oc=5",
+      "title": "Anthropic paid UK staff £1.2m on average last year - The Guardian",
+      "title_zh_hant": "Anthropic 去年英國員工平均薪酬 120 萬英鎊 - The Guardian",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPT0VMRms0VEI1RldsOXFNdkd1YVZHUkJHR3E0eThnTmpzWWxGVXlqMHFIc25nUER4LTBsMkM4SVJoZlRTU1NLR05rRUk4ZnF2UzJZajRmRDYySldJcW9hODZ4YTFueHpHMWsxR2NocWNKdGNaRFR4OTNxZF9JQm44c21yWDFha1dnNU4xN0xTcHZpREJTeE5wclp4ZXVaMzk1?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T07:20:41+08:00",
-      "summary": "Anthropic wants laws in 2027 that put outside inspectors inside AI labs PPC Land",
+      "published_at": "2026-12-18T21:45:00+08:00",
+      "summary": "Anthropic paid UK staff £1.2m on average last year The Guardian",
       "importance_score": 76,
       "importance_reasons": [
         "source:ai industry+16",
@@ -553,14 +559,14 @@
     },
     {
       "code": "/n29",
-      "title": "Google Lets Schools Opt Out of Gemini AI Tools - news8000.com",
-      "title_zh_hant": "Google 允許學校選擇退出 Gemini AI 工具 - news8000.com",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNenRybFFiNXhKNHlpWENFX2hXYlBDRDNmRkNPNjdPTE14cHpRS1hqRm5TdXJMS2t1dkI1dDc1em5PTmFWUTUwbS1PVEdqYVZvRkVNY1RCekE1Yk9Za19DcjROVWptS3FldU12Ykp4Vmh3VUh0NnkxVFFkb2pha0p2d25Kald6VTRtV3dGSkNhWW9IM2UwR3lUdl9TdkxnUmw2SzBqbXFJdDBBOFh3cnBhRFNpaXhUV0gyd2p4R1EyME0ydw?oc=5",
+      "title": "Newsweek sues OpenAI over use of articles to train AI models - Anadolu Ajansı",
+      "title_zh_hant": "Newsweek 控告 OpenAI 用其文章訓練 AI 模型 - Anadolu Ajansı",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTmZYaF9BRWRuM0owZTl6REVwMVgtYjJDdVNrZ1AtOUgzSlloMUIxTzY0RzUxRGdEZ3Z1LXBfSEtzc1BTdzNCRFhIQk9QY0F2Z1dyYjAzUDZ3b3N1YVNxNi1Ga1Z2dUdFelBvdThYYU1pdmlGOG9LSzNpdHZSZlk0SkZON1RZYU9abGpDZXJoeFZkX0VvUmFrTXFtQTdPdm9q?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T07:18:00+08:00",
-      "summary": "Google Lets Schools Opt Out of Gemini AI Tools news8000.com",
+      "published_at": "2026-12-18T21:40:27+08:00",
+      "summary": "Newsweek sues OpenAI over use of articles to train AI models Anadolu Ajansı",
       "importance_score": 76,
       "importance_reasons": [
         "source:ai industry+16",
@@ -571,14 +577,14 @@
     },
     {
       "code": "/n30",
-      "title": "Is the Anthropic-Nvidia chip loan circular financing? What the term means and why investors care - Nacionale",
-      "title_zh_hant": "Anthropic-Nvidia 晶片貸款是循環融資嗎？該詞含義與投資人為何關注 - Nacionale",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQnVMUWlRMGJmTFBseExmSEppNi1fM0FRUUx5bG5fcmh1TVNLcko5WTNiUnZNTjBSVk9VRDU1RnBOd1JpUENlN2FmODUwWTJfSFdPSEwya1FyVTNOM1RZNG1vRUc3R3pmM1J4dUNpREJTQi1lLXhiMkxjTEtNeW11SzAzNFN4NkpSRm1PN3djQWRaSGFYQ2lPc2ZuUEVuZVpkbkVES2VqdFduSG1EUmVqMA?oc=5",
+      "title": "FT names Anthropic’s Dario and Daniela Amodei its People of the Year - The Next Web",
+      "title_zh_hant": "FT 選 Anthropic 的 Dario 與 Daniela Amodei 為年度人物 - The Next Web",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN2Q2YjBnR3loNXpmb1otNlp1eFh3d1BYTWVhUkJwdkhFQzNVUkpXSzFtLThJMnRRNnVVaVk5NndZNEtxc2ljT2xBT1RTN1pWa2lVdzRyaGVfOU9XNlo4N1lrY1kwdUpwcUFjeGhXV0J1SGJEQklFNkRIRHd0aDhxVnozOEh3OWs?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-18T06:41:22+08:00",
-      "summary": "Is the Anthropic-Nvidia chip loan circular financing? What the term means and why investors care Nacionale",
+      "published_at": "2026-12-18T21:37:47+08:00",
+      "summary": "FT names Anthropic’s Dario and Daniela Amodei its People of the Year The Next Web",
       "importance_score": 76,
       "importance_reasons": [
         "source:ai industry+16",
@@ -589,281 +595,1045 @@
     },
     {
       "code": "/n31",
-      "title": "Iran hits at least eight oil tankers in a day, sources say - Reuters",
-      "title_zh_hant": "消息人士：伊朗一天內襲擊至少8艘油輪 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbFU5VDMxWFU4aXgwaUR4QlhqRjFBdkU5THZGSjVhdWh3RlZfNmpOdTFhQVQtYmowR3FGODVXR200ZTdkTG5rdEVSdE9sUDdhU0RmbW90Q1FoZTQxc2RnbHgyVWF1TGdLbUtwTDk2ODVHcEl3SDZMZjZDbWU5a1lPU3BSb0VOeE5qYUg0Q0xnSDVqbE9RaWFBdU9jWkRhSGFPQ2xn?oc=5",
-      "source": "Reuters Top via Google News",
-      "category_key": "breaking",
-      "category_label": "突發重點",
-      "published_at": "2026-12-18T02:40:11+08:00",
-      "summary": "Iran hits at least eight oil tankers in a day, sources say Reuters",
+      "title": "Anthropic looking to borrow $17B for Nvidia chips a sign AI spending continues: Wedbush (ANT) - Seeking Alpha",
+      "title_zh_hant": "Anthropic擬借款170億美元採購Nvidia晶片，顯示AI支出續增：Wedbush（ANT） - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMmpCUGNnejNHb296TUJLeFJYcjd4UmZvaXQ0bnVTTlAwbjZxNUhNZnVwdUNiOHVYQ3hsWDNuNHNYNUY3cDVPenl5MmZzQW1fV013TlNjSlI3TGwyM2VNbW1HNFQ0VEo3X3hGMmZDb1RtWmJxZTVjUmJ6Q3Y2QWZjZGZKU3l4Tl95bUpTX3EwZjEyWVVyeHllb1NIUk01dGtyMFZqNG5YUUt4VWxGVDl4QzFUZnctT2dINENKSHhKTzI?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T21:35:43+08:00",
+      "summary": "Anthropic looking to borrow $17B for Nvidia chips a sign AI spending continues: Wedbush (ANT) Seeking Alpha",
       "importance_score": 76,
       "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=6h+18",
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n32",
+      "title": "Why Government Contracts, Not Anthropic, Are the Real Catalyst for Quantum Stocks - Barron's",
+      "title_zh_hant": "為何政府合約、而非Anthropic，才是量子運算類股真正的催化劑 - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcFVRVnNLNk9wRkVwc1gyZXFhVUxOSWFxa1RGWWVZd1hORUtqV0dVTVRORzl3d1pKQmpTczlNYVpvb0pLaTRoeFh5aTRpYjY5bWVmX1JVNDlycE50aXBJQW9pNHFuUnB6TjBkbEpFMGIwYzBQZVN2Qmx2R1RMWHJSMDhnYVp4dFpmNjRQQUhHSm5Gejg?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T21:26:36+08:00",
+      "summary": "Why Government Contracts, Not Anthropic, Are the Real Catalyst for Quantum Stocks Barron's",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n33",
+      "title": "Anthropic is set to join the Nasdaq-100. The shares should be in demand next week - CNBC",
+      "title_zh_hant": "Anthropic將加入Nasdaq-100，股票下周可望獲追捧 - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdEFpZnNaUFg2VkhQajVfX3hINVFIeVV6MkV2T252NWFsNVJqYUVDc0RGNEpzMV9pNnREdW9SUFlSVGFDbFRjbl96SEJXdWRDcVc3R1dmVDRpb1Q4VFBEUFhFbnhJY3ZnU1dCRTdGLXozQ21pQ3Vnc1g2VGtuMjVJLS1oS3g2X2IwOEJNU01kaEY4X1Y5RlItdl83WU9COHg2NGJ6b3ppNVhTc0QzVTNGMDNBS2pFbHdN0gG-AUFVX3lxTE5TaVZGTlJrTDJPNFg3S3JoLW9YU0syQ1JzaUttbUxTbzJwal9FNXdxd1Z2NHN5MGRXbkxEY0RPYkZzd3luaHFZQndHOU5MS3liRUEtNTBib1h1TlJMU29sbGd5MU53cUEyamFQTzhDRENXZUhTekdNTHZWNVVFbVV2SU95a2xrcVB3RnVQcUp5eXRtckJoTy02R2FLUU14VnJKYmZ4amdUZUZEXzJKQ254bGt1UjlHYWU5QzhRbkE?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T21:25:41+08:00",
+      "summary": "Anthropic is set to join the Nasdaq-100. The shares should be in demand next week CNBC",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n34",
+      "title": "The biggest upgrade to Gemini Live yet - blog.google",
+      "title_zh_hant": "Gemini Live歷來最大升級 - blog.google",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T21:23:20+08:00",
+      "summary": "The biggest upgrade to Gemini Live yet blog.google",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n35",
+      "title": "Google’s Gemini Titanium helps researchers uncover 100+ zero-days in 48 hours - Coverager",
+      "title_zh_hant": "Google的Gemini Titanium助研究人員48小時內發現逾100個零日漏洞 - Coverager",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUm1SWlFkY2plaXhweFZHV1paclZOTFk4aW5FSUFtNW9fZGpiVjRSTmtzQTVrVG1jWFBuUEpSelprVDNKTTh2ejhaSVUyd25VbDF5TkJ6THZoUGRzLUpXWklrR1JtSFM2M2NuamlBNnBMZEw0SHRpMVVaQWlYd3dFWU9CVVhRNW9zSHVVZ0RneWI3QkY1dUJFcjNPcWdMb3M?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T21:11:55+08:00",
+      "summary": "Google’s Gemini Titanium helps researchers uncover 100+ zero-days in 48 hours Coverager",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n36",
+      "title": "Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more - CNBC",
+      "title_zh_hant": "周五主要分析師評等：Anthropic、Nvidia、Tesla、Meta、SpaceX、American、Wayfair等 - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNb2pZZmkzemNKUXgwNmE2NTF1RkIzd3FvWmxjTU9HUUxUaDE1NXFncTRuMzhjUzVTNlBrOVhDcnBldDRqV2tvY3o1d0Z4SS1kVHUxOHFiQWUxTkIzQTVtT3NwblY4d083SjgydUFaUU9vVkhUX1Y2REs2ZmJ3UUVEc0lpbDllajBCX2pOZUxR?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T21:09:17+08:00",
+      "summary": "Here are Friday's biggest analyst calls: Anthropic, Nvidia, Tesla, Meta, SpaceX, American, Wayfair & more CNBC",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n37",
+      "title": "Baillie Gifford raises Anthropic stake, stays bullish on Nvidia - Quartz",
+      "title_zh_hant": "Baillie Gifford增持Anthropic，仍看多Nvidia - Quartz",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1rcGUwUlpkbEVrdlFIa0JiY085T1JNNzBBbjdYVFgxSVR0eE80MDNZdW5ScGZfMUJCWG9iZEF3bDNMS1hHRkczcW12ZTdWVzhvemdiN0pwdFdFSUhnQ1NaQzQ2bWJuaGE5dlh4RjdDZnJmYlhUbWZV?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T21:08:45+08:00",
+      "summary": "Baillie Gifford raises Anthropic stake, stays bullish on Nvidia Quartz",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n38",
+      "title": "OpenAI awards $7.6 million in its first round of Community Compact Grants across Effingham County - Grice Connect",
+      "title_zh_hant": "OpenAI在Effingham County發放首輪Community Compact Grants共760萬美元 - Grice Connect",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQZTV5TldLdjk3bnZBbUVjOVo4bVBHeWRNbjJqbnRjYTZ2NVdJdVByWWFkQmVHdWpjUGwzZlBGSThkbE50c3lqZllhZm5Rb0gtX1pESEpabGlGcUtJQlZJbXJvM0JOQTQtUzAzazU2WGwyWUVVUTA0WmdRM0daNnVfMjk1VmpNbmRhUmpaR3ZDWXA1ZnFYTEZ6a29YSmJ4UEs4aWhXbU1QM1ZWQVI3eEhEYW9FZFo5TG9TNmZCakVJQzFhQjlDQ21tZ3poNW1EUVhNMnYwdVdTbmpuNFB40gHiAUFVX3lxTE5DaHJRZW1yQmNYMGtSYVZidzNOTEhTa1daQVhhVlJzd09iN3V2Y3N6VXpzMWZxZEZqc0ppSXBpOVB6UUQ2cGlvOFE1MGpZNUpCbmdoLVVQWGRBd09STXhFYkZyeWV6QzhfbjB6aW9fWVRfSndmZTJzSHJ0OVJtWkF6ellHYklETjNoRXVlRWNuOWM0ak9lcV9ucmxnd2pYNEN4SW9GVEczUkNGekJpd3R3bnI3VW9uTVV5dHQxeURYUnR1TVIwOXRsQ0JVVkJCUk51SEZqSDN5VmxRRmd3enZqaGc?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T21:05:00+08:00",
+      "summary": "OpenAI awards $7.6 million in its first round of Community Compact Grants across Effingham County Grice Connect",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n39",
+      "title": "Claude’s got thousands of biological ‘discoveries’ for scientists to check - The Verge",
+      "title_zh_hant": "Claude提出數千項生物學「發現」供科學家查核 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNREYwX2hsSUY4azlza0RoZ1FpWGNPbERrbS1mbFpNNmYyQm1xSm41RnBKS2RPU3RnZHJkZEJlWTMzLW1vUjdJeEpCbWdxVHkxX3JYbmt5b1A5N0haM2FZYWVHdnJPTGMwTmMwdk5hX0JxS1NyWXc3TG1NMHloZkh0bk9pOGh2NXFuYlZYX1dtWTBNR2JRLThLMGtjN1JFd0lubU1PTjdNSFlJSTA?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T21:00:03+08:00",
+      "summary": "Claude’s got thousands of biological ‘discoveries’ for scientists to check The Verge",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n40",
+      "title": "Google settles to pay $1 billion in proposed FTC deal over children’s access to Gemini AI - Jurist.org",
+      "title_zh_hant": "Google就兒童使用Gemini AI問題與FTC達成擬議和解，將支付10億美元 - Jurist.org",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQQ1dGUGNvUVlOUjE1ZHBPaVdjc3h5SnB1Ti1WaC00LXJaUWduT0xZdjJDTkRidXNaZ1JvbFhVNmthWEppYTVzTHZKU01WazIzV0RoYkdBcWdQZjlPTFcyV0R0VG5odGc5NVc0Vlk5YmduWkw4VEFpN3UyczV6Si03LU9xaG5XT2JnaEpiRHdHRERGemlKeE9NbFZiMjdfS3R5bWVUNnB2LXAwbGRJSEQ4b2xJd3pfanFpMXdWTzlxS2hzdw?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T20:54:49+08:00",
+      "summary": "Google settles to pay $1 billion in proposed FTC deal over children’s access to Gemini AI Jurist.org",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n41",
+      "title": "Anthropic launches AI biology catalog, offers up to $100M in grants - Quartz",
+      "title_zh_hant": "Anthropic推出AI生物學目錄，提供最高1億美元補助 - Quartz",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1FR2hzUkhLSWZiWWFGdE1zZVJfbU1ob2NrS254U2dYTGFhQU1LUnNDMzVzeXo1U3dCUzBmaU9Lek9JRFJjbkJ2WjRPR1ljcnVpWkNKQzNZSllnMzJzNHlYQ3dTWDFIcVFveVR6azBiTlhHN1BkUnBEUw?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T20:48:15+08:00",
+      "summary": "Anthropic launches AI biology catalog, offers up to $100M in grants Quartz",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n42",
+      "title": "Stony Brook University Partners with OpenAI to Understand How People and AI Work Together - SBU News",
+      "title_zh_hant": "Stony Brook University與OpenAI合作，研究人類與AI如何協作 - SBU News",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOYXZfZTBSTURua21RaDFBOFpDRFNWMXpXZFdDRkRkMTdRZFRkczJ4R3JYbDctNXBzWWhyR0ZUX25YQW9Za25aX3hnb2swQlhlXy1fTWt3M0xPeWhKYUdlZ0oxRThXd2tUanpWWjFIR284cGpZdlJJT0JZS1pzSHQ1YnpCYWRodzNHQ21QVldQV25hWko0RGI2TDFFbEFNelltM3drMTVMekY5aTNOQjdyMUJQSXJQeVZDNXhmbTg2V1duZmFnQTRzYlY3ajlUQVBsc2FBcVJFMGhUR1U2TlZ3SG91NA?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T20:38:39+08:00",
+      "summary": "Stony Brook University Partners with OpenAI to Understand How People and AI Work Together SBU News",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n43",
+      "title": "Wall Street needs you to think Anthropic stock is the next Amazon - TheStreet",
+      "title_zh_hant": "華爾街要你相信Anthropic股票是下一個Amazon - TheStreet",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ3I5MHB2emJHa29IY0wyMGgzYjlLTzlSSUpnUWxXd3paSFNHb3UyWEUyaFFsWTBLQklQMG8tYkpEb2JWTC1fLXFXSWtEa3h0bHRSY09FNzZxZWJqVFVzNUU2WC1IRXlYalU3Y0g4WHVIS01ScHdCb2dBTEFaSGhNUlhDRkFWRlcwUTFucVNGeHVYRWNMVUNnWUtsejhReFpUVV9nZ3RFcWNNa2Yt?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T20:37:00+08:00",
+      "summary": "Wall Street needs you to think Anthropic stock is the next Amazon TheStreet",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n44",
+      "title": "OpenAI Skydive Voice Control on Mac: 3 Things to Know - shattered.io",
+      "title_zh_hant": "OpenAI Skydive Mac語音控制：必知3件事 - shattered.io",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORXhUNTVhV0tJWGJtdEwxa08zLUVvMmw3dnd3dk5SSDk5NVpaZlVza1JCVVBqb0I5T2RYLXp6UWh4TmZONjk1ei1Uck1SY3M5SjRTOGgyeHdCaEYwOGc0dzRtak1OSmVzNmJ4WXNwWXNRRzQyRXdZT0tzM1pBcHdzU0tPTlhRUUNZM1BBRktUQkVJeDNwcGVTdEw2Q2FEX1hx?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T20:35:39+08:00",
+      "summary": "OpenAI Skydive Voice Control on Mac: 3 Things to Know shattered.io",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n45",
+      "title": "Brent oil holds near $90 as Iranian tanker attacks spread beyond Strait of Hormuz",
+      "title_zh_hant": "伊朗油輪遇襲範圍擴大至荷姆茲海峽以外，布蘭特原油維持在每桶90美元附近",
+      "link": "https://www.cnbc.com/2026/12/18/oil-prices-brent-wti-crude-iran-war.html",
+      "source": "CNBC Top News",
+      "category_key": "breaking",
+      "category_label": "突發重點",
+      "published_at": "2026-12-18T22:05:45+08:00",
+      "summary": "Oil prices were mixed on Friday but remained on track for weekly gains of more than 5% as a surge in tanker attacks renewed concerns about supply disruptions.",
+      "importance_score": 75,
+      "importance_reasons": [
+        "source:cnbc+14",
+        "fresh:<=2h+25",
         "category:breaking+8",
         "markets / macro+14",
         "geopolitical risk+14"
       ]
     },
     {
-      "code": "/n32",
-      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
-      "title_zh_hant": "輝達董事會遭要求明年就晶片走私公開作證",
-      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
-      "source": "TechCrunch",
-      "category_key": "business_tech",
-      "category_label": "商業科技",
-      "published_at": "2026-12-18T01:42:57+08:00",
-      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:techcrunch+12",
-        "fresh:<=12h+10",
-        "category:business_tech+6",
-        "semiconductors / Taiwan supply chain+18",
-        "policy / regulation+16",
-        "geopolitical risk+14"
-      ]
-    },
-    {
-      "code": "/n33",
-      "title": "Finnish intelligence service says Russia tried to hack government Signal users - Reuters",
-      "title_zh_hant": "芬蘭情報機構：俄羅斯試圖駭入政府Signal用戶 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQRXlsdy1KaF8tTVlfbjFhTFlJQ3MwcnVTd3FueURjQTlZNWR0VnRhbjFpb19aMm9yNkRVRVl5bEI0VTd5dGkwaW1nNXktTFB2bkgwa1poNmtNdDIzRmF3aVg2TWdYWlVDR3kyY1c5U05seVI5Z2Nfcl9aM09MdGt2T3VTYWJLeGJMMkowLWJ3eko0MzUxZG9ELVprYkxBT3lTNGRZQk5VWGxLalYyenBCZmUzRTR5RXJJTVVGbi1NcmRMR1h6a1A4YWFqMHppRzg?oc=5",
-      "source": "Reuters Business via Google News",
-      "category_key": "business_tech",
-      "category_label": "商業科技",
-      "published_at": "2026-12-17T19:20:43+08:00",
-      "summary": "Finnish intelligence service says Russia tried to hack government Signal users Reuters",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=24h+4",
-        "category:business_tech+6",
-        "policy / regulation+16",
-        "security / cyber risk+14",
-        "geopolitical risk+14"
-      ]
-    },
-    {
-      "code": "/n34",
-      "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed - Reuters",
-      "title_zh_hant": "英央維持利率、歐央升息，政策恐與Fed分道揚鑣 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5",
-      "source": "Reuters Markets via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-18T06:54:13+08:00",
-      "summary": "BoE rate pause, ECB hike open door to possible policy divergence from Fed Reuters",
-      "importance_score": 75,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=2h+25",
-        "category:markets+8",
-        "rates / central banks+20"
-      ]
-    },
-    {
-      "code": "/n35",
-      "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
-      "title_zh_hant": "Toy Challenge：視覺代理已多熟練掌握基本動作能力？",
-      "link": "https://arxiv.org/abs/2612.26079",
+      "code": "/n46",
+      "title": "Agent Arena: Large-Scale Randomized Controlled Trials for AI Evaluation",
+      "title_zh_hant": "Agent Arena：用於AI評估的大規模隨機對照試驗",
+      "link": "https://arxiv.org/abs/2612.27331",
       "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-17T13:00:00+08:00",
-      "summary": "arXiv:2612.26079v1 Announce Type: new Abstract: Frontier AI agents now excel in competition math, coding, and static visual reasoning. However, on the simplest physical interactions humans master in early childhood, the...",
-      "importance_score": 75,
-      "importance_reasons": [
-        "source:arxiv+20",
-        "fresh:<=24h+4",
-        "category:ai_intelligence+10",
-        "frontier model / release+25",
-        "research / paper+16"
-      ]
-    },
-    {
-      "code": "/n36",
-      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
-      "title_zh_hant": "權重空間編程能取代GRPO用於LLM後訓練嗎？",
-      "link": "https://arxiv.org/abs/2612.25872",
-      "source": "arXiv cs.AI",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-17T13:00:00+08:00",
-      "summary": "arXiv:2612.25872v1 Announce Type: cross Abstract: Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the questi...",
-      "importance_score": 75,
-      "importance_reasons": [
-        "source:arxiv+20",
-        "fresh:<=24h+4",
-        "category:ai_intelligence+10",
-        "frontier model / release+25",
-        "research / paper+16"
-      ]
-    },
-    {
-      "code": "/n37",
-      "title": "Auxiliary Tasks for Mitigating Shortcut Learning in Autoregressive and Diffusion Language Models",
-      "title_zh_hant": "以輔助任務減緩自迴歸與擴散語言模型的捷徑學習",
-      "link": "https://arxiv.org/abs/2612.26432",
-      "source": "arXiv cs.AI",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-17T13:00:00+08:00",
-      "summary": "arXiv:2612.26432v1 Announce Type: cross Abstract: We use auxiliary tasks to reduce shortcut learning when small transformer language models are trained from scratch. We compare a GPT model with a masked diffusion model...",
-      "importance_score": 75,
-      "importance_reasons": [
-        "source:arxiv+20",
-        "fresh:<=24h+4",
-        "category:ai_intelligence+10",
-        "frontier model / release+25",
-        "research / paper+16"
-      ]
-    },
-    {
-      "code": "/n38",
-      "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "title_zh_hant": "魯莽的自我改進：衡量AI能否被信任參與AI開發",
-      "link": "https://arxiv.org/abs/2612.27214",
-      "source": "arXiv cs.AI",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-17T13:00:00+08:00",
-      "summary": "arXiv:2612.27214v1 Announce Type: cross Abstract: Frontier AI companies are increasingly using AIs to build AIs, a process known as recursive self-improvement (RSI). RSI is widely viewed as a risky process that could ra...",
-      "importance_score": 75,
-      "importance_reasons": [
-        "source:arxiv+20",
-        "fresh:<=24h+4",
-        "category:ai_intelligence+10",
-        "frontier model / release+25",
-        "research / paper+16"
-      ]
-    },
-    {
-      "code": "/n39",
-      "title": "Noisy Latent Semantics Matter: Pushing the Reconstruction-Diffusability Frontier of VAEs for Multimodal Synthesis",
-      "title_zh_hant": "雜訊潛在語意至關重要：推進VAE於多模態合成的重建—擴散性前沿",
-      "link": "https://arxiv.org/abs/2612.27231",
-      "source": "arXiv cs.AI",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-17T13:00:00+08:00",
-      "summary": "arXiv:2612.27231v1 Announce Type: cross Abstract: The variational autoencoder (VAE), a core component of latent diffusion models, is widely believed to suffer from a reconstruction-diffusability dilemma. Recent work has...",
-      "importance_score": 75,
-      "importance_reasons": [
-        "source:arxiv+20",
-        "fresh:<=24h+4",
-        "category:ai_intelligence+10",
-        "frontier model / release+25",
-        "research / paper+16"
-      ]
-    },
-    {
-      "code": "/n40",
-      "title": "Artificial Intelligence for Mathematical Reasoning: An Integrated Survey of Language Models, Neuro-symbolic Systems, and Verified Discovery",
-      "title_zh_hant": "數學推理人工智慧：語言模型、神經符號系統與驗證式發現的整合綜述",
-      "link": "https://arxiv.org/abs/2606.08728",
-      "source": "arXiv cs.AI",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-17T13:00:00+08:00",
-      "summary": "arXiv:2606.08728v5 Announce Type: replace Abstract: Mathematical reasoning has become a central frontier of artificial intelligence (AI), yet a correct answer is weak evidence that a problem was understood: a word-probl...",
-      "importance_score": 75,
-      "importance_reasons": [
-        "source:arxiv+20",
-        "fresh:<=24h+4",
-        "category:ai_intelligence+10",
-        "frontier model / release+25",
-        "research / paper+16"
-      ]
-    },
-    {
-      "code": "/n41",
-      "title": "Preserving Human Understanding by Compressing for the Reader: A Case Study on the Lean Proof of the Riemann Hypothesis",
-      "title_zh_hant": "為讀者壓縮以保留人類理解：黎曼猜想Lean證明的案例研究",
-      "link": "https://arxiv.org/abs/2612.13303",
-      "source": "arXiv cs.AI",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-17T13:00:00+08:00",
-      "summary": "arXiv:2612.13303v2 Announce Type: replace Abstract: Levent Alpoge's Lean proof of the Riemann Hypothesis, written with Claude, has been checked by a computer, yet no person can read it: about 71k lines of code and 30k d...",
-      "importance_score": 75,
-      "importance_reasons": [
-        "source:arxiv+20",
-        "fresh:<=24h+4",
-        "category:ai_intelligence+10",
-        "frontier model / release+25",
-        "research / paper+16"
-      ]
-    },
-    {
-      "code": "/n42",
-      "title": "CMO-Bench: Measuring Marketing Judgment of AI Agents Across the Digital Campaign Lifecycle",
-      "title_zh_hant": "CMO-Bench：衡量AI代理在數位行銷活動生命週期的行銷判斷",
-      "link": "https://arxiv.org/abs/2612.22656",
-      "source": "arXiv cs.AI",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-17T13:00:00+08:00",
-      "summary": "arXiv:2612.22656v3 Announce Type: replace Abstract: Frontier AI agents perform strongly on coding and reasoning benchmarks, yet these advances have not produced reliable decision-making in economically consequential wor...",
-      "importance_score": 75,
-      "importance_reasons": [
-        "source:arxiv+20",
-        "fresh:<=24h+4",
-        "category:ai_intelligence+10",
-        "frontier model / release+25",
-        "research / paper+16"
-      ]
-    },
-    {
-      "code": "/n43",
-      "title": "Saturn: the frontier time-series foundation model for physical systems",
-      "title_zh_hant": "Saturn：實體系統的前沿時間序列基礎模型",
-      "link": "https://arxiv.org/abs/2612.23735",
-      "source": "arXiv cs.AI",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-17T13:00:00+08:00",
-      "summary": "arXiv:2612.23735v2 Announce Type: replace-cross Abstract: No source on Earth produces more data than factories, 10,000 times more than all daily YouTube uploads combined, recorded to answer three important questions fro...",
-      "importance_score": 75,
-      "importance_reasons": [
-        "source:arxiv+20",
-        "fresh:<=24h+4",
-        "category:ai_intelligence+10",
-        "frontier model / release+25",
-        "research / paper+16"
-      ]
-    },
-    {
-      "code": "/n44",
-      "title": "US in early talks to send oil to China for refining, energy secretary says - Reuters",
-      "title_zh_hant": "美能源部長：美國初步洽談將石油送往中國煉製 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0hCM3FCR0VCbkdvWTBDbkNqUkVJMURLM1JSTU5peGt2ZjR0MXUtZWJyZHVaQW5VTE9uLWdNNGc0S1ZZQkVRel9pSnFQYkdnSkZUSjdYS3lfSUt1d1NObnIxQVU0X3dRMDAwa2tFMHJxVFctSjl4b1UyQkxwQ1dTbjM2NzNPVnZsZnN1Y3pBR3hhcy14aDhmcWtjb3hDY2hZLVlqbm1admJUNTFlRk1WbFF3?oc=5",
-      "source": "Reuters Business via Google News",
-      "category_key": "business_tech",
-      "category_label": "商業科技",
-      "published_at": "2026-12-18T05:38:33+08:00",
-      "summary": "US in early talks to send oil to China for refining, energy secretary says Reuters",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27331v1 Announce Type: new Abstract: How quickly are AI agents improving at knowledge work? How fast is competition among AI labs driving down costs? Answering these questions is challenging, in part because...",
       "importance_score": 74,
       "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=6h+18",
-        "category:business_tech+6",
-        "markets / macro+14",
-        "geopolitical risk+14"
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
       ]
     },
     {
-      "code": "/n45",
-      "title": "US says Trump quote on Taiwan attributed to him by China is inaccurate - Reuters",
-      "title_zh_hant": "美國：中國歸因於川普的台灣說法不準確 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
+      "code": "/n47",
+      "title": "The Cost of Freezing the Logging Policy in Finite-Alphabet Policy Evaluation",
+      "title_zh_hant": "有限字母政策評估中凍結日誌策略的成本",
+      "link": "https://arxiv.org/abs/2612.27533",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27533v1 Announce Type: new Abstract: A policy that minimizes variance with complete records can be arbitrarily costly to use when only a short tag survives until the reward arrives. We determine how many tag...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n48",
+      "title": "MDOBench: A Coding Benchmark for Multidisciplinary Design Optimization",
+      "title_zh_hant": "MDOBench：多學科設計最佳化的程式設計基準",
+      "link": "https://arxiv.org/abs/2612.27619",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27619v1 Announce Type: new Abstract: Multidisciplinary design optimization (MDO) applies numerical optimization to engineering design problems that involve multiple disciplines. MDO problems with moderate to...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n49",
+      "title": "Governing an AI-Built Evaluation: A Controlled Study of the audit-xls Agent Skill",
+      "title_zh_hant": "治理AI建構的評估：audit-xls代理技能的控制研究",
+      "link": "https://arxiv.org/abs/2612.27668",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27668v1 Announce Type: new Abstract: As AI coding agents take on more implementation work, the engineer's main task shifts from writing code to specifying behaviour in advance and demonstrating that it was ac...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n50",
+      "title": "Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery",
+      "title_zh_hant": "聰明但缺乏錨定：重新思考AI驅動材料發現的資料與基準",
+      "link": "https://arxiv.org/abs/2612.27911",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27911v1 Announce Type: new Abstract: Artificial intelligence (AI) can now design crystals, plan syntheses, and run robotic experiments. Yet progress is still judged by accuracy and leaderboard rank, which do...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n51",
+      "title": "Ageval: Composable and Durable Framework for Evaluating Long-Running Agents",
+      "title_zh_hant": "Ageval：評估長時間執行代理的可組合且耐用框架",
+      "link": "https://arxiv.org/abs/2612.28044",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28044v1 Announce Type: new Abstract: As single-task agent runtimes stretch over hours, evaluation frameworks must support comparisons across models, harnesses, and environments under fixed tasks and grading c...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n52",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "title_zh_hant": "DECIDE基準：通話中的決策評估",
+      "link": "https://arxiv.org/abs/2612.28106",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28106v1 Announce Type: new Abstract: Voice AI call systems are rapidly transforming from scripted interactive voice response menus to smarter systems that can hold human-like conversations. They are getting w...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n53",
+      "title": "SmartInvest: Multi-view Enterprise Ranking and LLM-Assisted Investment Analysis",
+      "title_zh_hant": "SmartInvest：多視角企業排名與LLM輔助投資分析",
+      "link": "https://arxiv.org/abs/2612.28321",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28321v1 Announce Type: new Abstract: Identifying promising investment targets from regional enterprise databases is difficult: company features are multi-source, incomplete, and too numerous for exhaustive ma...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n54",
+      "title": "Are the Judges Really Listening? Causal Acoustic Grounding for Reliable Long-Audio Evaluation",
+      "title_zh_hant": "評審真的在聽嗎？以因果聲學依據實現可靠的長音訊評估",
+      "link": "https://arxiv.org/abs/2612.28509",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28509v1 Announce Type: new Abstract: Recent audio-language models show strong performance on long-form audio tasks, and large language model (LLM)-based judges are widely used to evaluate such benchmarks. How...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n55",
+      "title": "From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents",
+      "title_zh_hant": "從局部編輯到儲存庫閉合：LaTeX撰寫代理的基準與演化技能",
+      "link": "https://arxiv.org/abs/2612.28517",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28517v1 Announce Type: new Abstract: Current large language model agents can perform local LaTeX edits, but they struggle to maintain consistency across paper repositories. Open-loop editing also lacks mechan...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n56",
+      "title": "When Tone Matters: On the Fairness of LLM-Based Evaluation under Semantic Invariance",
+      "title_zh_hant": "語氣至關重要：語意不變下LLM評估的公平性",
+      "link": "https://arxiv.org/abs/2612.29021",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29021v1 Announce Type: new Abstract: Large language models (LLMs) are increasingly deployed as automated evaluators in high-stakes applications such as candidate screening and content ranking, where assessmen...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n57",
+      "title": "When One Sequence Stops: Stopping Semantics and Batched Expert Computation in Diffusion Language Model Serving",
+      "title_zh_hant": "當一個序列停止：擴散語言模型服務中的停止語意與批次專家計算",
+      "link": "https://arxiv.org/abs/2612.29041",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29041v1 Announce Type: new Abstract: In continuous batching, a server can change one request's answer simply by freezing another request that has finished. Such changes make evaluation runs hard to reproduce...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n58",
+      "title": "Verifiable Literature Surveys with an Agent Skill: Evaluation on Three Benchmarks and Refinement from Its Own Traces",
+      "title_zh_hant": "用代理技能進行可驗證文獻調查：三項基準評估與依自身軌跡精進",
+      "link": "https://arxiv.org/abs/2612.29140",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29140v1 Announce Type: new Abstract: We present ACADEMIC-LITERATURE, an agent skill with which a coding agent writes literature surveys whose references come from search records, not the model: results enter...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n59",
+      "title": "ReelBranch: Reinforcement Learning for Long-Horizon Agentic Video Generation",
+      "title_zh_hant": "ReelBranch：長時程代理式影片生成的強化學習",
+      "link": "https://arxiv.org/abs/2612.29305",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29305v1 Announce Type: new Abstract: In long-horizon agentic video generation, terminal rewards provide limited supervision for individual tool calls. Direct evaluation of alternative actions requires renderi...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n60",
+      "title": "A Linear Reparameterization of PROMETHEE I and II Methods, with Applications to Achievable Flow Scores and Robust Ordinal Regression",
+      "title_zh_hant": "PROMETHEE I與II方法的線性重參數化，及其在可達成流分數與穩健序數迴歸的應用",
+      "link": "https://arxiv.org/abs/2612.27252",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27252v1 Announce Type: cross Abstract: PROMETHEE I and II are widely used Multiple Criteria Decision Aiding (MCDA) outranking methods. They allow a decision maker to build a partial and a complete ranking of...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n61",
+      "title": "From Perception to Function: The Proximity of Robotic Social Emotion Expressions to Humans",
+      "title_zh_hant": "從感知到功能：機器人社交情緒表達與人類的接近程度",
+      "link": "https://arxiv.org/abs/2612.27274",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27274v1 Announce Type: cross Abstract: Robotic social emotion expressions are essential for fostering meaningful human-robot interaction, yet their generation and evaluation remain challenging. Previous resea...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n62",
+      "title": "Robustness Evaluation of LLMs Unlearning: An Empirical Study of Forgotten Knowledge Recovery with RECAP",
+      "title_zh_hant": "大型語言模型遺忘機制的穩健性評估：以 RECAP 實證研究遺忘知識的復原",
+      "link": "https://arxiv.org/abs/2612.27494",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27494v1 Announce Type: cross Abstract: Large language models (LLMs) unlearning seeks to remove targeted knowledge from trained models. However, existing evaluations often assess forgetting under benign condit...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n63",
+      "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
+      "title_zh_hant": "Loghub-3.0：面向代理式雲端系統、對齊 SWE 的大規模可觀測性基準",
+      "link": "https://arxiv.org/abs/2612.27806",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27806v1 Announce Type: cross Abstract: Cloud observability and AIOps pipelines are often evaluated on loud faults such as crashes, resource spikes, and packet drops. In agentic cloud systems, services can acc...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n64",
+      "title": "Representation Regularization and Human Alignment in Embedding-Based Text Evaluation",
+      "title_zh_hant": "嵌入式文本評估中的表徵正則化與人類對齊",
+      "link": "https://arxiv.org/abs/2612.27932",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27932v1 Announce Type: cross Abstract: Embedding-based text evaluation metrics rely on contextual representations to assess semantic similarity, yet the influence of representation regularization on their ali...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n65",
+      "title": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
+      "title_zh_hant": "衡量大型語言模型於開放式醫學問答表現的基準與評估框架",
+      "link": "https://arxiv.org/abs/2612.28533",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28533v1 Announce Type: cross Abstract: Recent advances in large language models (LLMs) have generated significant interest in their application to medical question answering (QA), particularly for open-ended,...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n66",
+      "title": "LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools",
+      "title_zh_hant": "LexBench-Web-Fetch：面向代理式瀏覽器與網頁工具即時網頁內容擷取的基準",
+      "link": "https://arxiv.org/abs/2612.28703",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28703v1 Announce Type: cross Abstract: As LLM-based agents advance in autonomous search, web browsing, and tool use, browsers and web tools have become critical infrastructure connecting agents to the open We...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n67",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "title_zh_hant": "ARC-AGI-3D：在模擬 3D 環境中依抽象目標執行任務的基準",
+      "link": "https://arxiv.org/abs/2612.28817",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28817v1 Announce Type: cross Abstract: How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scene...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n68",
+      "title": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
+      "title_zh_hant": "CryptoBench-SC：對稱密碼分析中代理可驗證評估的基準",
+      "link": "https://arxiv.org/abs/2612.29063",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29063v1 Announce Type: cross Abstract: Agents offer a new route to automating symmetric cryptanalysis, but evaluating their capabilities requires verifying final answers and checking whether analytical conclu...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n69",
+      "title": "Artificial intelligence assistant versus manual search of national and local clinical guidelines by doctors (Clinical Arena): randomised crossover study",
+      "title_zh_hant": "醫師以 AI 助理與手動搜尋國家及地方臨床指引之比較（Clinical Arena）：隨機交叉研究",
+      "link": "https://arxiv.org/abs/2612.29127",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29127v1 Announce Type: cross Abstract: Objective: To evaluate the effect of an artificial intelligence (AI) assistant that retrieves national and local guidelines, compared with manual search of the same guid...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n70",
+      "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
+      "title_zh_hant": "MisLocus：蛋白質錯誤定位的單細胞影像基準",
+      "link": "https://arxiv.org/abs/2612.29218",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29218v1 Announce Type: cross Abstract: Genetic variants that alter the location of proteins within cells can disrupt protein function and contribute to disease. Microscopy can detect protein mislocalization,...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n71",
+      "title": "DangerWorld for Safer Policy: Learning Safety-critical World Models for Safer Autonomous Driving Policies",
+      "title_zh_hant": "DangerWorld 用於更安全策略：學習安全關鍵世界模型以打造更安全自駕策略",
+      "link": "https://arxiv.org/abs/2612.29367",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29367v1 Announce Type: cross Abstract: World models offer a scalable way to generate autonomous driving scenarios for policy training and evaluation. However, current world models are predominantly trained on...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n72",
+      "title": "Ask Twice: Bidirectional Cross-Encoder Scoring for Faithfulness Evaluation",
+      "title_zh_hant": "Ask Twice：用於忠實度評估的雙向交叉編碼器評分",
+      "link": "https://arxiv.org/abs/2612.29410",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29410v1 Announce Type: cross Abstract: Current LLM-based question answering systems provide cited evidence for their claims. However, determining whether each claim within the generated responses is fully sup...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n73",
+      "title": "Are LLMs Ready for Scientific Discovery? A Capability-Oriented Benchmark for AI Scientists",
+      "title_zh_hant": "大型語言模型準備好進行科學發現了嗎？以能力為導向的 AI 科學家基準",
+      "link": "https://arxiv.org/abs/2607.11079",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2607.11079v3 Announce Type: replace Abstract: Existing benchmarks for scientific data analysis evaluate LLMs primarily on code execution or workflow completion, overlooking that scientific analysis serves to suppo...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n74",
+      "title": "SpecRead: A Benchmark for Measuring Whether Language Models Understand Hardware Specifications",
+      "title_zh_hant": "SpecRead：衡量語言模型是否理解硬體規格的基準",
+      "link": "https://arxiv.org/abs/2609.33699",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2609.33699v3 Announce Type: replace Abstract: Can a language model tell which change to a hardware design violates a particular rule? SpecRead evaluates specification reading through retrieval, cross-section reaso...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n75",
+      "title": "Quantum Versus Classical Machine Learning for Neuropsychiatric Disorders: A Feature-Matched Multi-Cohort Evaluation",
+      "title_zh_hant": "量子與經典機器學習於神經精神疾病：特徵匹配的多世代族群評估",
+      "link": "https://arxiv.org/abs/2610.21344",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2610.21344v2 Announce Type: replace Abstract: Resting-state functional connectivity is widely used in machine learning-based classification of neuropsychiatric disorders. Quantum machine learning models have been...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n76",
+      "title": "Choosing What to Observe: Budget-Paired Counterfactual Audits for Credible Evaluation of Visual Agents",
+      "title_zh_hant": "選擇要觀察什麼：預算配對的反事實稽核，用於可信評估視覺代理",
+      "link": "https://arxiv.org/abs/2611.24867",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2611.24867v2 Announce Type: replace Abstract: Visual agents that read dense documents must ration a finite observation budget across candidate regions, yet answer accuracy conflates where an agent looks, how it ad...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n77",
+      "title": "Axiomatic Bridge Worlds: A Resource for Evaluating Conceptual Bridge Formation in Large Language Models",
+      "title_zh_hant": "Axiomatic Bridge Worlds：評估大型語言模型概念橋接形成的資源",
+      "link": "https://arxiv.org/abs/2612.18807",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.18807v2 Announce Type: replace Abstract: Current AI benchmarks mostly evaluate reasoning over concepts that are already given. We introduce Axiomatic Bridge Worlds (ABW), a synthetic benchmark for mathematica...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n78",
+      "title": "MECO: A Multimodal Dataset and Benchmark for Emotion and Cognitive Status Understanding in Older Adults",
+      "title_zh_hant": "MECO：理解高齡者情緒與認知狀態的多模態資料集與基準",
+      "link": "https://arxiv.org/abs/2604.03050",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2604.03050v2 Announce Type: replace-cross Abstract: Most multimodal affective datasets focus on younger populations and lack standardized cognitive assessments, limiting research on emotion and cognitive status in...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n79",
+      "title": "SpurAudio: A Benchmark for Studying Shortcut Learning in Few-Shot Audio Classification",
+      "title_zh_hant": "SpurAudio：研究少樣本音訊分類中捷徑學習的基準",
+      "link": "https://arxiv.org/abs/2605.13672",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2605.13672v2 Announce Type: replace-cross Abstract: Few-shot classification (FSC) is widely used for learning from limited labeled data, yet most evaluations implicitly assume that target concepts are independent...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n80",
+      "title": "BenHalluEval: A Multi-Task Hallucination Evaluation Framework for Large Language Models on Bengali",
+      "title_zh_hant": "BenHalluEval：大型語言模型於孟加拉語的多任務幻覺評估框架",
+      "link": "https://arxiv.org/abs/2605.31483",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2605.31483v5 Announce Type: replace-cross Abstract: Despite Bengali being the sixth most spoken language in the world, no prior work has systematically evaluated hallucination in large language models (LLMs) for B...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n81",
+      "title": "Do Agent Benchmarks Do What They Say? An Executable-Contract Audit of Tool-Using Agent Environments",
+      "title_zh_hant": "代理基準名實相符嗎？工具使用代理環境的可執行契約稽核",
+      "link": "https://arxiv.org/abs/2609.37315",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2609.37315v2 Announce Type: replace-cross Abstract: Large language model (LLM) agents are increasingly entering high-stakes domains such as healthcare, where reliable evaluation is essential for assessing their ca...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n82",
+      "title": "Decision Making and Ride Comfort Evaluation Based on Lane-Change Prediction for Autonomous Vehicles",
+      "title_zh_hant": "基於自駕車變換車道預測的決策制定與乘坐舒適度評估",
+      "link": "https://arxiv.org/abs/2610.30528",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2610.30528v2 Announce Type: replace-cross Abstract: Predicting surrounding vehicles' lane-changes enables autonomous vehicles to anticipate potential hazards and respond proactively rather than relying solely on r...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n83",
+      "title": "When the Knowledge Runs Out: A Part-Level Pilot Evaluation of How Language Models Handle Partially Covered Questions",
+      "title_zh_hant": "知識耗盡時：語言模型如何處理僅部分涵蓋問題的部件層級先導評估",
+      "link": "https://arxiv.org/abs/2611.33428",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2611.33428v2 Announce Type: replace-cross Abstract: Assistants that answer from supplied reference material can receive material that covers some parts of a user's question and not others. We describe a small, con...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n84",
+      "title": "Toward Realistic Cybersecurity Evaluation in IEC 61850 Digital Substations: A Benchmark Dataset",
+      "title_zh_hant": "邁向 IEC 61850 數位變電站的擬真資安評估：基準資料集",
+      "link": "https://arxiv.org/abs/2612.12073",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.12073v2 Announce Type: replace-cross Abstract: The increasing adoption of IEC 61850-based digital substations has improved interoperability, automation, and operational efficiency in modern power systems. How...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n85",
+      "title": "EgoHOIR: A Benchmark for Hand-Object Interaction Recovery from Egocentric Video",
+      "title_zh_hant": "EgoHOIR：從第一人稱影片復原手部物體互動的基準",
+      "link": "https://arxiv.org/abs/2612.20864",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.20864v2 Announce Type: replace-cross Abstract: Egocentric human videos offer a scalable source of demonstrations for dexterous robot learning. Turning these videos into 3D interaction data, however, requires...",
+      "importance_score": 74,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "benchmark / evaluation+18",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n86",
+      "title": "Wall St set for lower open as Micron results stall chip-led rally; Nike slides - Reuters",
+      "title_zh_hant": "美光財報使晶片股領漲行情停滯、耐吉下跌，華爾街料開低 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
       "source": "Reuters Taiwan Supply Chain via Google News",
       "category_key": "markets",
       "category_label": "Markets",
-      "published_at": "2026-12-18T07:38:24+08:00",
-      "summary": "US says Trump quote on Taiwan attributed to him by China is inaccurate Reuters",
+      "published_at": "2026-12-18T21:54:21+08:00",
+      "summary": "Wall St set for lower open as Micron results stall chip-led rally; Nike slides Reuters",
       "importance_score": 73,
       "importance_reasons": [
         "source:reuters+22",
@@ -873,15 +1643,870 @@
       ]
     },
     {
-      "code": "/n46",
-      "title": "Brazil central bank sees inflation topping 6% as growth outlook darkens - Reuters",
-      "title_zh_hant": "巴西央行估通膨超過6%，成長前景轉暗 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNWWdiVFk0NjZtWFJJRU5USjdDaEtkbWZyelNfSmswektaMUJoQkZld1ZXdXdhcW5GUF8tUW8tcWx2aDcyc3E3MkRQWmxaZy1la0hYQzE1d3lVdmQ5WkE3VTZEZEJQRzFxWjB2NU5lYlI2RDdJU1Z6d1ViSThxNHBfU3JpQ1FFd0NsN1VTc29tYUFleXc3YXVUTU9scTc2bFY4Wm5SX3VjN1l5bzh0YU45Nm9ZUUFtZTBfdmcwVlZqdks?oc=5",
+      "code": "/n87",
+      "title": "Experience Is Not Evidence: Toward Evidence-Governed Memory for Clinical Diagnostic Agents",
+      "title_zh_hant": "經驗非證據：邁向臨床診斷代理的證據治理式記憶",
+      "link": "https://arxiv.org/abs/2612.27408",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27408v1 Announce Type: new Abstract: Self-evolving LLM-based medical agents promise to improve as patient encounters accumulate. Memory is central to this process, allowing lessons from completed encounters t...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n88",
+      "title": "Uncovering the Agentic Cost of Low-Rank Compression",
+      "title_zh_hant": "揭示低秩壓縮的代理式成本",
+      "link": "https://arxiv.org/abs/2612.27611",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27611v1 Announce Type: new Abstract: Low-rank factorization reduces the per-call computation and memory required by large language model (LLM) agents, but its effects on agentic capabilities remain poorly und...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n89",
+      "title": "Inference Scaling",
+      "title_zh_hant": "推論擴展",
+      "link": "https://arxiv.org/abs/2612.27736",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27736v1 Announce Type: new Abstract: Test-time scaling allocates extra compute at inference to improve complex-task performance. Yet naively scaling parallel samples or response length does not guarantee bett...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n90",
+      "title": "VERGE-Mem: Counterfactual Policy Learning for Action-Conditioned Memory Intervention",
+      "title_zh_hant": "VERGE-Mem：用於動作條件化記憶介入的反事實策略學習",
+      "link": "https://arxiv.org/abs/2612.27839",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27839v1 Announce Type: new Abstract: Long-horizon LLM agents increasingly reuse experience from prior interactions to guide later decisions. Prior work has explored conditional guidance, selective reminders,...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n91",
+      "title": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+      "title_zh_hant": "競爭感知的裝置端 LLM 推論：以品質預測進行 KV 快取壓縮",
+      "link": "https://arxiv.org/abs/2612.27983",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27983v1 Announce Type: new Abstract: Smartphones, laptops, and embedded GPUs run LLM inference alongside other applications, including games, cameras, and computer vision pipelines, all of which compete for c...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n92",
+      "title": "Dependency-guided Partitioning and Scheduling for Accelerating Vision-Language-Action Inference",
+      "title_zh_hant": "依賴導引分割與排程加速視覺-語言-動作推論",
+      "link": "https://arxiv.org/abs/2612.28082",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28082v1 Announce Type: new Abstract: Diffusion-based vision-language-action (VLA) models incur substantial computation and data movement during iterative action generation, challenging real-time robot control...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n93",
+      "title": "Retrieval-Augmented Memory Is Not Enough: The Monotonic Retrieval Paradox in Long-Term Conversations",
+      "title_zh_hant": "檢索增強記憶仍不足：長期對話的單調檢索悖論",
+      "link": "https://arxiv.org/abs/2612.28115",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28115v1 Announce Type: new Abstract: Conversational validity is non-monotonic: a later utterance can invalidate an earlier commitment. Candidate-local retrieval support moves the other way, since extending th...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n94",
+      "title": "Losing Track of Sources: Measuring and Preventing Revocation Errors in Agent Memory Systems",
+      "title_zh_hant": "來源追蹤失靈：量測並預防代理記憶系統的撤銷錯誤",
+      "link": "https://arxiv.org/abs/2612.28144",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28144v1 Announce Type: new Abstract: Agent memory systems consolidate information from many sources into one persistent store that an agent later consults when answering. However, consolidation also makes rev...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n95",
+      "title": "LEAP: Zone-Aware MCTS for LLM Self-Speculative Decoding",
+      "title_zh_hant": "LEAP：用於 LLM 自我投機解碼的區域感知 MCTS",
+      "link": "https://arxiv.org/abs/2612.28261",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28261v1 Announce Type: new Abstract: Self-speculative decoding accelerates LLM inference by using a lightweight draft model for generation and a target model for verification, where the draft model is constru...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n96",
+      "title": "Interpretable backdoor detection using sparse concept representations",
+      "title_zh_hant": "使用稀疏概念表徵的可解釋後門偵測",
+      "link": "https://arxiv.org/abs/2612.28526",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28526v1 Announce Type: new Abstract: Inference-time backdoor detection methods aim to identify model inputs that contain a hidden trigger. However, few explain why an input is flagged as poisoned. Without suc...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n97",
+      "title": "Substrate Before Synthesis: Facts, Abstractions, Perspectives, and Goals as a Provenance-Typed Memory for Agent Continuity",
+      "title_zh_hant": "先基質後合成：事實、抽象、觀點與目標作為來源型別化記憶以維持代理連續性",
+      "link": "https://arxiv.org/abs/2612.28614",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28614v1 Announce Type: new Abstract: What should an agent keep when its context resets? We propose substrate before synthesis, a design principle that preserves observations verbatim and links each conclusion...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n98",
+      "title": "Pushing the Limits of Compression: Sub-1-Bit Conformer via Variable-Rank Binary Decomposition",
+      "title_zh_hant": "突破壓縮極限：透過可變秩二元分解實現次 1 位元 Conformer",
+      "link": "https://arxiv.org/abs/2612.28813",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28813v1 Announce Type: new Abstract: While Conformer-Transducers offer state-of-the-art ASR performance, their excessive memory footprints create a bottleneck for on-device deployment. Conventional integer qu...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n99",
+      "title": "DIC: Decoupling GPU-Initiated Communication from RNIC Control Interfaces",
+      "title_zh_hant": "DIC：將 GPU 發起的通訊與 RNIC 控制介面解耦",
+      "link": "https://arxiv.org/abs/2612.28874",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28874v1 Announce Type: new Abstract: In Mixture-of-Experts (MoE) inference, GPU kernels determine the destination and size of each transfer at run time. Two common software paths use host proxy threads or GPU...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n100",
+      "title": "DiffContext: Learning Adaptive Budgets for Risk-Controlled Context Compression",
+      "title_zh_hant": "DiffContext：為風險可控的上下文壓縮學習自適應預算",
+      "link": "https://arxiv.org/abs/2612.28907",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28907v1 Announce Type: new Abstract: Context compression can reduce language model inference costs, but a fixed retention budget may discard essential evidence in one input while retaining redundant passages...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n101",
+      "title": "MemDirector: Instance-Conditioned Policy Routing for Adaptive Long-Term Memory Management",
+      "title_zh_hant": "MemDirector：以實例條件化策略路由實現自適應長期記憶管理",
+      "link": "https://arxiv.org/abs/2612.29028",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29028v1 Announce Type: new Abstract: Long-term memory systems enable LLM agents to retain and reuse information across long-horizon interactions. Existing systems often achieve strong performance through scen...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n102",
+      "title": "From Relevance to Decision Value: Low-Overhead Trajectory-Grounded Memory Valuation and Selection for LLM Agents",
+      "title_zh_hant": "從相關性到決策價值：LLM 代理的低開銷軌跡依據記憶估值與選擇",
+      "link": "https://arxiv.org/abs/2612.29081",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29081v1 Announce Type: new Abstract: Memory selection for large language model (LLM) agents hinges on a fundamental question: How should the value of a memory unit be defined? Existing methods often approxima...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n103",
+      "title": "Quantifying Modality Contribution in Continuous User Memory",
+      "title_zh_hant": "量化連續使用者記憶中的模態貢獻",
+      "link": "https://arxiv.org/abs/2612.29118",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29118v1 Announce Type: new Abstract: Personalized desktop agents must transform continuous, multimodal traces of user activity into a memory that contains enough useful information for retrieval while remaini...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n104",
+      "title": "In STeP: Speculative Tensor Parallelism for Concurrent Heterogeneous Inference of LLMs",
+      "title_zh_hant": "In STeP：用於 LLM 並行異質推論的投機張量平行",
+      "link": "https://arxiv.org/abs/2612.27245",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27245v1 Announce Type: cross Abstract: Running dense, open-weight large language models on commercially accessible workstations or single-GPU cloud setups is increasingly desirable due to cost and privacy con...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n105",
+      "title": "Compile-on-Read or Compile-on-Write? A Hybrid Context Graph for Agentic Retrieval",
+      "title_zh_hant": "讀取時編譯或寫入時編譯？用於代理式檢索的混合上下文圖",
+      "link": "https://arxiv.org/abs/2612.27248",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27248v1 Announce Type: cross Abstract: AI agents increasingly rely on long-lived memory infrastructure to maintain context across sessions, tools, and users. Two architectural patterns dominate this design sp...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n106",
+      "title": "AnchorNav: Long-Horizon 3D Game Navigation with Persistent Memory and Waypoint-Conditioned Control",
+      "title_zh_hant": "AnchorNav：具持久記憶與航點條件控制的長程 3D 遊戲導航",
+      "link": "https://arxiv.org/abs/2612.27251",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27251v1 Announce Type: cross Abstract: Recent advances in multimodal agents have steadily improved autonomous game-playing, yet reliable long-range navigation in photorealistic 3D games remains challenging du...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n107",
+      "title": "Interpret Like A Radiologist: Deliberative (System 2) Inference for Medical Vision-Language Models",
+      "title_zh_hant": "像放射科醫師一樣解讀：醫療視覺語言模型的審慎（系統 2）推論",
+      "link": "https://arxiv.org/abs/2612.27418",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27418v1 Announce Type: cross Abstract: Radiologists balance rapid pattern recognition (System 1) with deliberate analytical thinking (System 2) to allocate effort based on findings they observe. However, exis...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n108",
+      "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
+      "title_zh_hant": "Penro 迴圈：有限上下文視窗內的無盡攀升",
+      "link": "https://arxiv.org/abs/2612.27532",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27532v1 Announce Type: cross Abstract: In a standard agent loop, context grows continuously as a task progresses. Even with prefix KV caching, repeatedly reading an expanding history incurs steep inference co...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n109",
+      "title": "StruJEPA for Elastic AI-RAN Inference: Structure-Masked Predictive Learning and Budget-Aware Deployment",
+      "title_zh_hant": "用於彈性 AI-RAN 推論的 StruJEPA：結構遮罩預測學習與預算感知部署",
+      "link": "https://arxiv.org/abs/2612.27688",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27688v1 Announce Type: cross Abstract: Deploying artificial intelligence (AI) in radio access networks (RANs) requires inference models that can adapt to dynamic computation budgets while meeting stringent la...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n110",
+      "title": "AutoDP: Automating Model Deployment on Heterogeneous Embedded Devices",
+      "title_zh_hant": "AutoDP：在異質嵌入式裝置上自動化模型部署",
+      "link": "https://arxiv.org/abs/2612.27689",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27689v1 Announce Type: cross Abstract: While deploying open-source AI models on embedded devices, we found that not all operators of the models are fully supported by inference engines on heterogeneous embedd...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n111",
+      "title": "Chigusa: Efficient Multiprogramming for Local Generative AI Applications with Cooperative Runtimes",
+      "title_zh_hant": "Chigusa：以協作式執行環境實現本地生成式 AI 應用的高效多程式執行",
+      "link": "https://arxiv.org/abs/2612.27712",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27712v1 Announce Type: cross Abstract: Users increasingly run generative AI (GenAI) inference on personal devices for cost, latency, and privacy reasons. As with traditional multiprogramming, they also want t...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n112",
+      "title": "Knowing Why Not to Answer: Evaluating Diagnostic Abstention of Video Agents over Long Egocentric Recordings",
+      "title_zh_hant": "知道為何不回答：評估影片代理於長篇第一人稱錄影中的診斷性棄答",
+      "link": "https://arxiv.org/abs/2612.27759",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.27759v1 Announce Type: cross Abstract: Wearable AI glasses continuously record hours of first-person video, enabling personal memory assistants that answer questions about a wearer's past. Because users query...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n113",
+      "title": "Keeping a Public Story Straight: Memory Interventions for LLM Agents in AIWolf",
+      "title_zh_hant": "維持公開說法一致：AIWolf 中 LLM 代理的記憶介入",
+      "link": "https://arxiv.org/abs/2612.28207",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28207v1 Announce Type: cross Abstract: Agents in multi-agent dialogue must maintain a consistent public account of their own actions and observations to avoid being perceived as unreliable or deceptive. In ni...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n114",
+      "title": "FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search",
+      "title_zh_hant": "FlowShard：打破 GPU 圖搜尋中的序列化瓶頸",
+      "link": "https://arxiv.org/abs/2612.28755",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28755v1 Announce Type: cross Abstract: GPU graph-based ANNS exposes abundant parallelism in neighbor expansion and distance computation, but its per-query search loop is often limited by stateful candidate ma...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n115",
+      "title": "GCFSim: Learning Goal-Conditioned Functional Similarity for Mobile GUI Navigation",
+      "title_zh_hant": "GCFSim：為行動 GUI 導航學習目標條件化功能相似度",
+      "link": "https://arxiv.org/abs/2612.28910",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28910v1 Announce Type: cross Abstract: GUI agents trained on large corpora of mobile trajectories can solve diverse user tasks, yet adapting them to a specific application without increasing inference latency...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n116",
+      "title": "Project Alicization Technical Report: Building ALICE, a Modular Full-Duplex AI Companion with Long-Term Memory and Expressive Speech",
+      "title_zh_hant": "Project Alicization 技術報告：打造具長期記憶與表達性語音的模組化全雙工 AI 夥伴 ALICE",
+      "link": "https://arxiv.org/abs/2612.28911",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28911v1 Announce Type: cross Abstract: Full-duplex voice agents need sub-second interruption handling alongside multi-second reasoning and tool use. Project Alicization implements ALICE, a modular voice runti...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n117",
+      "title": "When Money Cannot Buy Compute: Model Design, Competition and Subsidies in the LLM Market",
+      "title_zh_hant": "當金錢買不到算力：LLM 市場中的模型設計、競爭與補貼",
+      "link": "https://arxiv.org/abs/2612.28958",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.28958v1 Announce Type: cross Abstract: Some governments restrict the computing power used to train large language models, and others subsidize it. When can a subsidy offset a restriction? In our model, develo...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n118",
+      "title": "MultiProjHD: Projection-Aligned Unsupervised HDC Ensembles for Efficient Edge Inference",
+      "title_zh_hant": "MultiProjHD：投影對齊的非監督式 HDC 集成，用於高效邊緣推論",
+      "link": "https://arxiv.org/abs/2612.29011",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29011v1 Announce Type: cross Abstract: Embedded systems often need to learn from unlabeled data under tight resource constraints. Hyperdimensional computing (HDC) is attractive for this setting, but unsupervi...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n119",
+      "title": "J2List: Two-Level Listwise Scoring with JEV for Long-Document Reranking",
+      "title_zh_hant": "J2List：以 JEV 進行兩層清單式評分以重排長文件",
+      "link": "https://arxiv.org/abs/2612.29110",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29110v1 Announce Type: cross Abstract: Long-document reranking requires identifying relevant evidence and comparing documents, but independently scoring every block incurs substantial inference overhead. We p...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n120",
+      "title": "Building Agentic Inference Platforms: The Case for Storage",
+      "title_zh_hant": "建構代理式推論平台：為何需要儲存",
+      "link": "https://arxiv.org/abs/2612.29155",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.29155v1 Announce Type: cross Abstract: Agentic workloads have changed the memory profile of LLM inference: sessions persist across many turns and spend much of their wall-clock time waiting on tool calls and...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n121",
+      "title": "Continuation-Guided LLM Evolution of Program Policies and Goal Compilers in Craftax",
+      "title_zh_hant": "延續引導式 LLM 演化：Craftax 的程式策略與目標編譯器",
+      "link": "https://arxiv.org/abs/2611.19537",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2611.19537v2 Announce Type: replace Abstract: Coding agents can synthesize and optimize code-based policies from simulator feedback, allowing the resulting program to act with zero inference model calls. But for l...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n122",
+      "title": "ESEA: Error-Aware Sparse Expert Allocation for Efficient Diffusion MoE Inference",
+      "title_zh_hant": "ESEA：錯誤感知的稀疏專家配置，實現高效擴散 MoE 推論",
+      "link": "https://arxiv.org/abs/2611.36930",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2611.36930v2 Announce Type: replace Abstract: Mixture-of-Experts (MoE) has emerged as a promising paradigm for scaling diffusion models, yet activating a fixed number of experts for all tokens leaves computational...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n123",
+      "title": "WorkMem: Evolving Workspace Memory for Long-Horizon Agents",
+      "title_zh_hant": "WorkMem：為長時程代理演化工作區記憶",
+      "link": "https://arxiv.org/abs/2612.20547",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.20547v2 Announce Type: replace Abstract: Long-horizon agents must carry work across sessions while goals, decisions, and constraints evolve. Since new user instructions rarely restates this history, agents mu...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n124",
+      "title": "KernelRank: Benchmarking LLM Kernel Optimization for RSI Infrastructure across GPU, PPU, and NPU",
+      "title_zh_hant": "KernelRank：跨 GPU、PPU 與 NPU 的 RSI 基礎設施 LLM 核心優化評測",
+      "link": "https://arxiv.org/abs/2612.24105",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.24105v2 Announce Type: replace Abstract: As AI applications demand more computation, faster kernels can reduce the cost of training and running models. Autonomous kernel optimization is a foundational capabil...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n125",
+      "title": "Robust and Efficient Zeroth-Order LLM Fine-Tuning via Adaptive Bayesian Subspace Optimizer",
+      "title_zh_hant": "透過自適應貝氏子空間優化器實現穩健高效的零階 LLM 微調",
+      "link": "https://arxiv.org/abs/2601.01452",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2601.01452v5 Announce Type: replace-cross Abstract: Fine-tuning large language models (LLMs) with zeroth-order (ZO) optimization reduces memory by approximating gradients through function evaluations. However, exi...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n126",
+      "title": "SHARD for dense retrieval under joint limits on comparable pairs and residual keys",
+      "title_zh_hant": "SHARD：在可比對配對與殘差鍵的聯合限制下進行密集檢索",
+      "link": "https://arxiv.org/abs/2606.27976",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2606.27976v4 Announce Type: replace-cross Abstract: Purpose. A shared orthogonal key lets a vector store compute residual inner products between documents. We ask which groups should share a key when the owner lim...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n127",
+      "title": "Retrieved but Not Delivered: Multimodal Memory Delivery for Long-Term Agents",
+      "title_zh_hant": "已檢索卻未送達：長期代理的多模態記憶遞送",
+      "link": "https://arxiv.org/abs/2609.32590",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2609.32590v2 Announce Type: replace-cross Abstract: Work on memory for multimodal agents optimises what is written, updated and retrieved. Between retrieval and the answer is a stage that multimodal memory evaluat...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n128",
+      "title": "Video-as-Weights: Compiling a Video Once into Parametric and Token Memory",
+      "title_zh_hant": "影片即權重：將影片一次編譯為參數化與符元記憶",
+      "link": "https://arxiv.org/abs/2611.28221",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2611.28221v2 Announce Type: replace-cross Abstract: Vision-language models (VLMs) represent videos as thousands of visual tokens, creating a large key-value cache whose memory grows with video length. At the same...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n129",
+      "title": "Quantum Memory beyond Classical Bounds for Long-Context Language Models",
+      "title_zh_hant": "超越古典界限的量子記憶，用於長上下文語言模型",
+      "link": "https://arxiv.org/abs/2612.16703",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.16703v3 Announce Type: replace-cross Abstract: How language models retain an ever growing context within limited memory is a major challenge in long-context tasks. This paper explores the potential of quantum...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n130",
+      "title": "QiMeng-KernelAgent: Closing the Feedback-Action Loop for High-Performance Kernel Generation",
+      "title_zh_hant": "QiMeng-KernelAgent：閉合回饋與行動迴路，實現高效能核心生成",
+      "link": "https://arxiv.org/abs/2612.18369",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.18369v2 Announce Type: replace-cross Abstract: High-performance GPU kernels are critical to modern AI systems, yet their development traditionally requires substantial hardware expertise. Recent large languag...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n131",
+      "title": "CERCL: Offline Context Engineering for Single-Inference Root Cause Localization in Microservices",
+      "title_zh_hant": "CERCL：以離線上下文工程實現微服務單次推論的根本原因定位",
+      "link": "https://arxiv.org/abs/2612.25183",
+      "source": "arXiv cs.AI",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T13:00:00+08:00",
+      "summary": "arXiv:2612.25183v2 Announce Type: replace-cross Abstract: Root cause localization (RCL) identifies the service, pod, or node responsible for a microservice incident and is a core component of automated AIOps pipelines f...",
+      "importance_score": 72,
+      "importance_reasons": [
+        "source:arxiv+20",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "research / paper+16",
+        "AI infrastructure+16"
+      ]
+    },
+    {
+      "code": "/n132",
+      "title": "Fed officials united on inflation fight, but keeping rate view cards close - Reuters",
+      "title_zh_hant": "聯準會官員團結抗通膨，但對利率看法守口如瓶 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQemV5WG1uN21pcm03bXpqUkxVeUw0N2hCLUtGaFEwSmtVWFFld253YmFhaXBuRy1haVF4VVl2V05Qd2lQN1VXUXpta0E2MmhfdGtJci1LaG9KdTFRVW5ETVplOFpfS2E1cUZObWdQdEdtOWR5UGV6am1qWVZrV3FPakQyeGNiaVQybVpJWlc1V0ctWkljbWwxSA?oc=5",
       "source": "Reuters Markets via Google News",
       "category_key": "markets",
       "category_label": "Markets",
-      "published_at": "2026-12-17T20:07:38+08:00",
-      "summary": "Brazil central bank sees inflation topping 6% as growth outlook darkens Reuters",
+      "published_at": "2026-12-18T01:56:45+08:00",
+      "summary": "Fed officials united on inflation fight, but keeping rate view cards close Reuters",
       "importance_score": 72,
       "importance_reasons": [
         "source:reuters+22",
@@ -892,52 +2517,92 @@
       ]
     },
     {
-      "code": "/n47",
-      "title": "Philippine central bank raises key interest rate by 25 basis points to curb inflation - Reuters",
-      "title_zh_hant": "菲律賓央行升息25個基點以抑制通膨 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNUmlRa2hJWTFJekdZNVNjVlRKeElTZGcwODAwY1FxcmRDUGJqSGZJano3aHRMOERlV19wTzdqYVg0VjZoVGVMUm9Vc0RpenlFNGhEdDFoOUlWczFwR0NCSHdYMHRHRzdaZmxiNGVUZ1ZybXJBbVVFbl9GbnFCb0cwNS1QVWc2UUY5dHdEMjNiclF4dGlROTZJYXEtajh2VDJuM0pybzFQR0lFRDBMWTRfMDA1WndJbVE?oc=5",
-      "source": "Reuters Taiwan Supply Chain via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-17T16:10:01+08:00",
-      "summary": "Philippine central bank raises key interest rate by 25 basis points to curb inflation Reuters",
-      "importance_score": 72,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=24h+4",
-        "category:markets+8",
-        "rates / central banks+20",
-        "macro data+18"
-      ]
-    },
-    {
-      "code": "/n48",
-      "title": "Stocks surge, Nasdaq jumps about 4% as tech powers rally - Reuters",
-      "title_zh_hant": "科技股領漲，美股大漲、納斯達克攀升約4% - 路透",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA4MGR2NWx1VGlRVlVRNE1kZm9RanVhMUphZ2I2ck1QQXRmQnNZUnhnXzA1OUtURkI2dk1ad1pVNzZLdkphQWxKaVVTNnBOM09UcVJYY1E4R0hXenpGX3dQbTVtY0Vaams2blh4bnJLcnNWdmFPV1AtWXFB?oc=5",
-      "source": "Reuters Taiwan Supply Chain via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-18T07:26:15+08:00",
-      "summary": "Stocks surge, Nasdaq jumps about 4% as tech powers rally Reuters",
+      "code": "/n133",
+      "title": "Newsweek files class action against OpenAI over AI training - Reuters",
+      "title_zh_hant": "《新聞週刊》就 AI 訓練對 OpenAI 提起集體訴訟 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPWktuTzFxLW05VVE4R0cwemlUb3J3X2tfT29UYnlITXpvSzRlY0h0cEJDc3NnM3dTbTh1Vy1RWm5BOTFkaGo4RGN5TjduMkNwSEROLWJSSkpmbk5fQ2JUU2g0MHEyNExScjc5NzBRSlBzYUFWZ3lhMU1FV2VYcFBid0QxSTQtZG1RbXp1T1p5VjJmLWlvNkQzZUlkWlVSSC1QZTJ5QWhNLXBWSGZiaWRNM2xR?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-18T01:13:22+08:00",
+      "summary": "Newsweek files class action against OpenAI over AI training Reuters",
       "importance_score": 71,
       "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=24h+4",
+        "category:ai_intelligence+10",
+        "frontier model / release+25",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n134",
+      "title": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says - AP News",
+      "title_zh_hant": "海事監測機構：與沙烏地有關的油輪在吉布地外海仍浮於水面但起火 - 美聯社",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNTEJUbFBvQVdab2wwdmJhVnNMQVA2bzNHSnN5SUptbTNOX1lrNGdnMFFNVGNlQVNtejc3THBGLUlKUXQtRERCUUdYSmdiVjN5YkFXaHczTWpySkpleEh6LURCVEdPc1QtYmV1TEZZQmJfa0xsWlJsdHgyVmY2QlpKcHBlQldGWVU2TkxHMGQwdUhqWDg4?oc=5",
+      "source": "AP Top via Google News",
+      "category_key": "breaking",
+      "category_label": "突發重點",
+      "published_at": "2026-12-18T18:12:00+08:00",
+      "summary": "Saudi-linked oil tanker still afloat but on fire off Djibouti, maritime monitor says AP News",
+      "importance_score": 70,
+      "importance_reasons": [
+        "source:ap+20",
+        "fresh:<=6h+18",
+        "category:breaking+8",
+        "markets / macro+14",
+        "fatalities / disaster scale+10"
+      ]
+    },
+    {
+      "code": "/n135",
+      "title": "Gold rises from two-week low as dollar eases, Fed outlook caps gains - Reuters",
+      "title_zh_hant": "美元走軟帶動金價自兩週低點反彈，聯準會展望限制漲幅 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-18T03:08:37+08:00",
+      "summary": "Gold rises from two-week low as dollar eases, Fed outlook caps gains Reuters",
+      "importance_score": 70,
+      "importance_reasons": [
         "source:reuters+22",
-        "fresh:<=2h+25",
+        "fresh:<=24h+4",
         "category:markets+8",
+        "rates / central banks+20",
         "market move+16"
       ]
     },
     {
-      "code": "/n49",
-      "title": "Nike misses sales estimates as record China slump clouds Hill's turnaround - Reuters",
-      "title_zh_hant": "Nike銷售未達預期，中國創紀錄低迷籠罩Hill轉型 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQaWJ2cms3SUc0REhHNlZsX0Q1OEswTGtXOURJa3M0dUI3YUFpYXcxMjhuUHUxSjRRVXBIdHpvTVpSbUw1dkFFWlB4c1plYzJhY0UwWkJkQ196bFN2RVl3ZjFIYVF4NXpEWTVkMkRaWV9rd0I0ZEtub3AyV1c0bjgxeVdONjR5U3VSX0pTLVhhSjRKSW5yR3VETThLRklYM3lNZ1R0Zlgzd3BjOTNWTFhHSHV5NXY2UzVmUjAwMU5jSnhKZENoZFUtRG1VVkk?oc=5",
+      "code": "/n136",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "title_zh_hant": "輝達董事會明年須就晶片走私公開作證",
+      "link": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "source": "TechCrunch",
+      "category_key": "business_tech",
+      "category_label": "商業科技",
+      "published_at": "2026-12-18T01:42:57+08:00",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "importance_score": 70,
+      "importance_reasons": [
+        "source:techcrunch+12",
+        "fresh:<=24h+4",
+        "category:business_tech+6",
+        "semiconductors / Taiwan supply chain+18",
+        "policy / regulation+16",
+        "geopolitical risk+14"
+      ]
+    },
+    {
+      "code": "/n137",
+      "title": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire - Reuters",
+      "title_zh_hant": "烏克蘭在美國斡旋的節日停火前一週攻擊克里米亞大橋 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNM3psb1ozbXo1NFR4eEJEM090MFJCYXJ5TDJPeDVCWE1xcmtobkhOUUJtS0N6UmV5ZlZ3TjRKMnprZ1RFVGZKYkZQQ04zX0NmbXdGX2FvRGdXdVRfN2JsemFZb2Fvay15dW04X0VpWFplVlJaTkVQaExiTzJzMDlrQ2pPalY2NVpib3gyaEhUaEd5Sl91TnFRUHlXc3REZWtaNkxJSzl1LS1lNzBXRmhF?oc=5",
       "source": "Reuters Top via Google News",
       "category_key": "breaking",
       "category_label": "突發重點",
-      "published_at": "2026-12-18T07:44:40+08:00",
-      "summary": "Nike misses sales estimates as record China slump clouds Hill's turnaround Reuters",
+      "published_at": "2026-12-18T20:57:16+08:00",
+      "summary": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire Reuters",
       "importance_score": 69,
       "importance_reasons": [
         "source:reuters+22",
@@ -947,15 +2612,34 @@
       ]
     },
     {
-      "code": "/n50",
-      "title": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt - Reuters",
-      "title_zh_hant": "川普稱迄今對Fed的Warsh失望，降息有助償債 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQV05rQzZqcjlTQXVYYklZdXNwTlhZZ3FsS0NjVmllNjZYSDloQ09xeXQ0S2J0aFdlM2wydWR2LURvNndpXzU0R29ZQlkxT0R6eDlkV3UzV2hfODBzbUNNT0N3NVZSM05sRnlZb3ZkMV9VLW5YTUtQNDZsdXktNDRKMV9pa2V2MUhkQnNvZmVFbk16elpJTkIyTFc5WTZFZnE5c21TTWU3bXcxZk8wWDZ5V0lMdG1HblZYTEx4bHRlTThpQUV6aHhGM2xIRlo?oc=5",
-      "source": "Reuters Markets via Google News",
+      "code": "/n138",
+      "title": "Meta loses legal challenge against Ofcom's Online Safety Act fines",
+      "title_zh_hant": "Meta 挑戰 Ofcom《線上安全法》罰款敗訴",
+      "link": "https://www.bbc.co.uk/news/articles/cm4gnnnyq5pzo?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Top News",
+      "category_key": "breaking",
+      "category_label": "突發重點",
+      "published_at": "2026-12-18T20:26:05+08:00",
+      "summary": "Meta claims the regulator's ability to fine companies based on global revenue is \"disproportionate\".",
+      "importance_score": 68,
+      "importance_reasons": [
+        "source:bbc+16",
+        "fresh:<=6h+18",
+        "category:breaking+8",
+        "policy / regulation+16",
+        "major company decision+10"
+      ]
+    },
+    {
+      "code": "/n139",
+      "title": "AI boom fuels stronger Dutch economic growth, central bank says - Reuters",
+      "title_zh_hant": "央行：AI 熱潮推動荷蘭經濟更強勁成長 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQN1o2M3U4SlI5VTI2MENHcV9ZYkZybWhNRlRRRjJtRTZwT01Ec09NVG9Na1lIU01uRlZFSVl2ak4wckdRend2aXlvY3ZSWnRQWU1YU05tYXB4M0pta0FvTEFxNHgyeWo3bHMxTW5SS1MzUmt0OE1OQkRFUW04VDIyUzRncHdxVVV3Q3ByTU1oRHROa0t2eVdMRU9nY3REenBfdFIyOTNobEp1VlhiNlc1ZnU1X1R0dw?oc=5",
+      "source": "Reuters Taiwan Supply Chain via Google News",
       "category_key": "markets",
       "category_label": "Markets",
-      "published_at": "2026-12-18T06:16:06+08:00",
-      "summary": "Trump 'disappointed so far' with Fed's Warsh, says rate cuts could help pay down debt Reuters",
+      "published_at": "2026-12-18T18:35:36+08:00",
+      "summary": "AI boom fuels stronger Dutch economic growth, central bank says Reuters",
       "importance_score": 68,
       "importance_reasons": [
         "source:reuters+22",
@@ -965,71 +2649,15 @@
       ]
     },
     {
-      "code": "/n51",
-      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
-      "title_zh_hant": "Lutnick：將要求科技業「鎖死」走私到中國的晶片與GPU",
-      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
-      "source": "TechCrunch",
-      "category_key": "business_tech",
-      "category_label": "商業科技",
-      "published_at": "2026-12-18T03:55:41+08:00",
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
-      "importance_score": 68,
-      "importance_reasons": [
-        "source:techcrunch+12",
-        "fresh:<=6h+18",
-        "category:business_tech+6",
-        "semiconductors / Taiwan supply chain+18",
-        "geopolitical risk+14"
-      ]
-    },
-    {
-      "code": "/n52",
-      "title": "Peterson: The financial system’s biggest cyber risk is the Fed’s $5 trillion-a-day Venmo on steroids",
-      "title_zh_hant": "Peterson：金融體系最大網安風險是Fed每日5兆美元、類「強化版Venmo」系統",
-      "link": "https://www.cnbc.com/2026/12/17/fedwire-outage-bank-payments-cyber-risk-ai.html",
-      "source": "CNBC Top News",
-      "category_key": "breaking",
-      "category_label": "突發重點",
-      "published_at": "2026-12-18T03:27:45+08:00",
-      "summary": "Recent cyberattacks on financial firms raise questions about the most important financial institution of all. Are the systems at the Federal Reserve safe?",
-      "importance_score": 68,
-      "importance_reasons": [
-        "source:cnbc+14",
-        "fresh:<=6h+18",
-        "category:breaking+8",
-        "markets / macro+14",
-        "security / cyber risk+14"
-      ]
-    },
-    {
-      "code": "/n53",
-      "title": "US Commerce Secretary faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
-      "title_zh_hant": "美商務部長火爆聽證會拒擔Nvidia晶片走私責任，面臨下台呼聲",
-      "link": "https://www.bbc.co.uk/news/articles/c5dj11rl8jz9o?at_medium=RSS&at_campaign=rss",
-      "source": "BBC Top News",
-      "category_key": "breaking",
-      "category_label": "突發重點",
-      "published_at": "2026-12-18T07:22:33+08:00",
-      "summary": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
-      "importance_score": 67,
-      "importance_reasons": [
-        "source:bbc+16",
-        "fresh:<=2h+25",
-        "category:breaking+8",
-        "semiconductors / Taiwan supply chain+18"
-      ]
-    },
-    {
-      "code": "/n54",
-      "title": "Lutnick says chip-tracking requirement in the works - Reuters",
-      "title_zh_hant": "Lutnick：晶片追蹤要求正在研擬 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZDRWbzlVUUcwaU5vcUNYZUFqQUwyampnZ2VCckxpLUNxOFlMem5odVVyVjJSQ3dlWXJBSnUtbEtBTmxLeDZLcFgtZDBRLXlSNVVXakNVdEx1aF9xWGdPemxoWEZrbTZqbjR0U1I5UXRRdXpoeVNiUi1JTEhFM2tJVEhyeXFNWXE3Wi1Db0t2MA?oc=5",
+      "code": "/n140",
+      "title": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say - Reuters",
+      "title_zh_hant": "消息人士：美國司法部欲訊問盧特尼克副手，了解其在輝達晶片走私調查中的角色 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQUjltc0VjNDBEQmpXdWJjMTFqTjNNci1OTGRROWJ4UDV1cGJmWjRkSmg2UHFaRGNiaDdPR01KVV91TFZZWEpQeW1TX3dTRWNYLVF5bC1tdE5tTS1ranN6UHNKc3Q0Z05FX3Q4RnFDbmx4eVc1dEpjaWFhTWxnbDhwNXM2X1lpSEJTelZxTFJZOGFlUFc1dE9sbDc0bXRiUFgxTm0tMWZXWkpzSVJPczE5R0N6MV9icGxKRXZ3QmJWd04?oc=5",
       "source": "Reuters Markets via Google News",
       "category_key": "markets",
       "category_label": "Markets",
-      "published_at": "2026-12-18T05:28:57+08:00",
-      "summary": "Lutnick says chip-tracking requirement in the works Reuters",
+      "published_at": "2026-12-18T19:34:47+08:00",
+      "summary": "US Justice Department sought to question Lutnick lieutenant over role in Nvidia chip smuggling probe, sources say Reuters",
       "importance_score": 66,
       "importance_reasons": [
         "source:reuters+22",
@@ -1039,87 +2667,195 @@
       ]
     },
     {
-      "code": "/n55",
-      "title": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal - Reuters",
-      "title_zh_hant": "商務部長Lutnick面臨跨黨派怒火，推卸Nvidia醜聞責任 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMjgzZE03NmFIYUtfSlVEWXNhaGtaTm1iejItVGtNaGp6aW1LUGVVMUtndXVtYTdQTmljamRINmVZZ1JCb1JmbmZJUXE5Nkd4aTc5RVh4aFJoTmxHa2ZlTzJlekdybUdjX2VCcnV0Y1VlVjh3b0Fid2VSbHltS3NLYjh4bkpEdlZOYU5xYzdsQzdmRm9FOUx6Vkk4cmdLdlNXZGh2c3d1QjN0VjNiTzVKZVFGZw?oc=5",
-      "source": "Reuters Business via Google News",
-      "category_key": "business_tech",
-      "category_label": "商業科技",
-      "published_at": "2026-12-18T05:20:58+08:00",
-      "summary": "Commerce Secretary Lutnick, facing bipartisan anger, deflects blame for Nvidia scandal Reuters",
+      "code": "/n141",
+      "title": "ECB policymakers sparred over higher inflation projections, sources say - Reuters",
+      "title_zh_hant": "消息人士：歐洲央行決策者對較高通膨預測意見分歧 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-18T18:49:46+08:00",
+      "summary": "ECB policymakers sparred over higher inflation projections, sources say Reuters",
+      "importance_score": 66,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=6h+18",
+        "category:markets+8",
+        "macro data+18"
+      ]
+    },
+    {
+      "code": "/n142",
+      "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally - Reuters",
+      "title_zh_hant": "華爾街下週展望：通膨數據領銜假期縮短週，投資人期盼耶誕行情 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-18T18:07:09+08:00",
+      "summary": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally Reuters",
+      "importance_score": 66,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=6h+18",
+        "category:markets+8",
+        "macro data+18"
+      ]
+    },
+    {
+      "code": "/n143",
+      "title": "Inflation-wary Germans keep wallets shut for Christmas in hit to retailers - Reuters",
+      "title_zh_hant": "憂心通膨的德國人耶誕節緊縮荷包，打擊零售商 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVg1UmVidUpBNjdRRm54NzdzVktuUEJtcE1uUFN1YUpDRS1XV0tjMzFyNGVzN3lLMlpURTNXSGJZTnZDRFloa2FpaEppME8teDZ4WUtjT0xPaHdmTVptOTdUNkhmS3dDWlFGcUlqbVVEVjUtY1lfUHFPUEpobF9UMXp4YzVobmhZd002cHlJRXEwQXJFMzRMajJDNV9ORGU1dVRQLVl5d0Z1QWRDWi1BQlJ2UjRXclQtTnIxOHc5eGdHdjg?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-18T16:46:17+08:00",
+      "summary": "Inflation-wary Germans keep wallets shut for Christmas in hit to retailers Reuters",
+      "importance_score": 66,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=6h+18",
+        "category:markets+8",
+        "macro data+18"
+      ]
+    },
+    {
+      "code": "/n144",
+      "title": "Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen - Reuters",
+      "title_zh_hant": "AI 疑慮未消股市漲跌互見；歐洲央行與日本央行推升歐元、日圓 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-18T20:19:06+08:00",
+      "summary": "Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen Reuters",
       "importance_score": 64,
       "importance_reasons": [
         "source:reuters+22",
         "fresh:<=6h+18",
+        "category:markets+8",
+        "market move+16"
+      ]
+    },
+    {
+      "code": "/n145",
+      "title": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023 - Reuters",
+      "title_zh_hant": "日本央行如預期升息後日圓震盪，美元創 2023 年以來最佳連漲 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNeTZoQmU0dFVoRGNpbnRSMmV6aHZYRUpBWU1Yanc3eE1rUmVvRWN2VXFMNlhmdHp1U2FNSmE0VnRvZzNHdVNFcVZadU5RZ3BLR2lzamhoYTRfVWE1SUREOEstZ1h2RXBIdXBvbERvRXNLTGdsaDlveEpNYlpYUGQtWkpZUmlsOFhhcXlxT0dORThIbjFpT0tZNVhYMlVGWFNfbWh6am81WkczaXE2?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-18T20:19:02+08:00",
+      "summary": "Yen wavers after BOJ delivers expected hike, dollar on best run since 2023 Reuters",
+      "importance_score": 64,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=6h+18",
+        "category:markets+8",
+        "market move+16"
+      ]
+    },
+    {
+      "code": "/n146",
+      "title": "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment - Reuters",
+      "title_zh_hant": "原油上漲與 AI 股反彈壓抑情緒，印度股市週線收跌 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGdjTGl6NDg3aG9qaGRzY0VRTkJnQkVpV3N6YkRocWFUT0MxM3I1LTBValBSSnJ2d1ppU05WdE9QcE4tckVTRi1vano3MWZTazN5NXZDS2RRS1Z6U20wRklLWTM5OGplNDNENmNkV3hyd0NyV1NSanZuYk02c2xQY3hOLVNIME95RWUtaDRpX0w4Rm45TUNTa25TZnZ6UXI5bGl1aVBzZklhX3Y5?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-18T18:29:26+08:00",
+      "summary": "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment Reuters",
+      "importance_score": 64,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=6h+18",
+        "category:markets+8",
+        "market move+16"
+      ]
+    },
+    {
+      "code": "/n147",
+      "title": "Indian rupee slips to one-week low on dollar rally, debt outflows - Reuters",
+      "title_zh_hant": "美元走強與債市資金外流，印度盧比跌至一週低點 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQMk5DZTFFMkJ4YjBCT2kyLVV5NW5ZNlA4TWNqUDZERnRpVzE0VXVvWFJSa2JIdEg2VzBMQW9QQVZlVjlRQmwxMzlmSVNwMTBSd0paOWhKTkdvR0VMLUxfd1p2VlVlaVE4TVRscmdhQTZkRkM2RWRNN210aW56UVNYdUpHSkRFbWhzWFdOY3MzaVAxdHZzSy1N?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-18T18:08:06+08:00",
+      "summary": "Indian rupee slips to one-week low on dollar rally, debt outflows Reuters",
+      "importance_score": 64,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=6h+18",
+        "category:markets+8",
+        "market move+16"
+      ]
+    },
+    {
+      "code": "/n148",
+      "title": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts - Reuters",
+      "title_zh_hant": "獨家：中國與印度煉油商尋求放寬波斯灣石油合約條款 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNRFVsSEs4N1hmS3hrbE02QTJISm8tR2lYX3c3TmpENDEwNkN1b2t6UnFNMm0tMFh0NElXT0RRRU56alVxNjZlNTJPUERuVWpXYzF2RGxaeTdXTXhjVl9aNVFEZVNTSFJmX3NMeTVqT2t1ZVhtWmVrQlhycGhEVGJCb2NVS3dwMjFDckZwSkhBdy1EekJUNFRTcG16TlZJbWU2NXhJVmx3RFI1SGRHZGtIcWdR?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-18T18:06:29+08:00",
+      "summary": "EXCLUSIVE: Chinese, Indian refiners seek to loosen terms in Gulf oil contracts Reuters",
+      "importance_score": 64,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=6h+18",
+        "category:markets+8",
+        "market move+16"
+      ]
+    },
+    {
+      "code": "/n149",
+      "title": "China stocks lose their lustre as AI euphoria gives way to hard reality - Reuters",
+      "title_zh_hant": "AI 狂熱回歸現實，中國股市失色 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPRWdocFh6VFRFYzRIUUt0QU56R0NYUEt3MGFXbG1ad1Mxb2tNSnZMbHRueFdvQ3V2RVFDN2VTa2ExdHhmYmZaMWpXb0Y3cDVfVHFEQlN2eEk2RW1RVDZ6eWE5eHMtM09XYjBWcnN6MTNHdl8wMlhISG9haldmNEg4Rk9KZXB1RzZUOVNDQ3lRUXU5eUp0OFBXRDNONGlEUWtyYmo1dDJNczhFOEQwT1U0UWtKTEoxOVlDcEE?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-18T16:36:28+08:00",
+      "summary": "China stocks lose their lustre as AI euphoria gives way to hard reality Reuters",
+      "importance_score": 64,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=6h+18",
+        "category:markets+8",
+        "market move+16"
+      ]
+    },
+    {
+      "code": "/n150",
+      "title": "Nvidia is making AI cloud providers police their customers’ customers, documents show",
+      "title_zh_hant": "文件顯示：輝達要求 AI 雲端供應商監管客戶的客戶",
+      "link": "https://www.cnbc.com/2026/12/18/nvidia-ai-cloud-compliance.html",
+      "source": "CNBC Technology",
+      "category_key": "business_tech",
+      "category_label": "商業科技",
+      "published_at": "2026-12-18T21:49:13+08:00",
+      "summary": "Nvidia is now asking cloud providers to report known or suspected violations of export controls, according to documents seen by CNBC.",
+      "importance_score": 63,
+      "importance_reasons": [
+        "source:cnbc+14",
+        "fresh:<=2h+25",
         "category:business_tech+6",
         "semiconductors / Taiwan supply chain+18"
       ]
     },
     {
-      "code": "/n56",
-      "title": "Amtech Systems Inc (ASYS.OQ) | Stock Price & Latest News - Reuters",
-      "title_zh_hant": "Amtech Systems Inc（ASYS.OQ）｜股價與最新新聞 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE83b0psMTBLNGRvSlpNUEVqVlN4Ul84NGdjbThoQjNYMi0yWDRyeG1jWEw5M0JSdzljemF3b21sajh6WkNEV0JiZnp5Q2NsdTZKaGw4dENzcFowb1dBc2RuUDJpeXp4NDFwVk02M1RDaw?oc=5",
-      "source": "Reuters Taiwan Supply Chain via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-18T05:09:10+08:00",
-      "summary": "Amtech Systems Inc (ASYS.OQ) | Stock Price & Latest News Reuters",
-      "importance_score": 64,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=6h+18",
-        "category:markets+8",
-        "market move+16"
-      ]
-    },
-    {
-      "code": "/n57",
-      "title": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns - Reuters",
-      "title_zh_hant": "中東油輪遇襲引發供應疑慮，油價收漲4% - 路透",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-      "source": "Reuters Markets via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-18T04:01:35+08:00",
-      "summary": "Oil prices settle up 4% as Middle East tanker attacks fan supply concerns Reuters",
-      "importance_score": 64,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=6h+18",
-        "category:markets+8",
-        "market move+16"
-      ]
-    },
-    {
-      "code": "/n58",
-      "title": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase - Reuters",
-      "title_zh_hant": "伊朗：兩艘油輪在石油轉運時觸雷，屬荷姆茲新管理階段 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZjdGYVFpeTZ4SEptWGdFM2c3MldXVGhwQk5Vc3dTbXE3WTRqbGtEWTVxZkZlQkRUNVhrU1p3eU1RTmRsRGVCQ05IUVdEUnNZZG1iRkxKcENyUEd6RHZuMzVfbUF0bFlWNHJENXVIODlOd2FwVTZzQ09zX2RtajhBNEVWd1JzZ0VlWkF3X2MwbC04Z0lENlhycV9idktCUFBYMXZ0aEtyaDRIMnRibG11R29aYUZZaWdEako4aUxn?oc=5",
-      "source": "Reuters Markets via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-18T02:39:28+08:00",
-      "summary": "Iran says two tankers hit mines during oil transfers as part of new Hormuz management phase Reuters",
-      "importance_score": 64,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=6h+18",
-        "category:markets+8",
-        "market move+16"
-      ]
-    },
-    {
-      "code": "/n59",
-      "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-      "title_zh_hant": "Micron財報優於預期、營收暴增逾四倍，股價仍跌",
-      "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+      "code": "/n151",
+      "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+      "title_zh_hant": "Darden Restaurants 股價因 Uber Eats 合作與 Olive Garden 回彈而上揚",
+      "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
       "source": "CNBC Markets",
       "category_key": "markets",
       "category_label": "Markets",
-      "published_at": "2026-12-18T07:21:06+08:00",
-      "summary": "Micron is in the midst of a growth surge due to AI demand and price hikes for memory.",
+      "published_at": "2026-12-18T21:41:33+08:00",
+      "summary": "Darden Restaurants reported same-store sales growth of 3% for its fiscal second quarter.",
       "importance_score": 63,
       "importance_reasons": [
         "source:cnbc+14",
@@ -1129,51 +2865,51 @@
       ]
     },
     {
-      "code": "/n60",
-      "title": "ECB raises rates and opens door to further hike as inflation rises - Reuters",
-      "title_zh_hant": "通膨升溫，ECB升息並為進一步升息留餘地 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNQlhiMFJJand6dEROZ0YwbHpMa3NkdGlkU29wQ180N2o4Y1JCM0d6QUJfbzdvU1d2dmlDZ09jRms0ZjdpdWtOcGU1WlBmN2Q2NWJjZzdZOF9oMzRHNi1lZVJDTWFuX1d3NzE2SHFVaXEzV2libUstVTY1V18xXzZPdTlZSWpNb01pd1lzWm1PWUN4X1lsUkE?oc=5",
-      "source": "Reuters Markets via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-18T01:36:34+08:00",
-      "summary": "ECB raises rates and opens door to further hike as inflation rises Reuters",
-      "importance_score": 58,
+      "code": "/n152",
+      "title": "Chocolate, beer and auto parts once fueled this corner of the Rust Belt. Now comes Micron’s $100 billion AI chip bet",
+      "title_zh_hant": "巧克力、啤酒與汽車零件曾支撐鐵鏽帶這一隅，如今則是美光 1,000 億美元的 AI 晶片豪賭",
+      "link": "https://www.cnbc.com/2026/12/18/microns-100-billion-ai-chip-bet-comes-for-new-yorks-rust-belt.html",
+      "source": "CNBC Technology",
+      "category_key": "business_tech",
+      "category_label": "商業科技",
+      "published_at": "2026-12-18T21:33:23+08:00",
+      "summary": "After decades in decline, New York's Rust Belt finds itself at the center of the AI buildout. But can Micron spark a revival?",
+      "importance_score": 63,
       "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=12h+10",
-        "category:markets+8",
-        "macro data+18"
+        "source:cnbc+14",
+        "fresh:<=2h+25",
+        "category:business_tech+6",
+        "semiconductors / Taiwan supply chain+18"
       ]
     },
     {
-      "code": "/n61",
-      "title": "Traders brace for more rate hikes as ECB and BoE flag inflation risks - Reuters",
-      "title_zh_hant": "交易員準備迎接更多升息，ECB與BoE示警通膨風險 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONlYxLWpEMllWb3diNHVxTFJFdGFMRkNkMEk1NzFBemxUbXNweWpnaDlFUkxqSWJwRTB2Sk93WGtldXlvRDY4VHhndU90Rk1jNzFtV2JBcGFrc1Y5bllycC1ZWGM5MU9BMWNQY09wdk84bzJIQjRMOThlOHVydkhad2I4ZU1DbW80czdQNEh4Tl81amtyeU12dDg4R2t3dUlGVEdUMVdWTTludHc?oc=5",
-      "source": "Reuters Markets via Google News",
+      "code": "/n153",
+      "title": "Micron's beat-and-raise wasn't enough. What's hitting the stock and where we stand",
+      "title_zh_hant": "美光財報超預期並上調財測仍不夠：股價為何受挫、我們如何看待",
+      "link": "https://www.cnbc.com/investingclub/2026/12/17/micron-earnings-q1-2027-stock-reaction.html",
+      "source": "CNBC Markets",
       "category_key": "markets",
       "category_label": "Markets",
-      "published_at": "2026-12-18T01:12:52+08:00",
-      "summary": "Traders brace for more rate hikes as ECB and BoE flag inflation risks Reuters",
-      "importance_score": 58,
+      "published_at": "2026-12-18T20:41:17+08:00",
+      "summary": "Despite the strong numbers, Micron shares lost more than 6% in after-hours trading.",
+      "importance_score": 63,
       "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=12h+10",
+        "source:cnbc+14",
+        "fresh:<=2h+25",
         "category:markets+8",
-        "macro data+18"
+        "market move+16"
       ]
     },
     {
-      "code": "/n62",
-      "title": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case - Reuters",
-      "title_zh_hant": "民主黨高層調查司法部與FBI是否在晶片走私案中包庇Nvidia執行長 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPVWRfaG1iZzZjaXIxc0lSdEhyYXRVT1VTQjhKdEQycDRUMGU1RmZGMWxUV0pETlczVDhEQlFSTlBpY2JoZEpsampLRFBWR2VzTDg4Y3lmUTJRVjBkanhHNkthdkpjMUFrbEd0SFdCNUk3dWhPS3loZU5QSm5ET1d2a2NnSU5iTUp5QmExd2cxR05rQ1cyTlZqVXF0OVpGY0xUVXdoWWtOWUI0VlZVSHo3cG81RUc3ZVNhM21TNFdmOEN3bnRsbXQw?oc=5",
-      "source": "Reuters Taiwan Supply Chain via Google News",
+      "code": "/n154",
+      "title": "Lutnick says chip-tracking requirement in the works - Reuters",
+      "title_zh_hant": "盧特尼克表示晶片追蹤要求正在研擬中 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZDRWbzlVUUcwaU5vcUNYZUFqQUwyampnZ2VCckxpLUNxOFlMem5odVVyVjJSQ3dlWXJBSnUtbEtBTmxLeDZLcFgtZDBRLXlSNVVXakNVdEx1aF9xWGdPemxoWEZrbTZqbjR0U1I5UXRRdXpoeVNiUi1JTEhFM2tJVEhyeXFNWXE3Wi1Db0t2MA?oc=5",
+      "source": "Reuters Markets via Google News",
       "category_key": "markets",
       "category_label": "Markets",
-      "published_at": "2026-12-18T01:11:26+08:00",
-      "summary": "Top Democrat probes whether DOJ, FBI shielded Nvidia CEO in chip-smuggling case Reuters",
+      "published_at": "2026-12-18T15:53:14+08:00",
+      "summary": "Lutnick says chip-tracking requirement in the works Reuters",
       "importance_score": 58,
       "importance_reasons": [
         "source:reuters+22",
@@ -1183,39 +2919,94 @@
       ]
     },
     {
-      "code": "/n63",
-      "title": "ECB raises key inflation projection - Reuters",
-      "title_zh_hant": "ECB上調關鍵通膨預測 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOUGFlM3BlMFFsVWh2REFvVHhjdTFnRzA0WHY4SUVmekJDRDR0Y0hjMlFOMTRINlFpaUFidXpXTkFXcF9HeTV1U0Z2ZVdkcEwyTV9aRXVPQktOVWpabDZOZHB1SmpLZXoyV1Qybkl6ZnhySnlQMWJQQlRtMDJsaEpTVnZHQ0RvelRJXzFMbFZnRQ?oc=5",
-      "source": "Reuters Markets via Google News",
+      "code": "/n155",
+      "title": "US says China inaccurately quoted Trump on Taiwan - Reuters",
+      "title_zh_hant": "美國稱中國不準確引述川普對台灣的說法 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOYzBjbHB0azJoM1VIQ1Z1TVladTJVeFJqb2tSaEQ1VFU5S29xU1Q5VlZMT3diQ1pHZENTWHhpbFlwdGY5LW50cThiUFlIZldqSk5iNTFvSEJ4SEJxWHpFVXJTVDVlOFJQeU1ONElZbkp4bElNUVNyd0FiQi11UTFHaFpoamQxSUdqM2RJS0JUcTlMQUJPOEh4d2VodjdGU3VKLTNQTjNGdGlzU2Uxd01pRHVn?oc=5",
+      "source": "Reuters Taiwan Supply Chain via Google News",
       "category_key": "markets",
       "category_label": "Markets",
-      "published_at": "2026-12-17T21:28:59+08:00",
-      "summary": "ECB raises key inflation projection Reuters",
+      "published_at": "2026-12-18T15:40:04+08:00",
+      "summary": "US says China inaccurately quoted Trump on Taiwan Reuters",
       "importance_score": 58,
       "importance_reasons": [
         "source:reuters+22",
         "fresh:<=12h+10",
         "category:markets+8",
-        "macro data+18"
+        "Taiwan supply chain+18"
       ]
     },
     {
-      "code": "/n64",
-      "title": "Stocks rally with AI-linked shares, euro up after ECB hike - Reuters",
-      "title_zh_hant": "ECB升息後，AI相關股帶動股市上漲，歐元走升 - 路透",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9oZkpad2NhVl9Jc3cwMjZMWW9VWmpiUXF6a1BnQWs3bUFpMW9aTUJvejZ4Q3JWQkZDZDVVRWg0WGNVSzcyRXZsWEVrSTRCaGhfOU1BekwzX3JqODBPc1BEdW9pUS1JUjl6bzc5QkdVRnMtNmN3N0FQby0yQQ?oc=5",
-      "source": "Reuters Taiwan Supply Chain via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-18T02:03:18+08:00",
-      "summary": "Stocks rally with AI-linked shares, euro up after ECB hike Reuters",
-      "importance_score": 56,
+      "code": "/n156",
+      "title": "We have never seen this many cyber-attacks. This is why they're happening",
+      "title_zh_hant": "網路攻擊數量前所未見，原因在此",
+      "link": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+      "source": "BBC Technology",
+      "category_key": "business_tech",
+      "category_label": "商業科技",
+      "published_at": "2026-12-18T19:56:13+08:00",
+      "summary": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+      "importance_score": 54,
       "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=12h+10",
-        "category:markets+8",
-        "market move+16"
+        "source:bbc+16",
+        "fresh:<=6h+18",
+        "category:business_tech+6",
+        "security / cyber risk+14"
+      ]
+    },
+    {
+      "code": "/n157",
+      "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+      "title_zh_hant": "盧特尼克表示，將要求科技公司讓走私到中國的晶片和 GPU「變磚」",
+      "link": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+      "source": "TechCrunch",
+      "category_key": "business_tech",
+      "category_label": "商業科技",
+      "published_at": "2026-12-18T03:55:41+08:00",
+      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "importance_score": 54,
+      "importance_reasons": [
+        "source:techcrunch+12",
+        "fresh:<=24h+4",
+        "category:business_tech+6",
+        "semiconductors / Taiwan supply chain+18",
+        "geopolitical risk+14"
+      ]
+    },
+    {
+      "code": "/n158",
+      "title": "Micron earnings test tech-fueled stock market rally",
+      "title_zh_hant": "美光財報考驗科技股帶動的股市漲勢",
+      "link": "https://www.cnbc.com/2026/12/18/micron-earnings-tech-stock-market.html",
+      "source": "CNBC Technology",
+      "category_key": "business_tech",
+      "category_label": "商業科技",
+      "published_at": "2026-12-18T19:14:04+08:00",
+      "summary": "Thursday's bumper tech-led rally in U.S. stock indexes is at risk from a sharp drop in Micron shares in extended trading.",
+      "importance_score": 52,
+      "importance_reasons": [
+        "source:cnbc+14",
+        "fresh:<=6h+18",
+        "category:business_tech+6",
+        "markets / macro+14"
+      ]
+    },
+    {
+      "code": "/n159",
+      "title": "TP-Link changed its name to Arqorem in the US",
+      "title_zh_hant": "TP-Link 在美國改名為 Arqorem",
+      "link": "https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban",
+      "source": "The Verge",
+      "category_key": "business_tech",
+      "category_label": "商業科技",
+      "published_at": "2026-12-18T19:55:56+08:00",
+      "summary": "TP-Link Systems has changed its corporate name to Arqorem in an attempt to distance itself from its Chinese origins amid the US ban on foreign routers. The company says its name change reflects its \"long-term commitment...",
+      "importance_score": 50,
+      "importance_reasons": [
+        "source:the verge+10",
+        "fresh:<=6h+18",
+        "category:business_tech+6",
+        "policy / regulation+16"
       ]
     }
   ]
