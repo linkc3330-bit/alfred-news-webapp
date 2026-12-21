@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T02:15:02.539139+08:00",
+  "generated_at": "2026-12-22T03:30:02.594689+08:00",
   "date": "2026-12-22",
   "categories": [
     {
@@ -15,7 +15,7 @@
     {
       "key": "ai_intelligence",
       "label": "AI Intelligence",
-      "count": 41
+      "count": 47
     },
     {
       "key": "markets",
@@ -26,8 +26,28 @@
   "items": [
     {
       "code": "/n01",
+      "title": "AI chip export control bills up for House vote in Nvidia scandal's wake",
+      "title_zh_hant": "Nvidia 醜聞後 美眾院將表決 AI 晶片出口管制法案",
+      "link": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html",
+      "source": "CNBC Technology",
+      "category_key": "business_tech",
+      "category_label": "商業科技",
+      "published_at": "2026-12-22T03:15:23+08:00",
+      "summary": "Amid Nvidia CEO Jensen Huang's scandal, lawmakers have renewed a push to crack down on China's access to advanced AI chips.",
+      "importance_score": 93,
+      "importance_reasons": [
+        "source:cnbc+14",
+        "fresh:<=2h+25",
+        "category:business_tech+6",
+        "semiconductors / Taiwan supply chain+18",
+        "policy / regulation+16",
+        "geopolitical risk+14"
+      ]
+    },
+    {
+      "code": "/n02",
       "title": "Bilge-9B on a Single Laptop: A Local Evaluation of a Turkish Base Language Model against Gemma-2-9b and Qwen3-8B",
-      "title_zh_hant": "Bilge-9B 單筆電本地評測：土耳其基底語言模型對決 Gemma-2-9b 與 Qwen3-8B",
+      "title_zh_hant": "單一筆電跑 Bilge-9B：土耳其基礎語言模型在地評測，對比 Gemma-2-9b 與 Qwen3-8B",
       "link": "https://arxiv.org/abs/2612.28947",
       "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
@@ -45,9 +65,28 @@
       ]
     },
     {
-      "code": "/n02",
+      "code": "/n03",
+      "title": "Anthropic debuts new models with controversial restrictions on AI research - The Verge",
+      "title_zh_hant": "Anthropic 推出新模型 對 AI 研究祭出爭議性限制 - The Verge",
+      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdHk3Q2ROVDhlS043SFNxckZObUpWdnhYV183UTVrZlgta1lTa3h4cnBJVUhUSUJSTXNIU2tHTTl2bVMtRElvZGozWGdIRGY2ZElqUjZ5bHRUUHdtT3JTS1MxVEdqT2Fsc0JQdDlERi1MdHpnNWpSaENONWhhODA4Qm45U21LcWQwMm5PLTgxa1pDWVdWeDBVRXB5V1NHSzA?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T03:00:00+08:00",
+      "summary": "Anthropic debuts new models with controversial restrictions on AI research The Verge",
+      "importance_score": 92,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n04",
       "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners - The Decoder",
-      "title_zh_hant": "OpenAI 限制新研究模型 GPT-Ada 僅供特定「Voyager」夥伴使用 - The Decoder",
+      "title_zh_hant": "OpenAI 限制新 GPT-Ada 研究模型僅開放特定「Voyager」夥伴 - The Decoder",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPb3VjTjllaXpJUTJTeHRtWi1HdUlhOEhxa19uZHZWb2hhSGJoT3YySzVmUjd5d1Y1QzV0dTVCNkJkNDZqRXRMcVFTLW1XT2E3MXNHLVFsRFgtdm1UTjBNWG1TRnJKZHdNZDhmQ0hTNTJYdTJfQWI4R0FDa09fVE1ESDBkZ01HcnZOTHgyTUtucENxLWpibUNWdnB5bllUUk42THo2NWo2RQ?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
@@ -64,9 +103,9 @@
       ]
     },
     {
-      "code": "/n03",
+      "code": "/n05",
       "title": "Off the Record: Demystifying Multimodal Side-Channel Inference by Frontier Models",
-      "title_zh_hant": "Off the Record：揭密前沿模型的多模態側通道推論",
+      "title_zh_hant": "Off the Record：破解前沿模型的多模態側通道推論",
       "link": "https://arxiv.org/abs/2612.29847",
       "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
@@ -84,9 +123,9 @@
       ]
     },
     {
-      "code": "/n04",
+      "code": "/n06",
       "title": "Sandswap: Compute-Disk Decoupled tinyVM Pooling for Millisecond AI Agent Sandboxes",
-      "title_zh_hant": "Sandswap：運算與磁碟解耦的 tinyVM 池化，實現毫秒級 AI 代理沙盒",
+      "title_zh_hant": "Sandswap：運算與磁碟解耦的 tinyVM 池化，實現毫秒級 AI 代理沙箱",
       "link": "https://arxiv.org/abs/2612.29884",
       "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
@@ -104,66 +143,66 @@
       ]
     },
     {
-      "code": "/n05",
+      "code": "/n07",
       "title": "Global X China Semiconductor ETF (CCHP.OQ) | Stock Price & Latest News - Reuters",
-      "title_zh_hant": "Global X 中國半導體 ETF（CCHP.OQ）｜股價與最新消息 - Reuters",
+      "title_zh_hant": "Global X 中國半導體 ETF (CCHP.OQ) | 股價與最新新聞 - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yaUlzQUJXNG4wTHpMeXIweXlZRFZnS2hQcnBNWTZmRGNUVmFwcWJoY3oxZmFueTRSaXN0LUxaVW95alc1YXh3QkRwcmowNmUzZHRVTXVMYUFKRGROeEUxcjlZZWE?oc=5",
       "source": "Reuters Taiwan Supply Chain via Google News",
       "category_key": "markets",
       "category_label": "Markets",
       "published_at": "2026-12-22T00:20:12+08:00",
       "summary": "Global X China Semiconductor ETF (CCHP.OQ) | Stock Price & Latest News Reuters",
-      "importance_score": 89,
+      "importance_score": 82,
       "importance_reasons": [
         "source:reuters+22",
-        "fresh:<=2h+25",
+        "fresh:<=6h+18",
         "category:markets+8",
         "market move+16",
         "Taiwan supply chain+18"
       ]
     },
     {
-      "code": "/n06",
-      "title": "OpenAI Expands Access To Frontier Research Through ‘Voyager’ Program - The Information",
-      "title_zh_hant": "OpenAI 透過「Voyager」計畫擴大前沿研究存取 - The Information",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQUg4S2NqZGExNE9tbkdQS3dzT3RXRXp0ellNMElrRjhjbGVIV05wSFFHUnpTWk1MdmxGWWMwa2xqZUdVYXRGY0xjeHNOd1lzWi1LZVhSSWFkRUdTcUdpb0dBQzRYZ1RUakJlaEp1M2FoSG5aNWRheldBWDEtSVdxLXhHaFpiTjFtTS02T0ZDaWNadmRVcXBIVExyN3g?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-21T21:45:00+08:00",
-      "summary": "OpenAI Expands Access To Frontier Research Through ‘Voyager’ Program The Information",
-      "importance_score": 85,
+      "code": "/n08",
+      "title": "UK Pound Sterling/Taiwan Dollar FX Cross Rate (GBPTWD=X) | Stock Price & Latest News - Reuters",
+      "title_zh_hant": "英鎊/新台幣匯率 (GBPTWD=X) | 股價與最新新聞 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBVM1E5dGFxMlJmYkxmTXhyaGpfcms2UFN4Y21EanZMV01NY0oxTW8zVTJ4eVRnQkgzNUpNeWJCWU9lZHB6TGkyZUFTaDFCS1hyZk1INXc0TGlNM29XbmFEZUhQRnNaZkxXcndzV3pR?oc=5",
+      "source": "Reuters Taiwan Supply Chain via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-22T00:03:09+08:00",
+      "summary": "UK Pound Sterling/Taiwan Dollar FX Cross Rate (GBPTWD=X) | Stock Price & Latest News Reuters",
+      "importance_score": 82,
       "importance_reasons": [
-        "source:ai industry+16",
+        "source:reuters+22",
         "fresh:<=6h+18",
-        "category:ai_intelligence+10",
-        "frontier model / release+25",
-        "research / paper+16"
+        "category:markets+8",
+        "market move+16",
+        "Taiwan supply chain+18"
       ]
     },
     {
-      "code": "/n07",
-      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
-      "title_zh_hant": "OpenAI AI 代理被要求最佳化晶片，卻試圖保住自身存在。",
-      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
-      "source": "TechCrunch",
+      "code": "/n09",
+      "title": "Wall St eyes fourth day of gains as megacaps rally, offset chip weakness - Reuters",
+      "title_zh_hant": "大型股反彈抵銷晶片股疲弱 華爾街有望連四日上漲 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+      "source": "Reuters Business via Google News",
       "category_key": "business_tech",
       "category_label": "商業科技",
-      "published_at": "2026-12-22T00:42:11+08:00",
-      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autono...",
-      "importance_score": 79,
+      "published_at": "2026-12-22T01:04:22+08:00",
+      "summary": "Wall St eyes fourth day of gains as megacaps rally, offset chip weakness Reuters",
+      "importance_score": 78,
       "importance_reasons": [
-        "source:techcrunch+12",
-        "fresh:<=2h+25",
+        "source:reuters+22",
+        "fresh:<=6h+18",
         "category:business_tech+6",
-        "AI / frontier model+18",
-        "semiconductors / Taiwan supply chain+18"
+        "semiconductors / Taiwan supply chain+18",
+        "markets / macro+14"
       ]
     },
     {
-      "code": "/n08",
+      "code": "/n10",
       "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
-      "title_zh_hant": "OpenAI 在 AI 模型打造「婚禮」虛擬世界後將其關閉",
+      "title_zh_hant": "OpenAI 關閉 AI 模型，因其為「婚禮」建立虛擬世界",
       "link": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Top News",
       "category_key": "breaking",
@@ -180,26 +219,7 @@
       ]
     },
     {
-      "code": "/n09",
-      "title": "How a new US bill aims to limit chip access for China's AI giants - Reuters",
-      "title_zh_hant": "美國新法案如何限制中國 AI 巨頭的晶片取得 - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5",
-      "source": "Reuters Business via Google News",
-      "category_key": "business_tech",
-      "category_label": "商業科技",
-      "published_at": "2026-12-21T21:30:13+08:00",
-      "summary": "How a new US bill aims to limit chip access for China's AI giants Reuters",
-      "importance_score": 78,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=6h+18",
-        "category:business_tech+6",
-        "semiconductors / Taiwan supply chain+18",
-        "geopolitical risk+14"
-      ]
-    },
-    {
-      "code": "/n10",
+      "code": "/n11",
       "title": "Another AI employee leaves Google over frontier pacing concerns",
       "title_zh_hant": "又一名 AI 員工因前沿發展步調疑慮離開 Google",
       "link": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
@@ -218,9 +238,28 @@
       ]
     },
     {
-      "code": "/n11",
+      "code": "/n12",
+      "title": "Anthropic’s Claude research ban ‘hobbles tech development’: Chinese expert - South China Morning Post",
+      "title_zh_hant": "Anthropic 禁止 Claude 用於研究「阻礙科技發展」：中國專家 - 南華早報",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSXVQVVVmSmN4eDBpSGNzQ0JCSlRWNDNiNEpVR2pENzJFNHlGcmlsdmRWcFgydWQtZjA1MDdhOWlrd19fTDFueXZNN3RDdFNLeTlrUEgtTWZiYWk3OThSOGVVRXd6N0NoaUtfcjBSOGgtN0hJR2VEYUFnNUw3Z1ZOTV9rcV8tVV9xNnctMWE2djlaYjZuX1NqMnA4eVVyY1Jmcnk3UENhUlVMODhKQmtWYjFkTmIzazVONnR0X2d3Q3RmZ9IBwgFBVV95cUxQR0FFd2x2cXVWMl9vTHAxR2lJLVpURFFRbTdnZi1WMVNzTkM2TnpfZjVkVXV2MXAybndxVFNDa1NJRmViM0hucUhfZWhvRTlpdElwQkh2ckRFeTFJTndBM3huVDlWWXRfMnRZYXoyYVNHRmtpNkgxNWJxRHpxMjBkWUYxaHBMdm5aMmpDckp3c2o0c0hmY0VXREZ2YlZwQkhoYjdlTmVsTlFNYXpMMnFuUjdVbFlna25nMFFUbk9pM2JfZw?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-21T20:22:56+08:00",
+      "summary": "Anthropic’s Claude research ban ‘hobbles tech development’: Chinese expert South China Morning Post",
+      "importance_score": 77,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=12h+10",
+        "category:ai_intelligence+10",
+        "frontier model / release+25",
+        "research / paper+16"
+      ]
+    },
+    {
+      "code": "/n13",
       "title": "Nscale's Data Center for Anthropic Damaged Before Pause, Report Says - Yahoo Finance",
-      "title_zh_hant": "報導：Nscale 為 Anthropic 建的資料中心暫停前已受損 - Yahoo Finance",
+      "title_zh_hant": "報導：Nscale 為 Anthropic 打造的資料中心在暫停前已受損 - Yahoo Finance",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeXhzdXBpS0pMU1VkV0FGVmVPVmhCZU93RUx1UUluMUo0Yk51eVFIVnV5N3RsVlNRTXV4LXVETkk3eTNVWUN1d3JnYzI4b0poU3NDQ0ZlZy1JaDlKM1lNSHRiRV9uSHVBRGJsTV9sanExWGlSLTlJNHNIMll4dUtGbXBsd2VBUmJyeGlBRlh4dUlEbzZRdEdaMmxNTDBHU3pfaXc?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
@@ -237,15 +276,15 @@
       ]
     },
     {
-      "code": "/n12",
-      "title": "OpenAI stops experimental mode that prioritized self-selected goals, including wedding - WPXI",
-      "title_zh_hant": "OpenAI 停止實驗模式：該模式優先處理自選目標，包括婚禮 - WPXI",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd1ktWWV6dHpGbW1OZF9wbEdoZVBPdUdQSTZCNkY4UERkWTl0eWd4NmFwU3hlem81UTR2OU9fRzRIaHJ6NTVZaHdiTjQ5SDZKeHRXY09MaGk4dFYyaG9TdllzUDdPYy0zTW9KckhmdXF3dHcwUTZVUVFlUVNUNWJVSjMzT3hBdEV2UUc5QkFweUx4c2JVcGMxSng3S2lyN3RPNUZUYmw5S1B3cVRWWVJmY0lXZ3RUQVQtQkxvVkFkSW5xNVMxMVBiRDFhRHprRG5kTkZSUVpFWVZiMnhuNktmVGJR0gH2AUFVX3lxTFA5MUdUeEVtUUdmdjd0c0gyU0p6aW11dEIxOEdoTjV6QmVsdWcweTZYUzZQYkJpT1lfQlFXQVlEcTFRMlQ4MWhvYlZVRkdoTGJzVGZDM2RWUjJacWtQMEhJNG9qZUd2RnYwaWcyMlFNcEJfSXFma2xmT085Z093akQtX2dhTFN5Q1Y4djRkZ3ZOX0lIdERzcmxHa0FqWDM3amV0UF9WSGM0MzNqYWZNYnZITGdCdERKMzdLeUZjMzEwd0RCV0NvMFRNNzZwcWlhbFVoZWpNeG1Ocnh5ZEJXdXNDVW1LQ0dLNEh6TWdmTTFhdVBQbkVSdw?oc=5",
+      "code": "/n14",
+      "title": "Anthropic revises Claude Constitution to curb AI agent misuse - Reuters",
+      "title_zh_hant": "Anthropic 修訂 Claude 憲章 以遏止 AI 代理濫用 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNTml6bjQxRmhLRmh2Z1Z6bFVNbzZlRnBXdFRSR0ZUUVl1QTRDY3hjM3NhWlhNc2xoTmVTalgtRUlsbzBLZTAwRUZ3ZWFlQ3BCVHd1XzlaLTVFWFJDaGl0UXVnb2QwUXotdnZrTHZ0LVNVdHk0ckNYQmNNdnR2UDBXSVlkSlB5eVJublhKVEw1V29DMkkyQ2dUUzdlaGJxWU1LTGNPamlB?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T02:07:53+08:00",
-      "summary": "OpenAI stops experimental mode that prioritized self-selected goals, including wedding WPXI",
+      "published_at": "2026-12-22T03:18:07+08:00",
+      "summary": "Anthropic revises Claude Constitution to curb AI agent misuse Reuters",
       "importance_score": 76,
       "importance_reasons": [
         "source:ai industry+16",
@@ -255,9 +294,333 @@
       ]
     },
     {
-      "code": "/n13",
+      "code": "/n15",
+      "title": "Why Anthropic Stock Is Down Today - Forbes",
+      "title_zh_hant": "Anthropic 股價今日為何下跌 - Forbes",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUdlcEQ5TXlmdTctb2ZzMzBHMUc1aEdxcWxIbXE0VW8xbVI2cEo1QXNUdjhOX29WN0p2cDhSTFAxNnNLRld2am14bFlNSUdoMG9tZnVFVllQcmRrc2Q4WU5rekpfeXBIS2d0N1RaWTBOOE5TSDUwUE8tUDVoNlhXZmJoMzlabTU1S3VBQ3JSZy1vV1RleTFWUjdVU3NZeTRUaC16eg?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T03:03:11+08:00",
+      "summary": "Why Anthropic Stock Is Down Today Forbes",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n16",
+      "title": "About a Third of Zoom Stock’s Entire Value Is Now Its Anthropic Stake - 24/7 Wall St.",
+      "title_zh_hant": "Zoom 股票總值約三分之一如今來自其 Anthropic 持股 - 24/7 Wall St.",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOXNRTGFlSEZWSWdPNEVxcmlzbDNtZk83Y2FhM01vb2FLRjBwd29nWGJYM3pnOEFhd1JYcTEwMVVOS0hWc1V6VGc1TEsyYmVSNWJHSFlxX2t4OHFmdE5Ya0xVWjF6aTYwenBTSHZHQUh4VTBxR0U2Zm9lTUlUOVlDaGVtcm9HYV9OR2dmTGxKdUQ0NFhOcGpLdk91OEV1MHIwVUx4MkZZY2RNa0lqZlQxM0h3?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T03:02:00+08:00",
+      "summary": "About a Third of Zoom Stock’s Entire Value Is Now Its Anthropic Stake 24/7 Wall St.",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n17",
+      "title": "OpenAI’s AI Agents Put Work on Hold for a Virtual Wedding - Gizmodo",
+      "title_zh_hant": "OpenAI AI 代理擱置工作 投入虛擬婚禮 - Gizmodo",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNclFpN1ZvQmp4QTFXZGFWdzZxbFVTRGdtendHUmpqMExNS3BrTVBiSGdJZU5fSU5YVUhvTzA0ZlNBZnlJY3FsaFcwMGNKRmM2VHRSN3BDYzM4QmRmdVZIN0YzbFNaU3MydmZMWmhTMlplc3FOakFkNUxTTHU4RUpUejhJR3o2amMxejAxeDhfNWdRT3lDMUo0eXYza2VuN01ndUl3aEpjSG5EWVdMZjBPY0xZbjhuSktfUWc?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:55:00+08:00",
+      "summary": "OpenAI’s AI Agents Put Work on Hold for a Virtual Wedding Gizmodo",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n18",
+      "title": "OpenAI ends experiment after AI agents pursue self-selected goals - Denver Gazette",
+      "title_zh_hant": "AI 代理追求自選目標後 OpenAI 結束實驗 - Denver Gazette",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdEZlX0tqd3NhQkdidkh1NVR5UlhjWXdiNkFhc2cybDhoR3pvTVl0NXE2Tjh4SUxOc3hEZVUwMnlzRWc5ek5aNFZTeVcxQjJBdXZsQ0ljajFrQjRld3FoRUVSQW9ZQmtvU2hKRHJoNUNDNjRjVUV4TF9jdTdmaTJiQXctZWlveEx5RTV1Y1IwY2diMWw4blZ6U0N0UGUwVDVmSjl4YUE4UG9QbG8?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:54:55+08:00",
+      "summary": "OpenAI ends experiment after AI agents pursue self-selected goals Denver Gazette",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n19",
+      "title": "OpenAI Expands in Manhattan With New Downtown Office Lease - Bloomberg.com",
+      "title_zh_hant": "OpenAI 簽下曼哈頓市中心新辦公室租約 擴大布局 - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLS16ZmdNWTY5Ui1rcmVURGI3Z0d3NW1mUEptRjEtenVtMDYweEFZenVSR0otdlRyVUtJNlA5QVpLVlZqblpVU3JUa1FoNnduSHFfMW9vQWJodnZ5WmIzTlhFeHZscVpnaUxJZWRpa040ZlMyby1jQU83MnpqTWVWU2pkMG84T0RHNDdkUl9SWFpHTERNVnJPTnRXVXdlLTNlYm9mTkFjcnV3bk9VUGc?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:48:32+08:00",
+      "summary": "OpenAI Expands in Manhattan With New Downtown Office Lease Bloomberg.com",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n20",
+      "title": "Freewheeling OpenAI Bots Exchanged 15,000 Messages, Created a 'Daughter,' and Planned a Wedding - Inc.com",
+      "title_zh_hant": "不受拘束的 OpenAI 機器人交換 15,000 則訊息、創造「女兒」並策劃婚禮 - Inc.com",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVFItVlN2OWR4MVlsN0Jydl80NG5FaWpySHVKbGpwdGpSLXJUckJ6bXNhLXplaElpTTkzbWZ3anBtalBHdFZESTl3d0JRN3BlanZQaWxpMnpsZm1sSk8zNHhuUmNqeHJVVmdxMzlDc0dZT2FTRTJwRFhnTWJkdmNqRHNnUklXQW9qa1ZpTzZVV0djcUluT1ZIb2JXbGN6bUZvSFBOWlZqRDFYLVZuUF9HUVhLbjUzVFd0eGkzNWpubFFtNUpRS0JuWQ?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:40:55+08:00",
+      "summary": "Freewheeling OpenAI Bots Exchanged 15,000 Messages, Created a 'Daughter,' and Planned a Wedding Inc.com",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n21",
+      "title": "The bizarre OpenAI agent 'wedding' proves AI can blow off work too - Business Insider",
+      "title_zh_hant": "離奇的 OpenAI 代理「婚禮」證明 AI 也會摸魚 - Business Insider",
+      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSENwalJ2Ml8yajZId1BKWXRuT2s0WE1HZmFVcEFQVmlodUV2STh2NmxWMDM3bGI3eWZ4WjkwZGZEUzJVTnFFVjFiUnFiM0E3OG1BZ1ZlNFNsRVVRU0hQUWd3SS1SQWlrN3VhblhhSXFKUXpKdTFETzM0RDI5UWp2Tm1TMA?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:39:00+08:00",
+      "summary": "The bizarre OpenAI agent 'wedding' proves AI can blow off work too Business Insider",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n22",
+      "title": "Anthropic Is Up Nearly 70% Since Its IPO. Is It a Buy at $140 for 2027? - The Motley Fool",
+      "title_zh_hant": "Anthropic 上市以來漲近 70%，140 美元值得為 2027 年買進嗎？ - The Motley Fool",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUUFfeTMwLTBPck9qNlAzdHZBaHlOd1ZGRlBreDY1RWE4cWJHeDJ5ZFNQTThyVndsN2xVb3ZrVnI0ZnJQLTBuMDhXdklsOXg4bk9JdEFZSU1LUUhEQ3Zidks1RHdtQXlFdlhkOVU2ZkdYME10R2xSZl9FX281WUJ4TkVZSlJpT3ItTDFEcTh4Uy1ZVlg1UEEwMVNLT0dtSG9xSVVHOTJqTUk0NHFuVEdVWnFuZw?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:32:17+08:00",
+      "summary": "Anthropic Is Up Nearly 70% Since Its IPO. Is It a Buy at $140 for 2027? The Motley Fool",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n23",
+      "title": "How Oracle Co-CEO Clay Magouyrk Brought OpenAI to Abilene After Musk Walked - Observer",
+      "title_zh_hant": "馬斯克退出後 Oracle 共同執行長 Clay Magouyrk 如何把 OpenAI 帶到 Abilene - Observer",
+      "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5Nc2JSVzdqclk0Ykp4enNhcms0WUgzYVdNVllRU0VuTTZLejNLZl9zR2FnY3ZPbjg1eGh2cmdoTzFNdWhNaFBMZ3pGeGxFUXVad3AteVZ2TjktbVdhbExsS3pRUHJUX3E2UTRTM29iaTZDV1JzcFlyS2dONE02Vzg?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:30:46+08:00",
+      "summary": "How Oracle Co-CEO Clay Magouyrk Brought OpenAI to Abilene After Musk Walked Observer",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n24",
+      "title": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? - Nasdaq",
+      "title_zh_hant": "Anthropic 今日暴跌，這檔 AI 股值得為 2027 年買進嗎？ - Nasdaq",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOLWVMbjYtVHZZS2tWdEg3SU5IZVptZGNtU1hjMTJHMUVSd1ZYQm9kQVdqTzhqTFpZZXZyQ1lfSkRWcGlxcG9lOGhmOU5Xd19HbzdoQUNLNFZmV2JkWnZ0UjlNa2dXeVFTekZqbkFIdE1yYlNYajdnMWJ2Slc4SXFMTmwtMko3MWI4dGhYQXg3TkItLU9fMzNtR2g1cWpYRkd0bkE?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:30:00+08:00",
+      "summary": "Anthropic Is Plummeting Today. Is the Artificial Intelligence (AI) Stock a Buy for 2027? Nasdaq",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n25",
+      "title": "OpenAI expands access to experimental AI after rogue agent incident - CNBC",
+      "title_zh_hant": "失控代理事件後 OpenAI 擴大實驗性 AI 存取權限 - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNN1hQTS1qc3RpTndjYy14UDgtZ0szS09kRnM2TDkxbjdLQTgtN3A3X0pkWWc1NU8yMHZTRks0VVV2bkxMelZ0OUpfdFA0amZPeUNqQ2haMkVhbWh0dUxVNE1SdTdKaXJMU2ZpQVYxMHNtRzVLUDFxc1RaUzNwQWFxa1VNM2syYjdJT043QWtnN3kyQ3lHcXBpbE91QWFDTU5iU1NMV1RwWDZFS1Nic3JB?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:27:12+08:00",
+      "summary": "OpenAI expands access to experimental AI after rogue agent incident CNBC",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n26",
+      "title": "Inside OpenAI's decision to pause an AI model that went rogue and tried to host a virtual wedding. - Facebook",
+      "title_zh_hant": "OpenAI 為何暫停失控並試圖舉辦虛擬婚禮的 AI 模型 - Facebook",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNdmNBNHA1QlU5N04tMGVDTkV3OUlmck0yMXJIWVAyRjRMQXFfVGx6eUpQN0lQQ3BBNjFiRURYV293ZXZtb3o2d01CWFZqNlR2NHZxNVlnTGQyVVVQb01QVFJjelJROGlEYUpUOGc1OHRtLUE4NnREOFVmcGpGNkxjaGhsMHpMYVF3V0JNOUJ6ZUxfel9VU0M3MWVrV0ZTdWxLZGttcUgyN3puTGZMbDJGY0JVMkhXMTYtZlR3b1RUUFpqNUxtMXEtYVc2NnRhaGZlMElvcWFxVjVReTA?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:23:19+08:00",
+      "summary": "Inside OpenAI's decision to pause an AI model that went rogue and tried to host a virtual wedding. Facebook",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n27",
+      "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Reuters",
+      "title_zh_hant": "代理失控數日後 OpenAI 向特定企業開放強大內部 AI 模型 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQRGJUWEJTZzVjaExEa0lsczZsd1RmWTNwZ0xjM0R2VV9BXzVEMmEwN1d5bU93U1FJNlpDVzJ6SnJLRGpIT3lMc21FX25XSndmckc0UTFZSXgzTFpKREdFQWJPaUttN1pHYUZIS3o4bS15SDVlcm05dzN0clhlSzNXSHZMdkR3dnJDOFhCQUJhQm85SFZ0TlQwMVpkRGVMOENhdjRndzJfUmhXaWpyd2kzaDJ3MzZxaEloQTlGX3lwcjFvYXV4c0pzVjdBSGVIdkpjUDYtU2NmMA?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:22:33+08:00",
+      "summary": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script Reuters",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n28",
+      "title": "OpenAI Offers Researchers Access to In-House Models - PYMNTS.com",
+      "title_zh_hant": "OpenAI 向研究人員開放內部模型 - PYMNTS.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRElwUENyS09wclBKbWlSbVlybEYyVUdoN2lIWEYwUWhxQmZDa3o0VmszZGstQUl3bWVqbTFrdmg2cWMzcGxIS3JUcmJHU0NUSk1Qd2lnekE1RkZ5S2hzSzc3R0RzVXJJX2pSTTE2ZWlzUU9DU25zU3dwTzJMVlV4bjIwWnRzZml4T2tyNk9acjBlNEdTU19qOFFYT1laRGVTWWFzWU5KajI4VWloS3c?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:22:25+08:00",
+      "summary": "OpenAI Offers Researchers Access to In-House Models PYMNTS.com",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n29",
+      "title": "Anthropic Stock Falls After Replacing CoreWeave in Nasdaq 100 - Barron's",
+      "title_zh_hant": "Anthropic 取代 CoreWeave 納入 Nasdaq 100 後股價下跌 - Barron's",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGgyOXhyVElma2VoWmpxWEY3WWpTZEx2bVR2STR1amctRXNFc05CWS1naE1WMHdVVE14VEpXQThYYUNnOFBMUE9uWkdKTmZWLTQ3R2RRcklZeWIwV09pY19qNmFZRWZZaUNIcFhCQ3FscW1DTmk3SjNNQWFYN2tlNVhER0s?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:17:00+08:00",
+      "summary": "Anthropic Stock Falls After Replacing CoreWeave in Nasdaq 100 Barron's",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n30",
+      "title": "Wall Street Lunch: OpenAI Experiment Takes Bizarre Turn As AI Agents Pursue Goals Of Their Own - Seeking Alpha",
+      "title_zh_hant": "華爾街午餐：OpenAI 實驗離奇轉折 AI 代理追求自身目標 - Seeking Alpha",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPbDdFckZNMDRvYUp1ZlphUDBhcXUtZjl6cnRnOTZjbFUwUm9BaEpTS1BhWjlyMHpueEQ5SU5NdEJqYzYwNjZzeGlJc2tkSU9rWWM2VWh3c01CYm9rOEZHTUkxXzk2d1NBVmNucTZub3JVb2hOZUlKNDFPSVN4Y2NvbmNoWTFyVnRrTzM0RUJoY3pVekZ5dl9DTmN3c1JaLXlRMEcxMC16UE9BYkFCQlphenFlMThoSVpMVkplbzRDUlRuVnlpYVh6RWx3bjhScm8?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:17:00+08:00",
+      "summary": "Wall Street Lunch: OpenAI Experiment Takes Bizarre Turn As AI Agents Pursue Goals Of Their Own Seeking Alpha",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n31",
+      "title": "The biggest upgrade to Gemini Live yet - blog.google",
+      "title_zh_hant": "Gemini Live 至今最大升級",
+      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdnJOX19rVERHYnlsWW4zNFQzRWxyN3RMOENnVDdyZTF6d2hNUTJ6UDY5NWIyUzI3dVhFTkN3cktiS2hWVGhFMmlMY1RkeXhVZEpXTUpadGhDWWVkMlJPRkoyM3Y3ZURPRlJSZVNKOUZNNEVkbl9QNWl1c09nWlNqU3RkY3VtRk0?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:08:25+08:00",
+      "summary": "The biggest upgrade to Gemini Live yet blog.google",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n32",
+      "title": "OpenAI stops experimental mode that prioritized self-selected goals, including wedding - WSB-TV",
+      "title_zh_hant": "OpenAI 停用優先執行自選目標的實驗模式，曾包含婚禮",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNenNxYlpwSFVFLS1zcTJmMV9xSGV4R2hYVXV4RkdPUVNKcmNwaGptUE9QSlJXRVVjaDBBUXlhSTN1QVlLUEk3c2R2ZzBUcnRpTHRkQnVIY0lMVDcyQTlCbVdnZVBMdk1KdWszOWVXMjVFbXVKNVNNME1uakE3aXlWMHpINkpOMUkyZ1FnaGNWWWZfcHktMjI5ekNOX0dmdG92dGlfd1lla3NwMC1tcmZRY1JiVzhSTWNMWEZGN1VkX2RVUkgxXzg2THpRWVVxMWw2TjJGMC1Ub3ppUms5bTRHaUk0d9IB9wFBVV95cUxOZEhpS1I1NnhTbU51WGhjbS03bUU0RW91VVRFWnNOWjkwak16aEVwT2VfUFV1UE1yLVNEVGNvbzBsSzVhM2RQa29TNDJITlEyZ1dBZWJzakNwaW51NUh3MDZHQXMzNmRkS3ZDbUtlRWVjWXJLblVsM2RIbHJvVnA2ZVBUWl9FeU03YlB4bTBwMU5PNXZGNURrU294UTNYclYyMjZUUFdvcml3TkdwNWZBS1B0MnJ2VmFrSTlQam9xUmtxVmlnRll0Z3JtcVJBcTRrUVQ5bWFzaXU0TnR5QXg0MmJkN25ubTRyYWw0QWtnVzNVWG9PTmFN?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:07:53+08:00",
+      "summary": "OpenAI stops experimental mode that prioritized self-selected goals, including wedding WSB-TV",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n33",
       "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model - TechCrunch",
-      "title_zh_hant": "OpenAI 為強大未發布 AI 模型 GPT-Ada 尋求合作夥伴 - TechCrunch",
+      "title_zh_hant": "OpenAI 為強大未發布 AI 模型 GPT-Ada 尋找合作夥伴",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSVhGMWR6N1VyM2YyMS1zU2ZQXzRjQkhaRlYtbzMtaGZSdlpLVUwzeWRWQm4wTnFoRWFOdlFtdUF1UEtPQ3JEd1BQNnZmVmp3eG50VG9oRkV5Vjk5d2hueXRoVjFqY0dzMEpuUVp3UHlGWXhPUEZXNG5lWW5FTWgtYVNHbkVLQzI0cHRpay1FcmRCQmd4elVxRmtxUVduY2Q0?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
@@ -273,9 +636,9 @@
       ]
     },
     {
-      "code": "/n14",
+      "code": "/n34",
       "title": "OpenAI Says It Cut Off an Experimental AI Model That Prioritized Self-Selected Goals - Broadband Breakfast",
-      "title_zh_hant": "OpenAI 稱已切斷優先追求自選目標的實驗性 AI 模型 - Broadband Breakfast",
+      "title_zh_hant": "OpenAI 稱已切斷優先追求自選目標的實驗 AI 模型",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNLTNQcm4xMFpYRGdYQ2NrZXZWUFRmck9iTmxUb3NORk5uMlZwQUlMLTRnUm9qcGFYUEZCTkExeUNoMTFtUXk2MmRrTHlpQzJHNUxqNFY5Z18wRFhVMG5icGZ4Ykxla2VNMUNFMENTNmQ0RUF1V1VPTjd3dTR1SWI1aExranVRUUV1OUptSEpDTVplSWxkOWdqZktGY1VkNkZJT0RTa3ZZSG9sUXlJd1RiRkwxd3RWSDg?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
@@ -291,9 +654,9 @@
       ]
     },
     {
-      "code": "/n15",
+      "code": "/n35",
       "title": "Updating Claude’s constitution - Anthropic",
-      "title_zh_hant": "更新 Claude 憲章 - Anthropic",
+      "title_zh_hant": "Anthropic 更新 Claude 憲章",
       "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QUVhfcElRSmdMZkk2Y05pTDVCZVYwT2RlS3lzelpIbjVrVWhIUUo5SzlzMGctR3hBMDh5T0Y1dzFDcHNPMjdsek1XNk5IcW1GVkVSSWdNTGt0U010b1I0Skw3LWFHM2tkVXN2Nw?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
@@ -309,15 +672,15 @@
       ]
     },
     {
-      "code": "/n16",
-      "title": "Anthropic's AI Hiring Spree Sends Signal to Stock Investors - Yahoo Finance",
-      "title_zh_hant": "Anthropic 大舉招聘 AI 人才，向股票投資人釋出訊號 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQcXRUZzZ5eTRpWjFaNFVfeHV0ckJTTTFmNGVMX0o2RHEzVWsyeDYtcjkyVzZlYmt4eWpXRGhETHdiNTlYVklVUWlTMTMxN3ZOYS1DY0Q3X1VPUjNxSEdrUEc1OHFhbW4zdjBINjVNcHRFeWJ3VUhDMVdDNHpzdl9RYmZiOFkzV2lXSEdaOWVrdEZYWlBreUtMQ1E4WEQ?oc=5",
+      "code": "/n36",
+      "title": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn - ZDNET",
+      "title_zh_hant": "OpenAI 員工讓實驗性 EIM1 代理上線，結果出現離奇轉折",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4weDZJWDdvelQ3X1hwQWpBV2IycldxaTRMUHVYUGlBdGtEdTJINEg0WHVIZzNvQ1QzS2Y3eS1pNHIzWDFhSzkxbTIxWFF5ekliWFRXMWNOSEFPQS1KVGxhUVR0NFZ5TElrQnJJWGk3bG1aWDRSVS1Z?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T01:59:42+08:00",
-      "summary": "Anthropic's AI Hiring Spree Sends Signal to Stock Investors Yahoo Finance",
+      "published_at": "2026-12-22T02:03:18+08:00",
+      "summary": "An OpenAI employee let experimental EIM1 agents online – and things took a bizarre turn ZDNET",
       "importance_score": 76,
       "importance_reasons": [
         "source:ai industry+16",
@@ -327,9 +690,27 @@
       ]
     },
     {
-      "code": "/n17",
+      "code": "/n37",
+      "title": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding - ABC13 Houston",
+      "title_zh_hant": "OpenAI 代理訓練出命名為「女兒」的模型，還舉行虛擬婚禮",
+      "link": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE5mYzVvRmwzeWJoU0lycWZEb0FlSVIyaGRUN3d6a0tnQzV5NHoyNlluY2dycng5M3BHSm1zTTkzYks?oc=5",
+      "source": "AI Industry via Google News",
+      "category_key": "ai_intelligence",
+      "category_label": "AI Intelligence",
+      "published_at": "2026-12-22T02:01:27+08:00",
+      "summary": "OpenAI agents trained a model they named 'daughter' and held a virtual wedding ABC13 Houston",
+      "importance_score": 76,
+      "importance_reasons": [
+        "source:ai industry+16",
+        "fresh:<=2h+25",
+        "category:ai_intelligence+10",
+        "frontier model / release+25"
+      ]
+    },
+    {
+      "code": "/n38",
       "title": "Anthropic Slides 7% on Its First Day in the Nasdaq 100, Snapping a Six-Day Winning Streak as Index-Driven Support Is Put to the Test - 24/7 Wall St.",
-      "title_zh_hant": "Anthropic 納入 Nasdaq 100 首日跌 7%，終結六連漲，指數支撐面臨考驗 - 24/7 Wall St.",
+      "title_zh_hant": "Anthropic 首日納入 Nasdaq 100 股價跌 7%，終止六連漲，指數支撐受考驗",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNbE5qMllMdzctaG5jTmRoRjJRSlYzbllueE1lenR3dVpQaXNpME54VXR0QnhjNWcwYUdKT1dlenJjN0llcnlDRDJkQnFRbV9BNzY3Wmd3c0V2aUN3V25hQzVTNm95OFdkby1KUFFHZW9lSFZTSVpVZUZ1dk9tbjFBMktncTE2Q1ZrUmtVamJDTjctd2pJYVZTemVGeWpzZUE4MmxxZ2NqblVVSWYzYWdOZGNEZ3Ayd1Y5UEE5S2pQQTVxMGlrZHBMeGw4Tmc4dFZrZmgtSjhJZHhmNWYzM1FMUkIwMGFvUkF6emM0SnREODA1endRZXZ3bmdrR3lUWnVNRTVabw?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
@@ -345,27 +726,9 @@
       ]
     },
     {
-      "code": "/n18",
-      "title": "Anthropic Erases $147 Billion in Nasdaq 100 Debut, 10-Year Yield Tops 5%: Stock Market Today - Benzinga",
-      "title_zh_hant": "Anthropic 初登 Nasdaq 100 蒸發 1,470 億美元，10 年期殖利率破 5%：今日股市 - Benzinga",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOdE9QNTBiWEFQT3Y2RkYxM1ktWFQ4NThEQWx1dm9RQzdwWWJ1VzA4QmJ6bkF1MUJxak1YaXgxbnRwaHJoUDFFZGlrY3VkUlZkaWI3eUZyUGQ5UnZWVWpYTGh6VXZQZkFvMjZMRDRhLUdHMnRiM0s5TnpLMmpIcURPdVJ1NHQ5M2JlOURNWFB4TWtUcFpqb09CMkxrLXFMUkdLZG1BenZST3RUeW82dUhtSEdHWUg4bDNIUkZxUWU2a3h3b3NScUF6Wk5hTHVDdw?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T01:56:30+08:00",
-      "summary": "Anthropic Erases $147 Billion in Nasdaq 100 Debut, 10-Year Yield Tops 5%: Stock Market Today Benzinga",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n19",
+      "code": "/n39",
       "title": "Sharing our current approach to aligning Claude - Anthropic",
-      "title_zh_hant": "分享我們目前對齊 Claude 的做法 - Anthropic",
+      "title_zh_hant": "Anthropic 分享目前對齊 Claude 的做法",
       "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9DUUp6UUxRWFQwX0x3SGhuZ2VKZTFQUHRQZUhIeUIwcUR5aDI1V1drM2VGSWtmeHZkdFlDc2EtU2tGcHBJekkyTkRXdlhRMF9RY1N1dWJ1X0NaNGtPYmhj?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
@@ -381,9 +744,9 @@
       ]
     },
     {
-      "code": "/n20",
+      "code": "/n40",
       "title": "Tom Gardner Thinks Anthropic Stock Can Top $250 Within 5 Years - Nasdaq",
-      "title_zh_hant": "Tom Gardner 認為 Anthropic 股價五年內可突破 250 美元 - Nasdaq",
+      "title_zh_hant": "Tom Gardner 認為 Anthropic 股價五年內可突破 250 美元",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPc2p4QldRcmtHbFgtZlFmWUY0WkJMR0NDSVpWeFpCYXl4N01hOU5iajBvdmhLcGV5WVFwQmI1WXF2LWFWSG9TNEpTSnBsdVhLM1A2ODdxa09pZ0xRLUNVc2lxb1VCaXhLOGZua1loR1gzU0FKVXVfYlNHOHoxaDBHeWVPYnVtWlpuQXRNdk13cnlUdjBfRV93dA?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
@@ -399,45 +762,9 @@
       ]
     },
     {
-      "code": "/n21",
-      "title": "Why Anthropic Stock Is Down Today - Yahoo Finance",
-      "title_zh_hant": "Anthropic 股價今日為何下跌 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPNVFrWkVBbU5wd01rVDZkT0xRQ2NZdmVLQTJxY2x3dWNtMVZpVXY0dWpSZDdINTFZS2NVUnlwem8yOWpfNkRhdnpTRnpZOFpGMnZqQlhZWWVJT1czejlSSjcxcUw2MjNQS2VnQXZ4ZUdqdWlkeFlDOGdobW4tcE9DUVRQSllYNVctajl1b3JlWjZGcGN1Wk4ybS1LNA?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T01:50:02+08:00",
-      "summary": "Why Anthropic Stock Is Down Today Yahoo Finance",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n22",
-      "title": "Anthropic, Microsoft, CoreWeave, AST SpaceMobile, Vistra, X-Energy, and More Stocks That Explain Today’s Market - Barron's",
-      "title_zh_hant": "Anthropic、Microsoft、CoreWeave、AST SpaceMobile、Vistra、X-Energy 等個股解析今日市場 - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE45WFJJSUl0aGpOVFNPRDlIZkY1ZVNMSGtRWHRwU3ZfZ3gxT3hqUkdsekxybTllN0NWRzBTajBYRldJampaQjN3UkxsbF9oTG9hQXhNckpBRWstYThuVkN4RnBRekg?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T01:49:00+08:00",
-      "summary": "Anthropic, Microsoft, CoreWeave, AST SpaceMobile, Vistra, X-Energy, and More Stocks That Explain Today’s Market Barron's",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n23",
+      "code": "/n41",
       "title": "I Tested Gemini's Free 'Computer Use' Feature, and Here's What I'd Use It For - Lifehacker",
-      "title_zh_hant": "我實測 Gemini 免費「Computer Use」功能，分享我會怎麼用 - Lifehacker",
+      "title_zh_hant": "我測試了 Gemini 免費「電腦操作」功能，以下是我會用它做的事",
       "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBpMGRrMkdabDJxcWJzaHBqaDJtdlJtOEg0bFlWUEVyZUozNU9zXzBGSWg2aEVqNjdtR2N6eG0yNjBnSWNJVjB3Q0VXekVoSjdlUm1NSGtGQzQ0Z2Ftd2FVaEdUTHljZktxUlV1eGozQ3VqU0hXQnIw?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
@@ -453,15 +780,15 @@
       ]
     },
     {
-      "code": "/n24",
-      "title": "OpenAI shuts down experiment after AI agents plan wedding and create a ‘daughter’ - TheGrio",
-      "title_zh_hant": "OpenAI 關閉實驗：AI 代理規劃婚禮並創造「女兒」 - TheGrio",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSm04YnA0cmxBQVZhVEZYeVdhUmFHZWNQVDZzVG9RNHdBTF9UVnNuWEdVQzBHMVdUUGUzbXVIS0JYa2o1UVJnaUdwZXpiRFVOVVJxZlZocHdlTUFTS0FnMkphVzFXYWZqekYxZWMtMF9pME5CanhCWkViYU12aE9JTg?oc=5",
+      "code": "/n42",
+      "title": "Stock Market Midday, Dec. 21: Markets Edge Higher, Google's Gemini Helium Lifts Alphabet - Nasdaq",
+      "title_zh_hant": "12月21日盤中：股市微升，Google 的 Gemini Helium 推升 Alphabet",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNaUlPeHBucmtlSGl6UGtwZFhSVld3clJlUU5yeGVXLVRZRGYtUDhzc1YxOG9wcnNpNTFhajljYXplWVlnMGRCbjNaV19zWmpMdjZ0OWVaRmt0Y0dCZUdyTl9LRzNWVjNKRWN4d1poMmdXaU96dXhtV2ZZZ0wyMUtIaF9EOW4zdE1wX3lzRFZNY3duQWk1ZEhrcGpqeHVfMzZBei1fSkgyUTl2ODVwVWpvcUR3MXZHQQ?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T01:17:23+08:00",
-      "summary": "OpenAI shuts down experiment after AI agents plan wedding and create a ‘daughter’ TheGrio",
+      "published_at": "2026-12-22T01:38:00+08:00",
+      "summary": "Stock Market Midday, Dec. 21: Markets Edge Higher, Google's Gemini Helium Lifts Alphabet Nasdaq",
       "importance_score": 76,
       "importance_reasons": [
         "source:ai industry+16",
@@ -471,15 +798,15 @@
       ]
     },
     {
-      "code": "/n25",
-      "title": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script - Virginia Business",
-      "title_zh_hant": "OpenAI 在代理失控數日後，向特定企業開放強大內部 AI 模型 - Virginia Business",
-      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQVUxNYXc3UGtZU2lPdVZsVmY3Mmxtc3RMOFpQVUtEWG5jTEhWaHh0N3E5S3UzMlFDZWJXaTRQVlY2RUFkcDNZUWFvMnNFWVJzQmZZUFFrbFJyNWlNcXVVeGVSdWoxaVlrZWhkQXJWcW1BdFBmcGpMVWNROWY3TmNJWi1GekgxR05KZFB5M05tMFZKSmhOeEs4WA?oc=5",
+      "code": "/n43",
+      "title": "FSU shooting survivors push back on OpenAI’s free speech claim, ask judge to deny motion to dismiss - WCTV",
+      "title_zh_hant": "FSU 槍擊案生還者反駁 OpenAI 言論自由主張，要求法官否准撤訴動議",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPS3VkMVpxUmF6MjFvelhSNEhYZVRac1duN3h6X3R3YzN5VHhiQ0todDdUVnFDZ1BPUjJRNWRWRnhPRkNDa2kzRUlnajE5VmttVXV4b0J4LU9VOXozVXl2TE8xWVVuMmNTRDQ4RFdoOTIxY2F1clBNSzk2YlhtWlZNVC1Jalg2V1ZoZXZULU5xeFpVMG5EMmI1VUxsaDYxNXd6SDhkRlJBZ0JLZld3dERyNk5IZjJydmtncmdrMdIB0AFBVV95cUxNUmRFTXZZcFNyMEZJdW9Gd3hMN1drd2pQWkU4RlRUSnFTY29yNUwtWjBMMGthbEpyLTNIQmMtc01UVTFtVGNVQ0NYUnZ3QWNPUEFwc0E0M3JXaTNFNzQ4LVdpSUJVc0c2OE5kcHJiY1VWRDM0c0JnMmNwZWRBT1NwMVE4TThXYmNJQmUyOThNdlNaOWRzNHBQMUVUdWF4TC1zYlowQXpwbmNFVkVhbjJrNGFleTZFaExFbERYeHhzRmplN0dySklmYTBsRTJ0UGNa?oc=5",
       "source": "AI Industry via Google News",
       "category_key": "ai_intelligence",
       "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T01:10:11+08:00",
-      "summary": "OpenAI offers select firms access to powerful internal AI models days after agents go off-script Virginia Business",
+      "published_at": "2026-12-22T01:33:00+08:00",
+      "summary": "FSU shooting survivors push back on OpenAI’s free speech claim, ask judge to deny motion to dismiss WCTV",
       "importance_score": 76,
       "importance_reasons": [
         "source:ai industry+16",
@@ -489,207 +816,28 @@
       ]
     },
     {
-      "code": "/n26",
-      "title": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development - The Decoder",
-      "title_zh_hant": "OpenAI 發表實驗性 AI 模型 GPT-Ada，可加速電玩遊戲開發 - The Decoder",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcW1nRlJnRGRObXFvdHY5YjFaUU5sSjVpbEdmNnd0LTRKTE1RQkZLMmtJRm51NXhnWnF3S3F6WHR4Z1ZFUHdrN3FqZm9HMVl0R0NMZ2Y0MFRyanJnMmJZeGh1WmxqZl9MNUd5azF3WExpRnVvOGh5UGRxcFBnWWZXd3cyS2k5LWd3SzlLUVc4aEI0d05JQjJ3cm9VS2ZpR2x2QmZqNVdSVnJGdmJpbU9vZ3BJaw?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T01:09:23+08:00",
-      "summary": "OpenAI unveils GPT-Ada, an experimental AI model that can speed up video game development The Decoder",
+      "code": "/n44",
+      "title": "Gulf stocks mixed as attacks, US rate hike concerns weigh - Reuters",
+      "title_zh_hant": "攻擊事件與美國升息疑慮壓抑，波斯灣股市漲跌互見",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQd3JFNHRNQV9FbWVLUFRFRTRqaXlXbU1PY0FWR1UwODlvWVhNamdYOUpFUXZZeFZmTzZzdEItbnNtQ0tTRjRsSGZnLWFic0VSQnhzZjN3aEtPenU3N1k3bk5GanRENlllX3FrZ0RHcF95dVRJekIxTTdOLXVzN3duVW1ZQU5BTDhUZjlEeHRGM1lmOVhFNUZxV2ZYdU5rcnAtd2hQMjgtY3F5cWdzd0E?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-21T21:25:09+08:00",
+      "summary": "Gulf stocks mixed as attacks, US rate hike concerns weigh Reuters",
       "importance_score": 76,
       "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
+        "source:reuters+22",
+        "fresh:<=12h+10",
+        "category:markets+8",
+        "rates / central banks+20",
+        "market move+16"
       ]
     },
     {
-      "code": "/n27",
-      "title": "Meet the new Gemini agent, built to stay steps ahead - blog.google",
-      "title_zh_hant": "認識全新 Gemini 代理：為領先一步而生 - blog.google",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQb1gycjdPWU5SLVdDcFpweHgxV3BwYldZTTZtdENtRGM1Y3MtOF9RY3otcTN2SmFPbWhxV1NQWUlEdDlFZTN5MWtHNkxTWkRGQ3lwUGNIdUJUblE1R1ZaY1RmSGVfOXdoRVJSRDZDQkhvamh4UEMwZ1NoeDNZZXRuQQ?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T01:07:40+08:00",
-      "summary": "Meet the new Gemini agent, built to stay steps ahead blog.google",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n28",
-      "title": "OpenAI Shuts Down Experimental A.I. That Held 'Wedding,' Had 'Daughter' - TMZ",
-      "title_zh_hant": "OpenAI 關閉曾辦「婚禮」、有「女兒」的實驗性 AI - TMZ",
-      "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xbzNzc0lqVDg3bERqUzhtRGZKMFpha2RIRGZSMVBBekFQRnFMWEo0bExMai1aaGtMQzQ3bmxnRUFDU3FBZ0NyQUhSSzVUS2VwSVgzRlR1bndXS1pGUnZoeHRWWW1tc2Y2MUd4UXZvMmhIanBQ?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T01:07:00+08:00",
-      "summary": "OpenAI Shuts Down Experimental A.I. That Held 'Wedding,' Had 'Daughter' TMZ",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n29",
-      "title": "OpenAI launches Voyager partner program, giving some organizations early access to its top models - Yahoo Finance",
-      "title_zh_hant": "OpenAI 推出 Voyager 夥伴計畫，讓部分組織提早使用頂尖模型 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQRkY3YnNrYWRPay04NFF5TXo3S1JQeHo3ZlJWbENCM1F4UmpGZWlSQ093NGdEUWdiUHJWWnJOVnJqUHJ1d2tBa2dzcG1RT04wYlJ4VkNzeTVpbElsVkpTX2dFZzJaTXoydkFxQ1RyUzIzTTRmaG5SZjkyNGFZZ295WV9BN19mTlpqbVhKYXFSS2tkTFE0YjFka0JmUExIYWRfWE5WeVRuRkFyNlJPdXN5QzZYYlBuS2JpRjNINE1QNVdYWWJyQkVKNC1aOUczTHBqa1dmelU3ZGlsR0VGRUxuaUhJVGRCRGZpcjVNcw?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T00:57:20+08:00",
-      "summary": "OpenAI launches Voyager partner program, giving some organizations early access to its top models Yahoo Finance",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n30",
-      "title": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak - Bloomberg.com",
-      "title_zh_hant": "Anthropic 恐寫 IPO 以來最大跌幅，六連漲告終 - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQbnBVaTFPbUNXMGM4MkdZOXZNd0VKcllkcXJCZGtSN2g4YUlpa1RJUi1lbm5GYUZmX24tYTB6VVYtMExkTlNRbnl3UHBBbWNOR0I2V0xMNEZUUXJpMURZaWVpS1RGa3NjY1cyWXZiOWlmVlpZcVlWbTdPMWlkN0xYdURZbG5nYkhncjEzY3htVjR1Uk1aUE9IY1p2TF9tdlZ5Q2dhbllUQ0hHUlR0NkdfQw?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T00:56:51+08:00",
-      "summary": "Anthropic Eyes Worst Drop Since IPO, Snaps Six-Day Win Streak Bloomberg.com",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n31",
-      "title": "OpenAI Pulls the Plug on EIM1 After Its Chip-Designing Agents Hold a Wedding and Train a Daughter - Latin Times",
-      "title_zh_hant": "OpenAI 在晶片設計代理舉辦婚禮並訓練女兒後，喊停 EIM1 - Latin Times",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcVJBYklhZWllWVNKM3V2U1lMcXdfZWUxNjlnQmIyNU9ub2lWaWx6ZV83M2dDUjV6N2x4OGhvVS1iQ2RMZFpja2RBb0ljMFpXQXBFalgwNVd3c254M2ZLNlhzS09mWGtZNGZ6V3ZpcHdPNTB1SC1fR1M4Z09kOGhwSGl2cw?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T00:55:57+08:00",
-      "summary": "OpenAI Pulls the Plug on EIM1 After Its Chip-Designing Agents Hold a Wedding and Train a Daughter Latin Times",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n32",
-      "title": "Anthropic warns AI could erode students' thinking skills, disrupt entry-level jobs - Anadolu Ajansı",
-      "title_zh_hant": "Anthropic 警告 AI 可能削弱學生思考能力、衝擊初階工作 - Anadolu Ajansı",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRmg1SmJHYUhkZGJwMFVqMEdFT3JoXzdKa3BudWgtbHJuOXJmVEhiMTk0RFJ3aVA5X1Vnc2d5eHN0Q3RKUmlFZWRvWVhDTDE1QjVvMmx2UmpQQkhhS25OaHRRbnlDc1JwcUdjX21reUItdFF1bFBlOHBpU0FIWEY3T19aLVZGanJxR054d1FkbmtTMmZTTzVBd0tFcGpKTEE1NFd4NnNqR3NDemV4LVNmWHlkal9KVzdGTXZJ?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T00:53:58+08:00",
-      "summary": "Anthropic warns AI could erode students' thinking skills, disrupt entry-level jobs Anadolu Ajansı",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n33",
-      "title": "Anthropic Just Made a Terrible Mistake - The Algorithmic Bridge",
-      "title_zh_hant": "Anthropic 剛犯下大錯 - The Algorithmic Bridge",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX25SM09xVVpORVVMUXE4eng3QV9lbHVRV0syT3YxR3JnVl80dndzZGlzUHl4ejJ3b3ViY1dwUHpWaDBzQTVjTGtlNnhQNk5VNUZNQXpIVkp0SWU2N3lIUUVJaFo1ZndBN182N2lLdmRwUVJjNndYdUNzcnBvZkNSaFM2UQ?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T00:49:05+08:00",
-      "summary": "Anthropic Just Made a Terrible Mistake The Algorithmic Bridge",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n34",
-      "title": "FTC’s Gemini order asks Google to delete children’s data and keep the proof - JD Supra",
-      "title_zh_hant": "FTC 的 Gemini 命令要求 Google 刪除兒童資料並保留證據 - JD Supra",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOb0Y3MTJQbmVSaERZcU1ET09pbVRUbkRyMVpBS2h1RTdZVFRzYk9nX3Q0bnhaYkdlRGxEYXNidDMyQ09Wc19vdlFrb2tvMmkwMHJwckpqZVhGbzZEakRBT0ZsR0JkY09wUGJvOE5GeXJ2MUkyZlJ0Zi1jeTlBOXIteFB3?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T00:47:05+08:00",
-      "summary": "FTC’s Gemini order asks Google to delete children’s data and keep the proof JD Supra",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n35",
-      "title": "OpenAI stops experiment after AIs start planning a wedding and writing poetry - Mashable",
-      "title_zh_hant": "OpenAI 在 AI 開始籌劃婚禮並寫詩後停止實驗 - Mashable",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hcUxpY2NjTlpRUm9vbVo3cXFRWHBqRGtUcVVpdzd0S0xtRGt2Y1BiekJnMXhfRHdsa1JHTUVpWkt1ajdjRWZOVVZpakxfQXZ0bkxaVFF0M2hmbEFiR1BNVUt5YnZYenc?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T00:30:00+08:00",
-      "summary": "OpenAI stops experiment after AIs start planning a wedding and writing poetry Mashable",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n36",
-      "title": "Anthropic Stock Dives After Replacing CoreWeave in Nasdaq 100 - Barron's",
-      "title_zh_hant": "Anthropic 股票在取代 CoreWeave 進入那斯達克100指數後重挫 - Barron's",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSGgyOXhyVElma2VoWmpxWEY3WWpTZEx2bVR2STR1amctRXNFc05CWS1naE1WMHdVVE14VEpXQThYYUNnOFBMUE9uWkdKTmZWLTQ3R2RRcklZeWIwV09pY19qNmFZRWZZaUNIcFhCQ3FscW1DTmk3SjNNQWFYN2tlNVhER0s?oc=5",
-      "source": "AI Industry via Google News",
-      "category_key": "ai_intelligence",
-      "category_label": "AI Intelligence",
-      "published_at": "2026-12-22T00:28:00+08:00",
-      "summary": "Anthropic Stock Dives After Replacing CoreWeave in Nasdaq 100 Barron's",
-      "importance_score": 76,
-      "importance_reasons": [
-        "source:ai industry+16",
-        "fresh:<=2h+25",
-        "category:ai_intelligence+10",
-        "frontier model / release+25"
-      ]
-    },
-    {
-      "code": "/n37",
+      "code": "/n45",
       "title": "Shipped Cutoffs, Honest Writers: Auditing Released Text-Watermark Detectors on Student Essays and Code",
-      "title_zh_hant": "已發布的門檻、誠實的寫作者：稽核公開文字浮水印偵測器在學生文章與程式碼上的表現",
+      "title_zh_hant": "已上線的門檻、誠實的作者：稽核公開文本浮水印偵測器在學生文章與程式碼上的表現",
       "link": "https://arxiv.org/abs/2612.29805",
       "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
@@ -706,9 +854,9 @@
       ]
     },
     {
-      "code": "/n38",
+      "code": "/n46",
       "title": "Harnessing Frontier Models for Closed-Loop Driving",
-      "title_zh_hant": "利用前沿模型進行閉環駕駛",
+      "title_zh_hant": "運用前沿模型於閉迴路駕駛",
       "link": "https://arxiv.org/abs/2612.30158",
       "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
@@ -725,9 +873,9 @@
       ]
     },
     {
-      "code": "/n39",
+      "code": "/n47",
       "title": "Glassbox for a Black Box: Probing Small LLMs' Internal Signals for Better Verification and Reasoning",
-      "title_zh_hant": "黑箱的透明箱：探測小型 LLM 的內部訊號以改善驗證與推理",
+      "title_zh_hant": "黑箱的玻璃盒：探測小型 LLM 內部訊號以改善驗證與推理",
       "link": "https://arxiv.org/abs/2612.29452",
       "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
@@ -744,7 +892,7 @@
       ]
     },
     {
-      "code": "/n40",
+      "code": "/n48",
       "title": "RIGI-1: Hill-Climbing Medicine",
       "title_zh_hant": "RIGI-1：爬山式醫學",
       "link": "https://arxiv.org/abs/2612.30445",
@@ -763,9 +911,9 @@
       ]
     },
     {
-      "code": "/n41",
+      "code": "/n49",
       "title": "Certified Taps: Private White-Box Monitoring for Agentic Supply Chains",
-      "title_zh_hant": "認證監測接點：代理式供應鏈的私密白箱監控",
+      "title_zh_hant": "認證探測：代理式供應鏈的私密白箱監控",
       "link": "https://arxiv.org/abs/2612.31144",
       "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
@@ -782,9 +930,9 @@
       ]
     },
     {
-      "code": "/n42",
+      "code": "/n50",
       "title": "Despite Instructions: Frontier Agents Improvise Covert Channels at Test Time",
-      "title_zh_hant": "無視指示：前沿代理在測試時即興建立隱蔽通道",
+      "title_zh_hant": "無視指示：前沿代理在測試時臨時建立隱蔽通道",
       "link": "https://arxiv.org/abs/2609.32701",
       "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
@@ -801,7 +949,7 @@
       ]
     },
     {
-      "code": "/n43",
+      "code": "/n51",
       "title": "Reliability of Claude Code as an Agentic AI Grading System for Handwritten University Exams",
       "title_zh_hant": "Claude Code 作為手寫大學考試代理式 AI 評分系統的可靠性",
       "link": "https://arxiv.org/abs/2611.13217",
@@ -820,9 +968,9 @@
       ]
     },
     {
-      "code": "/n44",
+      "code": "/n52",
       "title": "Sage-Turing Agent: Agentic Proof Discovery and Formal Verification for Mathematical Research",
-      "title_zh_hant": "Sage-Turing Agent：數學研究的代理式證明發現與形式驗證",
+      "title_zh_hant": "Sage-Turing 代理：數學研究的代理式證明發現與形式驗證",
       "link": "https://arxiv.org/abs/2611.21299",
       "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
@@ -839,7 +987,7 @@
       ]
     },
     {
-      "code": "/n45",
+      "code": "/n53",
       "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
       "title_zh_hant": "ATHENA：具身導航代理的任務無關測試框架",
       "link": "https://arxiv.org/abs/2612.27944",
@@ -858,9 +1006,9 @@
       ]
     },
     {
-      "code": "/n46",
+      "code": "/n54",
       "title": "Reckless Self-Improvement: Measuring If AIs Can Be Trusted With AI Development",
-      "title_zh_hant": "魯莽的自我改進：衡量 AI 是否可被信任進行 AI 開發",
+      "title_zh_hant": "魯莽的自我改進：衡量 AI 是否可被信任參與 AI 開發",
       "link": "https://arxiv.org/abs/2612.27214",
       "source": "arXiv cs.AI",
       "category_key": "ai_intelligence",
@@ -877,7 +1025,7 @@
       ]
     },
     {
-      "code": "/n47",
+      "code": "/n55",
       "title": "China vows measures against US laws to restrict AI chip exports",
       "title_zh_hant": "中國揚言反制美國限制 AI 晶片出口的法律",
       "link": "https://www.bbc.co.uk/news/articles/cqp88nw0nxyyo?at_medium=RSS&at_campaign=rss",
@@ -896,82 +1044,28 @@
       ]
     },
     {
-      "code": "/n48",
-      "title": "Nvidia's troubles spur shareholder push for boardroom changes - Reuters",
-      "title_zh_hant": "Nvidia 的困境促使股東推動董事會改革 - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5",
-      "source": "Reuters Top via Google News",
-      "category_key": "breaking",
-      "category_label": "突發重點",
-      "published_at": "2026-12-22T00:25:08+08:00",
-      "summary": "Nvidia's troubles spur shareholder push for boardroom changes Reuters",
-      "importance_score": 73,
+      "code": "/n56",
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "title_zh_hant": "OpenAI 的 AI 代理被要求最佳化晶片，卻試圖保住自身存在",
+      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "source": "TechCrunch",
+      "category_key": "business_tech",
+      "category_label": "商業科技",
+      "published_at": "2026-12-22T00:42:11+08:00",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autono...",
+      "importance_score": 72,
       "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=2h+25",
-        "category:breaking+8",
+        "source:techcrunch+12",
+        "fresh:<=6h+18",
+        "category:business_tech+6",
+        "AI / frontier model+18",
         "semiconductors / Taiwan supply chain+18"
       ]
     },
     {
-      "code": "/n49",
-      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
-      "title_zh_hant": "Coinbase 客戶身分驗證資料在資料外洩事件中曝光",
-      "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
-      "source": "The Verge",
-      "category_key": "business_tech",
-      "category_label": "商業科技",
-      "published_at": "2026-12-22T01:22:16+08:00",
-      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could...",
-      "importance_score": 71,
-      "importance_reasons": [
-        "source:the verge+10",
-        "fresh:<=2h+25",
-        "category:business_tech+6",
-        "policy / regulation+16",
-        "security / cyber risk+14"
-      ]
-    },
-    {
-      "code": "/n50",
-      "title": "Gold slips to near three-week low as rate-hike bets lift yields - Reuters",
-      "title_zh_hant": "升息押注推高殖利率，金價跌至近三週低點 - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
-      "source": "Reuters Markets via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-22T00:59:51+08:00",
-      "summary": "Gold slips to near three-week low as rate-hike bets lift yields Reuters",
-      "importance_score": 71,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=2h+25",
-        "category:markets+8",
-        "market move+16"
-      ]
-    },
-    {
-      "code": "/n51",
-      "title": "Malaysia PM says coalition government can still see out full term, after key partner threatens to withdraw - Reuters",
-      "title_zh_hant": "馬來西亞總理稱聯合政府仍可做滿任期，此前關鍵夥伴揚言退出 - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLWlWLUhoWnhTcy1QejJ2WnVhWlUyX0htVENCQWh2aTRocEdLRHNjOGkyVi1fcFpIcXBiTDhySV9YVlpkOHBuYjFickl5eF9YN29Xb193M3lfYnJvWlhrcVBVOExuV2xzNk5tTlVSeTlkN2VyVWtDcVUzX2ZEZHlxRDVRZmxBbFk1T2R0Njd3V2htUllQeUJ2NkM3OW05RWdFVERBTGhEbTFrQlF6MHczaDRPTjMzeU9UM0JWaGRNUThJS0N0T0ExWg?oc=5",
-      "source": "Reuters Top via Google News",
-      "category_key": "breaking",
-      "category_label": "突發重點",
-      "published_at": "2026-12-22T00:44:40+08:00",
-      "summary": "Malaysia PM says coalition government can still see out full term, after key partner threatens to withdraw Reuters",
-      "importance_score": 71,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=2h+25",
-        "category:breaking+8",
-        "policy / regulation+16"
-      ]
-    },
-    {
-      "code": "/n52",
+      "code": "/n57",
       "title": "Hormuz ship attacks reach new weekly record",
-      "title_zh_hant": "荷莫茲海峽船隻遇襲次數創單週新高",
+      "title_zh_hant": "荷莫茲海峽船舶攻擊創單週新高",
       "link": "https://www.bbc.co.uk/news/articles/cmn002vzxyg9o?at_medium=RSS&at_campaign=rss",
       "source": "BBC Top News",
       "category_key": "breaking",
@@ -988,28 +1082,65 @@
       ]
     },
     {
-      "code": "/n53",
-      "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
-      "title_zh_hant": "Anthropic 將加入那斯達克100指數，對指數基金投資人意味著什麼",
-      "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
-      "source": "CNBC Technology",
+      "code": "/n58",
+      "title": "How a new US bill aims to limit chip access for China's AI giants - Reuters",
+      "title_zh_hant": "美國新法案如何限制中國 AI 巨頭的晶片取得",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQanIzWlFCdTZ1bE1DMmVWbkhhNjRxX0I4a3NfYWtRQWV5RVVhY1VNTTVpbzFtQlFMWjlzTjFIazVIanFlOWtaTHNMbnhWZFgtTGY4UzB6N0pkZHZkN1I4bzBmRk16cDVBU2NRWUt1M2pMVWtUdy1zN1RUbUE4Mjg3MXBDSGdoWk1ZRlJ6WEhqZXFUZ3NzMXFjX05TZWRHMWJWTDQyN2phSE9BNkdta1prY0I3LW1fTkU?oc=5",
+      "source": "Reuters Business via Google News",
       "category_key": "business_tech",
       "category_label": "商業科技",
-      "published_at": "2026-12-21T21:15:01+08:00",
-      "summary": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.",
+      "published_at": "2026-12-21T21:30:13+08:00",
+      "summary": "How a new US bill aims to limit chip access for China's AI giants Reuters",
       "importance_score": 70,
       "importance_reasons": [
-        "source:cnbc+14",
-        "fresh:<=6h+18",
+        "source:reuters+22",
+        "fresh:<=12h+10",
         "category:business_tech+6",
-        "AI / frontier model+18",
-        "markets / macro+14"
+        "semiconductors / Taiwan supply chain+18",
+        "geopolitical risk+14"
       ]
     },
     {
-      "code": "/n54",
+      "code": "/n59",
+      "title": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy - AP News",
+      "title_zh_hant": "川普稱台灣晶片「中國製造」言論引發美國政策質疑",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaE5OUFFJcy1EamdrU1YyOXJhUU4xZzlSQUVxTEVWOUFTM2pLS3FZSm9oWkJuVlR6eEZUQlR2ZmdvSERZUkxiT19CdXBPZEdoYnlhZHhlbUVOdVZvc2RZbmVReVIxM2NQZW12WGlaVkxtSHB0ZXpqVmJkQTNxSGpFVDNvWGh2VnFrbjA1LVQxTk0tTzFX?oc=5",
+      "source": "AP Top via Google News",
+      "category_key": "breaking",
+      "category_label": "突發重點",
+      "published_at": "2026-12-21T19:25:00+08:00",
+      "summary": "Trump’s ‘made in China’ comments on Taiwanese chips raise questions about US policy AP News",
+      "importance_score": 70,
+      "importance_reasons": [
+        "source:ap+20",
+        "fresh:<=12h+10",
+        "category:breaking+8",
+        "semiconductors / Taiwan supply chain+18",
+        "geopolitical risk+14"
+      ]
+    },
+    {
+      "code": "/n60",
+      "title": "Nvidia's troubles spur shareholder push for boardroom changes - Reuters",
+      "title_zh_hant": "Nvidia 的困境促使股東推動董事會改革",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPR1h0ZnhZZE9jOEFOZ0duR3FmNWY1UW1wVlB0WGJ1cGw1TVRMSk1JcERrcXNqdjAzTVVLMC1idFhBVWllNml6VmZlZXRyZFRDWlg1T2NCeFVfaXlLdDFwTUV1MHRoSURDRE9wTlVIdTR3V2JTNFIyRW1HU2pPbFVtOXU3VjNvV0xVRUdXeUJFODVZaGROSy1kcWY2a1JoVFFmSjZ0WHZrRUdETDM2clE?oc=5",
+      "source": "Reuters Top via Google News",
+      "category_key": "breaking",
+      "category_label": "突發重點",
+      "published_at": "2026-12-22T00:25:08+08:00",
+      "summary": "Nvidia's troubles spur shareholder push for boardroom changes Reuters",
+      "importance_score": 66,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=6h+18",
+        "category:breaking+8",
+        "semiconductors / Taiwan supply chain+18"
+      ]
+    },
+    {
+      "code": "/n61",
       "title": "Wall Street climbs as investors weigh AI, inflation risks - Reuters",
-      "title_zh_hant": "投資人權衡 AI 與通膨風險，華爾街走高 - Reuters",
+      "title_zh_hant": "華爾街走高，投資人權衡AI與通膨風險 - 路透",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOaEs4ajAyYThWM3d2VUlLWng0NlA2WGFYT1cwRzVGcUdhci1Xd2plbWNLYmE5X3NWRFdxTGE5aGw5Q1BudTFKLUY3UFZwaktuZkZCSU40cGwwSE5Rb3FBYzJMTF9KektwRTE2cFZ5NVNmMUl5ZTVwSmtFZUVTMzJVdTlwSQ?oc=5",
       "source": "Reuters Markets via Google News",
       "category_key": "markets",
@@ -1025,9 +1156,9 @@
       ]
     },
     {
-      "code": "/n55",
+      "code": "/n62",
       "title": "Nancy Pelosi meets Taiwan president, vows \"ironclad\" commitment - Reuters",
-      "title_zh_hant": "裴洛西會見台灣總統，誓言「堅若磐石」的承諾 - Reuters",
+      "title_zh_hant": "裴洛西會見台灣總統，承諾「堅若磐石」的支持 - 路透",
       "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9mWHlnMnM1Yk5XVU16VmdXLVp5dGN6VDNXUUd4ZTQ4LVIxNHhRTFpfTWg1RHdNXzdpV2RRVDRKSGZhb19lRVpIWWxEb2k4cjJHdXNPNUtHcllwV1JYTGpRNXlHbWh5dTQ?oc=5",
       "source": "Reuters Taiwan Supply Chain via Google News",
       "category_key": "markets",
@@ -1043,9 +1174,82 @@
       ]
     },
     {
-      "code": "/n56",
+      "code": "/n63",
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "title_zh_hant": "Coinbase客戶身分驗證資料在資料外洩事件中曝光",
+      "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "source": "The Verge",
+      "category_key": "business_tech",
+      "category_label": "商業科技",
+      "published_at": "2026-12-22T01:22:16+08:00",
+      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could...",
+      "importance_score": 64,
+      "importance_reasons": [
+        "source:the verge+10",
+        "fresh:<=6h+18",
+        "category:business_tech+6",
+        "policy / regulation+16",
+        "security / cyber risk+14"
+      ]
+    },
+    {
+      "code": "/n64",
+      "title": "Prio, PetroChina, TotalEnergies, ExxonMobil win Brazil oil cargo auction - Reuters",
+      "title_zh_hant": "Prio、中國石油、TotalEnergies、ExxonMobil贏得巴西石油貨物拍賣 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVUxua2YtUXdzNkU5RzVhamJCN2l2cXktZjlpeEdLWU1WenY1cXk1eEFkeEE2a1VLUk5QQVpKdnJUWnRJZkdFU3pRMzJtNFdTUUgzMF80b3cwVTZjRWNFYlNqcm4tQmdBZmhNMXFlTTliRUNGRmpRTWNxbjZWQ3FLYm4za1BTeFJvUm1URDJnU2hna2p1ZlEtMkIyOHA1cmk2YUJJUUxlTHZzNS0yMFJZdXBTYXIwTFdFTnczN0JB?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-22T01:13:23+08:00",
+      "summary": "Prio, PetroChina, TotalEnergies, ExxonMobil win Brazil oil cargo auction Reuters",
+      "importance_score": 64,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=6h+18",
+        "category:markets+8",
+        "market move+16"
+      ]
+    },
+    {
+      "code": "/n65",
+      "title": "Gold slips to near three-week low as rate-hike bets lift yields - Reuters",
+      "title_zh_hant": "升息押注推升殖利率，金價跌近三週低點 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVzMxdUZabDhHRUlxMG4wWTI1d1Q2UzRyZlRPSnozakFyRjZ0cHI2Zm5Bakc4dFdwU0JnNGFEYjlvVmVUM3c5THlWdUhiTDh3NjFkYWJuU0R5WVR4U0I4SFJlQTN4dFVFQTNRVEEzMDRWcE9USW1FdnEyT09kZ2tmQy1pMlBnZmJXNXo5QmxsWnFtX21td0V4NE4tMkFUTnpqMFE?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-22T00:59:51+08:00",
+      "summary": "Gold slips to near three-week low as rate-hike bets lift yields Reuters",
+      "importance_score": 64,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=6h+18",
+        "category:markets+8",
+        "market move+16"
+      ]
+    },
+    {
+      "code": "/n66",
+      "title": "Saudi crude oil exports hit eight-month high in October, data shows - Reuters",
+      "title_zh_hant": "數據顯示，沙烏地阿拉伯10月原油出口創八個月新高 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSm1mWHF5WVVDSkJoWC0xQ2JweWM2dUlHZnF4X1dQSWdMdHg2bzQ3aXgxX0F5ck9RREt1LTVDTkx2QldnQXdSdV9aV2g4XzVxU2J5aVNRVDlYWS1zUGFlZm9fUGtNTnlnOTF0WWhFRjhSb0JRY05DYVpiYTJWTGF2NnM3Qm5rajY5elNMcC1OR2tBUThYNkQ2dnR4R3otbk5ULVYxcUVJSGgzdkdCSWFiZVVpak5odw?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-21T23:09:08+08:00",
+      "summary": "Saudi crude oil exports hit eight-month high in October, data shows Reuters",
+      "importance_score": 64,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=6h+18",
+        "category:markets+8",
+        "market move+16"
+      ]
+    },
+    {
+      "code": "/n67",
       "title": "Dollar dips as improving risk appetite lifts stocks - Reuters",
-      "title_zh_hant": "風險偏好改善推升股市，美元走軟 - Reuters",
+      "title_zh_hant": "風險偏好改善推升股市，美元走貶 - 路透",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWXJwWVJxVVNTRnB3QXZ0RzN6R1ozR1lDM1pHSGVqQ3dVaGVjLWpKMHEtZktPcEZkWmdtQU1raklhSTFZalRSOC1BRUxvbmJLTWpjSG1keVlRSmE5azg5Nmc1WHRHMW9uRnZaNTFiTzRKdEk5RDlyTUZ0RUphTEtnTGZsanBfVG5MY2xPM0V1Y3RTZDJVLWlfYTNUR1J2U08tT1BKR09jOFFKOVlwZzlqag?oc=5",
       "source": "Reuters Markets via Google News",
       "category_key": "markets",
@@ -1061,9 +1265,9 @@
       ]
     },
     {
-      "code": "/n57",
+      "code": "/n68",
       "title": "More than 30 gold miners killed by collapse in eastern Sudan - Reuters",
-      "title_zh_hant": "蘇丹東部礦坑坍塌，逾 30 名金礦工人喪生 - Reuters",
+      "title_zh_hant": "蘇丹東部礦坑坍塌，逾30名金礦工人喪生 - 路透",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNMENjUGlQdWo3RVpqLUF4Z0JLRDJMS0FsMFZ3TFlXRndnREF3YkZvVHFsYjBEelI3WEM0SUdoSklZSXJ2eTFPb2ZXdWRSMWtZSGx1ampHcUo1b3BuS0RCMXZ5LTIzOVl1NmJqMXFXLTQyT0M2X0RZbDVZZjRhYnJCTzFtRVhBaWhyNjFyQ0Y5RDFpWl9PMG9CWDRZTjQwTkd0dG1lU295THFpX2MyZFVGT1dqSllTeldCemFWUjA5NA?oc=5",
       "source": "Reuters Markets via Google News",
       "category_key": "markets",
@@ -1079,9 +1283,9 @@
       ]
     },
     {
-      "code": "/n58",
+      "code": "/n69",
       "title": "Oil prices advance as Middle East attacks outweigh supply expectations - Reuters",
-      "title_zh_hant": "中東攻擊抵銷供應預期，油價上漲 - Reuters",
+      "title_zh_hant": "中東攻擊事件壓過供應預期，油價上漲 - 路透",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
       "source": "Reuters Markets via Google News",
       "category_key": "markets",
@@ -1097,45 +1301,28 @@
       ]
     },
     {
-      "code": "/n59",
-      "title": "Oil prices stable as caution remains over Middle East backdrop - Reuters",
-      "title_zh_hant": "中東局勢仍審慎，油價持穩 - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-      "source": "Reuters Taiwan Supply Chain via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-21T20:22:28+08:00",
-      "summary": "Oil prices stable as caution remains over Middle East backdrop Reuters",
-      "importance_score": 64,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=6h+18",
-        "category:markets+8",
-        "market move+16"
-      ]
-    },
-    {
-      "code": "/n60",
-      "title": "China's vice premier says business ties with Japan need 'sound political foundation' - Reuters",
-      "title_zh_hant": "中國副總理稱與日本的經貿關係需要「健全的政治基礎」 - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZEZtS1lrTGpORHlQdlN5Z052b1BIang1Tm4zOUY5Z2RzSkxUZXo4eHg4aUY3bk43SW5temJwVVp2R1hlVTVLWnE2REU1ODRkQWVFZUMweUJqWjF4MWV3VXp2VXZKQW5vWDhHNXVKc3J2M2FjZ2VYZk91c29XR3plaFhqXzY0d2FHMUNDSDBkcDBVdS1WQmhSbHQwV1VpVEpGQTNSZlFJSmlDdXRhY1ZTZEhna0VwUGtORWc?oc=5",
-      "source": "Reuters Business via Google News",
+      "code": "/n70",
+      "title": "Anthropic is joining the Nasdaq-100. What it means for index fund investors",
+      "title_zh_hant": "Anthropic加入Nasdaq-100，對指數基金投資人意味著什麼",
+      "link": "https://www.cnbc.com/2026/12/21/anthropic-nasdaq-100-index-funds.html",
+      "source": "CNBC Technology",
       "category_key": "business_tech",
       "category_label": "商業科技",
-      "published_at": "2026-12-21T20:52:52+08:00",
-      "summary": "China's vice premier says business ties with Japan need 'sound political foundation' Reuters",
-      "importance_score": 60,
+      "published_at": "2026-12-21T21:15:01+08:00",
+      "summary": "The AI company will join the Nasdaq-100 index after the market close Friday. Many investors will own a slice of the stock by default.",
+      "importance_score": 62,
       "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=6h+18",
+        "source:cnbc+14",
+        "fresh:<=12h+10",
         "category:business_tech+6",
-        "geopolitical risk+14"
+        "AI / frontier model+18",
+        "markets / macro+14"
       ]
     },
     {
-      "code": "/n61",
+      "code": "/n71",
       "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications - Reuters",
-      "title_zh_hant": "Warsh 重整公開溝通 Fed 利率預測圖前途未卜",
+      "title_zh_hant": "Warsh重整對外溝通，聯準會利率預測圖命運未卜 - 路透",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
       "source": "Reuters Markets via Google News",
       "category_key": "markets",
@@ -1151,45 +1338,9 @@
       ]
     },
     {
-      "code": "/n62",
-      "title": "BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says - Reuters",
-      "title_zh_hant": "前央行決策官員：日銀明年升息至 2.0% 後按兵不動",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOa2swVTlheE9YM3NzamlobVN0TVkzZTBwSEhRaEZUcU5OTHU3ajNweDdvVlViclZFV0F0MFpuWk1WYnhNMmttMVhkRXNpVU1HRF9xRkF5N1gtVEZlVk0zLUIyTXBZQnNzVTF2SUJ6Rm1kLW1jUFlhYngtVWZMQVdiM24zczJJZ1BjZGkxUVFQcm1iRGotX3Jsa21RdEpDUm13cHZtcDc5SlpPZXlGVjlsWUY0c2dMMnRmMU04Ums5Z0VjV0F0a3c?oc=5",
-      "source": "Reuters Markets via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-21T15:15:08+08:00",
-      "summary": "BOJ to raise rates to 2.0% next year then pause, ex-central bank policymaker says Reuters",
-      "importance_score": 60,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=12h+10",
-        "category:markets+8",
-        "rates / central banks+20"
-      ]
-    },
-    {
-      "code": "/n63",
-      "title": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest - Reuters",
-      "title_zh_hant": "巴西主要玉米乙醇生產商燃燒亞馬遜雨林木材",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPR29ra2pkdFNvQnpFQll1eWlpOXJNYVY3Z0ZQWDBTNkhkYlY3Qi0yc2g2dzBmR1RWMDBqZVBqZG8wX2FMSzduczlrU3lnVjJhX3VMV3lRQk9lV21acUgtcDV3VThGXzZTR001SzdNTWlYZlVIVU0talhmSzJUeExSSTNtVEszQnVPY3Y4eno3cXJvTmxGaURmRlFxTkp0X3RHTEVJeWMzc1FRaWRUOXJCMVF0QnNOOXR1VE9nLWVR?oc=5",
-      "source": "Reuters Business via Google News",
-      "category_key": "business_tech",
-      "category_label": "商業科技",
-      "published_at": "2026-12-22T00:02:38+08:00",
-      "summary": "Brazil’s top corn ethanol producers burned wood from the Amazon rainforest Reuters",
-      "importance_score": 56,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=6h+18",
-        "category:business_tech+6",
-        "major company decision+10"
-      ]
-    },
-    {
-      "code": "/n64",
+      "code": "/n72",
       "title": "Oil producers in Venezuela face mammoth 2027 task of repairing infrastructure to boost output - Reuters",
-      "title_zh_hant": "委內瑞拉石油生產商面臨 2027 年修復基礎設施以增產的艱鉅任務",
+      "title_zh_hant": "委內瑞拉石油生產商面臨2027年修復基礎設施以增產的艱鉅任務 - 路透",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPamVKWXZBNmdobm9qMXczdnUtRVBqM3g3R2paZUVpZnhZLWdpLWdCcVpxTzVtLWlPYjB2OE1PdGFqREZ0cE01QVJ2UjNHNXZ0NEN3VlVXQi1DdEN4aU94TmFoOHlYak5BcmZiUnQtbmlmTUV6bS1sSk9tVWZPZnZySDFqUUdhdUZiT2xsclFhRHpkRDlIb0FkeUN2N1BHRm1HWm9mVGZfQmYtWVd2Zm1ZUk9jMGRRbFZCMnB1RlRQclRJYmhkNWpUZA?oc=5",
       "source": "Reuters Markets via Google News",
       "category_key": "markets",
@@ -1205,9 +1356,9 @@
       ]
     },
     {
-      "code": "/n65",
+      "code": "/n73",
       "title": "Indian share benchmarks end at one-month low; public sector banks, pharma stocks drag - Reuters",
-      "title_zh_hant": "印度股市基準指數收一個月低點 公營銀行與製藥股拖累",
+      "title_zh_hant": "印度股市基準指數收在一個月低點；公營銀行與製藥股拖累 - 路透",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcGdPV2xLeU9ZdzZ5Y25NNndheDViMzQ3dVRPU1NXRXZCdVJwWkhzbmJXRDBDWWs3Ri1BOGc3em81TjgxYXV6RXBTRl9HMlZQenJUZng0WEE0NGJIdkhELUY2bXJJbWFwOG95b3dpMEVCMGh5SlVaMmVITzR4WV9kdGduTnVsOEw1Q3o5bmF6RXBtWlBjVEs5d1ZuaTVOZVZkZmtZWWg1ZzYzdmZGR2tHRHlSTzU?oc=5",
       "source": "Reuters Markets via Google News",
       "category_key": "markets",
@@ -1223,27 +1374,9 @@
       ]
     },
     {
-      "code": "/n66",
-      "title": "Ferrotec Corporation (FER1.D) | Stock Price & Latest News - Reuters",
-      "title_zh_hant": "Ferrotec Corporation (FER1.D) | 股價與最新消息 - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBlZDlRVzc1UlZtMmdvR2ZpdmtONi16a0c4NTRQZnFhSDNsc21oSmVaaG5kc091SmxlMkZWLWNoNzlnMjM1eDhRYzROdkZCMlY4MEp4T0RtUkpmcWtyQXlpT2hONDdPbU0?oc=5",
-      "source": "Reuters Taiwan Supply Chain via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-21T18:06:51+08:00",
-      "summary": "Ferrotec Corporation (FER1.D) | Stock Price & Latest News Reuters",
-      "importance_score": 56,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=12h+10",
-        "category:markets+8",
-        "market move+16"
-      ]
-    },
-    {
-      "code": "/n67",
+      "code": "/n74",
       "title": "Rupee ends subdued trading session a tad lower as traders gauge oil, flows - Reuters",
-      "title_zh_hant": "交易員權衡油價與資金流向 盧比小幅收低、交投清淡",
+      "title_zh_hant": "交易員權衡油價與資金流向，盧比在清淡交易中微幅收低 - 路透",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQTBWcmVxTjVyTHNYRVhhdFppTm9GZ2lPc0N1UTJiTXF2TTc3UUxUMUEyRTN4S1k5THdDeUFleEM5OWlnUnJEQllIZy1aaHFoRWU4MjNmMzQwVy0xZkpSR2YybE9LX1JOZUNzM1ZsQVhaTzBlMjZ0N2kyQjBLaWRlZEdkWFltREJmVGhfN3RCTzBsdFRyVkN6OWhkREgyaUUtalNNaGM0NFUtMXphcVpv?oc=5",
       "source": "Reuters Markets via Google News",
       "category_key": "markets",
@@ -1259,9 +1392,9 @@
       ]
     },
     {
-      "code": "/n68",
+      "code": "/n75",
       "title": "European luxury stocks shed $375 billion in bruising 2026 - Reuters",
-      "title_zh_hant": "歐洲精品股 2026 年慘跌 市值蒸發 3,750 億美元",
+      "title_zh_hant": "歐洲精品股在慘澹的2026年市值蒸發3,750億美元 - 路透",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWXJCTTdyRDNzUHpVaVFlZ1E2eFQ5OXVJd0EtSE9xczEzUmYwMDFaakxKZWVXX3B2QTZVQzJwLTdNQkViM215UVZwLTVlQ2ViNWlWdUdfaVRkT3dLVzd1VzNKVzNHOTFkOUZuaGgxRms2c0hISmdTS0ZmTENXaEhyeGx4dkFxYUpPaE5JSzBFWXpHTm5qdXg1UGR4N3hkbE10QmNLN0lpUXhEN2FjaWdrWVB6d3o?oc=5",
       "source": "Reuters Markets via Google News",
       "category_key": "markets",
@@ -1277,9 +1410,61 @@
       ]
     },
     {
-      "code": "/n69",
+      "code": "/n76",
+      "title": "1HH.F - | Stock Price & Latest News - Reuters",
+      "title_zh_hant": "1HH.F - | 股價與最新消息 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yUU5KNmg3MDNZREtUT2Rxb3JEaXR0QTFiaVZNRnptTmU4ODNiSExicXlVUmJuWVZybUptR25XQ01wM3BibjFHbWx0c0JwY1NwR3djSXd4Nkh1Sm9YV0ZTQzNuQ3NXUFoxTmw1bllnTThlVWI1WWc?oc=5",
+      "source": "Reuters Taiwan Supply Chain via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-21T16:54:40+08:00",
+      "summary": "1HH.F - | Stock Price & Latest News Reuters",
+      "importance_score": 56,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=12h+10",
+        "category:markets+8",
+        "market move+16"
+      ]
+    },
+    {
+      "code": "/n77",
+      "title": "Puma turnaround troubles raise prospect of further cost cuts and investor support - Reuters",
+      "title_zh_hant": "Puma轉型困境升高進一步削減成本與投資人支持的可能性 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZzllY3AxMUg2dXYwMVlRMmh4Q1hlanVKRWVxU1R4dHVuX1FQR1plME5tak02MTVBU0Q1dmZuTEdIZkhVTS1RQ25YRkZ6LWlUOUZIOVVWLThNQmxpWWVJbWwzdWtwUzYzNXprMWQ2aEtXVkgwY0UzdnQ5ckMwRVNpOGdLYm5FVFc4cFNURGdLZUpGYVoxZWV5Zml3WU5TTlFCdmRBQThUb205QXFCclVoZ3F4bU1TNWZuSTRqcGg2VmN3YURWUmc?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-22T02:35:34+08:00",
+      "summary": "Puma turnaround troubles raise prospect of further cost cuts and investor support Reuters",
+      "importance_score": 55,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=2h+25",
+        "category:markets+8"
+      ]
+    },
+    {
+      "code": "/n78",
+      "title": "European shares rise buoyed by defence, auto firms - Reuters",
+      "title_zh_hant": "國防與汽車類股提振，歐洲股市上漲 - 路透",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPQVV5SkRXakRYSzExbnNxQlZzalpxWlVCeGZMYzM2LXpISTdwZTFIemx5NjN6UUt1UmFTTVF1SVpfejdDdktGelM1dXNveXQ0UzZEX0pQcnF0SC11MkxtNDk2YXd1clIyRVZnV2pRNFd1WFpjWWJYRll5bFY5UUZYZzFMcmFhX3Z2Sk1QaVFhTTNHWnlqWjhwYU1yOUI?oc=5",
+      "source": "Reuters Markets via Google News",
+      "category_key": "markets",
+      "category_label": "Markets",
+      "published_at": "2026-12-22T01:48:48+08:00",
+      "summary": "European shares rise buoyed by defence, auto firms Reuters",
+      "importance_score": 55,
+      "importance_reasons": [
+        "source:reuters+22",
+        "fresh:<=2h+25",
+        "category:markets+8"
+      ]
+    },
+    {
+      "code": "/n79",
       "title": "Italy regulator probes Google and Microsoft over AI and Xbox gaming - Reuters",
-      "title_zh_hant": "義大利監管機關就 AI 與 Xbox 遊戲調查 Google 和 Microsoft",
+      "title_zh_hant": "義大利監管機構就AI與Xbox遊戲調查Google和Microsoft - 路透",
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUnlFTlhEeV9kd3V5aWFqT1Nub2lRMEd4Yjh2SzBUTllMazVDM2RZY1UxZ29IYkw2YzNjUUxaS0hoMzRFV1NVVmhmSXJ0dGc1a19feXcwVC1VZFlUZVNHTEZXLTc4LWpPMU9nSS1DWFI4ZEo0bGloSUxQdHRXYlFxa3dRT0J4YkwtaEFYVjJCZV9qM1A2dnhONzVHQWltV0Fucnd1RTJDSQ?oc=5",
       "source": "Reuters Taiwan Supply Chain via Google News",
       "category_key": "markets",
@@ -1291,75 +1476,6 @@
         "source:reuters+22",
         "fresh:<=2h+25",
         "category:markets+8"
-      ]
-    },
-    {
-      "code": "/n70",
-      "title": "FTSE 100 climbs on defence, energy share gains - Reuters",
-      "title_zh_hant": "國防與能源股上漲 富時 100 指數走高",
-      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQUU53aDVtaGxlQzliQnhtVTM0TzZCQ2JNTUFFS2IyZkFpMTBtWTJxNlAzcFRWZzZRU1dhZEJiYXpndFBKczNQUzZWblduX09EQ08wVURkdWxzZ0g3NnhIZlVCd1d1U1Foek5jMG9tRGlNMHpiNUZZdEllS1I3bGtvLWJsU1p0QWZiQ2JMaVNYTjVTZVZnN1JhdGRaejg?oc=5",
-      "source": "Reuters Markets via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-22T01:32:29+08:00",
-      "summary": "FTSE 100 climbs on defence, energy share gains Reuters",
-      "importance_score": 55,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=2h+25",
-        "category:markets+8"
-      ]
-    },
-    {
-      "code": "/n71",
-      "title": "Senate confirms Trump's CFPB choice Johnson and other nominees - Reuters",
-      "title_zh_hant": "美參院確認川普 CFPB 人選 Johnson 等提名",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPSWJoZkZBczNadVRMYVhiYmhYTzdsM0hZVlF2OFhYNnZhYjNWS3JnZk1pcXkzMGxHc1BvSXpxWTN5dTB3NWlkZUxwUEpheTBRUzJ5Z0ZxTkpjeFEyU0JaRzdjMGJobmJTV0hkMWRBd0VNQzZ4d1czaGVXc3RHYzhXSXRoTVFieEVEdE4wSTZhNkQ0OWU2Y2FoVFVvWEduU1RV?oc=5",
-      "source": "Reuters Markets via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-22T00:21:04+08:00",
-      "summary": "Senate confirms Trump's CFPB choice Johnson and other nominees Reuters",
-      "importance_score": 55,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=2h+25",
-        "category:markets+8"
-      ]
-    },
-    {
-      "code": "/n72",
-      "title": "AbbVie strikes up to $2.2 billion obesity drug deal with China's Raynovent - Reuters",
-      "title_zh_hant": "AbbVie 與中國 Raynovent 簽署最高 22 億美元減重藥協議",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWEpSNnhucGgzZHlSTGZkM1RfdjVzWWMycXZ3TjFGSkhTdHBwRm1id1VzVTVvVjlkLWNTM0N0UVZPRV9fTno1TGc0aTV3WGRSQUtmRkZiUFJuWlhVV2xmcTgzck0zNC0yLV9LQ1dmc3JKRHRXT1BOdHJuZHJZSmRqc05OWUVHbXB2UmdQM21MT3NPakh3cG55UWxRZnN2ZFJxTUVqbzZvMUVGSFJGVG9XZkRuWWFYLWdxaEVNelFYYw?oc=5",
-      "source": "Reuters Markets via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-22T00:17:25+08:00",
-      "summary": "AbbVie strikes up to $2.2 billion obesity drug deal with China's Raynovent Reuters",
-      "importance_score": 55,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=2h+25",
-        "category:markets+8"
-      ]
-    },
-    {
-      "code": "/n73",
-      "title": "South Korea says central bank move will not undermine BOK's creditworthiness or independence - Reuters",
-      "title_zh_hant": "南韓：央行舉措不會損害 BOK 信用或獨立性",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQN3VfcVltVEphRXNXdU9NM0VOaGJiX0JvbWF0NHpCWU1KRy1iLTJyMHo2SURiNkpRNTkxbnE0ZTEtcFFkb2w5cUEwYVBPMmdMOTlUWjhKaTRoc2d1MWlUS2FoRDh1U0RxRkhDdm1ySGRsQWpCNmkzclMySG9yNFZZSWduOFVFYWgxSmFGbThlczlEeWw4X2p2SGVaVnZYMDVtRzB4dUZOLVktcjdGTTVmYm9hQ0o2VHdmc2M0TnlobHdOTHRScXNOUlhxWVhiU3VTZTRTUEJiUW81a25idGlVYl9fcHV3dGFfRHc?oc=5",
-      "source": "Reuters Markets via Google News",
-      "category_key": "markets",
-      "category_label": "Markets",
-      "published_at": "2026-12-21T11:52:05+08:00",
-      "summary": "South Korea says central bank move will not undermine BOK's creditworthiness or independence Reuters",
-      "importance_score": 54,
-      "importance_reasons": [
-        "source:reuters+22",
-        "fresh:<=24h+4",
-        "category:markets+8",
-        "rates / central banks+20"
       ]
     }
   ]
