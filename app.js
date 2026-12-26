@@ -141,6 +141,7 @@ function renderMorning() {
     line("h3", "title", story.title);
     line("p", "summary", "事件｜" + story.event);
     line("p", "summary", "影響分析｜" + story.impact);
+    renderAnalysis(copy, state.digest.trending?.morning_analysis?.[story.url]);
     const link = document.createElement("a");
     link.className = "action";
     link.textContent = "原始來源 · " + story.source;
@@ -153,10 +154,24 @@ function renderMorning() {
 }
 
 const topicLinks = {
+  "Google Trends TW": /^https:\/\/trends\.google\.com\/trending\?geo=TW&hl=zh-TW$/,
+  "Google Trends US": /^https:\/\/trends\.google\.com\/trending\?geo=US&hl=zh-TW$/,
   "Hacker News": /^https:\/\/news\.ycombinator\.com\/item\?id=\d+$/,
   GitHub: /^https:\/\/github\.com\/[\w-]+\/(?!\.{1,2}$)[\w.-]+$/,
   Reddit: /^https:\/\/(?:www\.)?reddit\.com\/r\/\w+\/comments\/[a-zA-Z0-9]+(?:\/[\w-]*)*\/?$/,
 };
+
+const topicLabels = {
+  "": "跨平台綜合排名",
+  "Google Trends TW": "Google Trends",
+  "Google Trends US": "Google Trends",
+  "Hacker News": "科技社群討論",
+  GitHub: "開源專案",
+  Reddit: "社群熱門討論",
+};
+
+const regionNames = { "Google Trends TW": "台灣熱搜", "Google Trends US": "美國熱搜" };
+const profiles = { "tech-news": "科技", "finance-news": "財經", "tech-blog": "工程", general: "時事" };
 
 function topicNode(parent, tag, className, text = "") {
   const el = document.createElement(tag);
@@ -167,15 +182,42 @@ function topicNode(parent, tag, className, text = "") {
 }
 
 function topicLink(parent, label, href, className = "") {
+  let url;
+  try { url = new URL(href); } catch { return; }
+  if (url.protocol !== "https:" || url.username || url.password) return;
   const el = topicNode(parent, "a", className, label);
   el.href = href;
   el.target = "_blank";
   el.rel = "noopener noreferrer";
 }
 
+function renderAnalysis(copy, data) {
+  if (!data || !Number.isFinite(data.importance)) return;
+  const details = topicNode(copy, "details", "analysis");
+  const summary = topicNode(details, "summary", "", "深度分析");
+  const label = profiles[data.profile] || "時事";
+  topicNode(summary, "span", "", label + " · 重要性 " + data.importance + "/10");
+  const previous = data.previous;
+  const sections = [
+    ["事件背景", data.background], ["評分理由", data.basis],
+    ["部分社群觀點", data.discussion], ["前情與進展", previous?.change],
+    [data.profile === "tech-blog" ? "解法與限制" : "後續觀察", data.focus],
+  ];
+  for (const [title, text] of sections) {
+    if (!text) continue;
+    topicNode(details, "h4", "", title);
+    topicNode(details, "p", "", text);
+  }
+  if (previous) topicLink(details, previous.date + " 收錄 · " + previous.title, previous.url);
+  for (const item of data.coverage || []) {
+    topicLink(details, "同一事件 · " + item.source + "｜" + item.title, item.url);
+  }
+}
+
 function topicMetrics(row) {
-  const fields = [row.source];
+  const fields = [regionNames[row.source] || row.source];
   const number = value => value.toLocaleString("zh-TW");
+  if (Number.isInteger(row.traffic)) fields.push(row.keyword, "約 " + number(row.traffic) + "+ 次搜尋");
   if (Number.isInteger(row.stars)) fields.push(`今日 +${number(row.stars)} 星`);
   if (Number.isInteger(row.points)) fields.push(`${number(row.points)} 分`);
   if (Number.isInteger(row.comments)) fields.push(`${number(row.comments)} 則留言`);
@@ -189,7 +231,7 @@ function renderTrending() {
   const snapshot = state.digest.trending;
   const topics = (snapshot?.topics || []).map(topic => ({
     ...topic,
-    sources: topic.sources.filter(s => topicLinks[s.source]?.test?.(s.url)),
+    sources: (topic.sources || []).filter(s => topicLinks[s.source]?.test?.(s.url)),
   })).filter(topic => topic.sources.length);
   const tools = topicNode(cardsEl, "div", "topic-tools");
   if (!topics.length) {
@@ -202,50 +244,108 @@ function renderTrending() {
   for (const platform of Object.keys(topicLinks)) {
     const rank = topic => topic.sources.find(s => s.source === platform)?.rank;
     const matches = topics.filter(rank).sort((a, b) => rank(a) - rank(b));
-    if (matches.length) byPlatform.set(platform, matches);
+    byPlatform.set(platform, matches);
   }
-  if (!byPlatform.has(state.topicFilter)) state.topicFilter = "";
+  if (!byPlatform.get(state.topicFilter)?.length) state.topicFilter = "";
+  const filters = topicNode(tools, "div", "topic-filters");
+  filters.setAttribute("role", "group");
+  filters.setAttribute("aria-label", "熱門話題來源");
   for (const [key, list] of byPlatform) {
-    const button = topicNode(tools, "button", "", `${key || "全部"} ${list.length}`);
+    const name = regionNames[key] || key || "全部話題";
+    const button = topicNode(filters, "button", "topic-filter");
     button.type = "button";
-    button.setAttribute("aria-pressed", String(key === state.topicFilter));
-    button.onclick = () => {
-      state.topicFilter = key;
-      renderTrending();
-      cardsEl.scrollTop = 0;
-    };
+    button.disabled = !list.length;
+    button.dataset.platform = key;
+    const subtitle = snapshot.unavailable?.includes(key) ? "暫無資料" : "本期未入選";
+    topicNode(button, "span", "filter-name", name);
+    topicNode(button, "span", "filter-count", list.length ? list.length : "–");
+    topicNode(button, "span", "filter-description", list.length ? topicLabels[key] : subtitle);
+    button.setAttribute("aria-label", name + (list.length ? `，${list.length} 則` : "，" + subtitle));
   }
-  if (snapshot.unavailable?.length) {
-    const status = topicNode(tools, "span", "", snapshot.unavailable.join("、") + " 暫無資料");
-    if (snapshot.unavailable.includes("Reddit")) {
-      status.append(" · ", document.querySelector("#redditFallback").content.cloneNode(true));
+  const options = topicNode(tools, "div", "topic-options");
+  const sort = topicNode(options, "select", "topic-sort");
+  sort.setAttribute("aria-label", "話題排序");
+  const details = topicNode(options, "details", "");
+  topicNode(details, "summary", "", "排名依據");
+  details.append("台美熱搜按 Google 估計搜尋量排列，僅收錄近 24 小時內有相關報導的詞。社群按積分加留言數、GitHub 按今日新增星數排名。同一事件只列一次，綜合熱度為各平台名次倒數相加，兩區同時上榜只採較高名次。重要性另依事件影響和證據評分，與人氣分開。");
+  if (snapshot.unavailable?.includes("Reddit")) {
+    options.append(document.querySelector("#redditFallback").content.cloneNode(true));
+  }
+  const activeSource = topic => topic.sources.find(s => s.source === state.topicFilter);
+  function showList() {
+    const selected = [...byPlatform.get(state.topicFilter)];
+    if (sort.value === "importance") {
+      selected.sort((a, b) => (b.analysis?.importance ?? -1) - (a.analysis?.importance ?? -1));
+    } else if (sort.value === "platforms") {
+      selected.sort((a, b) => b.platforms - a.platforms);
+    } else if (sort.value !== "rank") {
+      const metric = topic => activeSource(topic)[sort.value] ?? -1;
+      selected.sort((a, b) => metric(b) - metric(a));
     }
+    countEl.textContent = `${regionNames[state.topicFilter] || state.topicFilter || "熱門話題"} · ${selected.length} 則`;
+    cardsEl.querySelectorAll(".topic").forEach(card => card.remove());
+    cardsEl.append(...selected.map(topicCard));
+    cardsEl.scrollTop = 0;
   }
-  const details = topicNode(tools, "details", "");
-  topicNode(details, "summary", "", "熱度怎麼算？");
-  details.append("從近 24 小時的社群貼文與 GitHub 每日榜選取候選。Hacker News 與 Reddit 按積分加留言數排序，缺數字時沿用來源順序；GitHub 按今日新增星數排序。每站最多取前 6 名，同一事件只列一次，綜合熱度為各站名次倒數相加。");
+  function selectPlatform(key) {
+    state.topicFilter = key;
+    for (const button of filters.children) {
+      button.setAttribute("aria-pressed", String(button.dataset.platform === key));
+    }
+    const rankLabel = regionNames[key] ? "搜尋量最高" : key === "GitHub" ? "新增星數" : "綜合熱度";
+    sort.replaceChildren(new Option(rankLabel, "rank"));
+    if (byPlatform.get(key).some(t => t.analysis)) sort.add(new Option("重要性最高", "importance"));
+    if (!key && topics.some(t => t.platforms > 1)) sort.add(new Option("跨平台優先", "platforms"));
+    for (const [field, label] of [["comments", "留言最多"], ["points", "積分最高"]]) {
+      if (byPlatform.get(key).some(t => Number.isInteger(activeSource(t)?.[field]))) {
+        sort.add(new Option(label, field));
+      }
+    }
+    sort.hidden = sort.length === 1;
+    showList();
+  }
+  filters.onclick = event => {
+    const button = event.target.closest("button");
+    if (button && !button.disabled && state.topicFilter !== button.dataset.platform) {
+      selectPlatform(button.dataset.platform);
+    }
+  };
+  sort.onchange = showList;
+  selectPlatform(state.topicFilter);
+}
 
-  const selected = byPlatform.get(state.topicFilter);
-  countEl.textContent = `熱門話題 · ${selected.length} 則`;
-  selected.forEach((topic, index) => {
-    const card = topicNode(cardsEl, "article", "card topic");
-    const copy = topicNode(card, "div", "");
-    const meta = topicNode(copy, "div", "card-meta");
-    topicNode(meta, "span", "", `#${index + 1}`);
-    for (const source of topic.sources) topicNode(meta, "span", "", topicMetrics(source));
-    topicNode(copy, "h2", "title", topic.title);
-    topicNode(copy, "p", "summary", topic.event);
-    for (const [label, body] of [["熱議原因", topic.reason], ["可能影響", topic.impact]]) {
-      const line = topicNode(copy, "p", "summary");
-      topicNode(line, "strong", "", label);
-      line.append(body);
+function topicCard(topic, index) {
+  const card = document.createElement("article");
+  card.className = "card topic";
+  const copy = topicNode(card, "div", "");
+  const meta = topicNode(copy, "div", "card-meta");
+  topicNode(meta, "span", "topic-position", `#${index + 1}`);
+  if (topic.platforms > 1) topicNode(meta, "span", "topic-overlap", topic.platforms + " 個平台");
+  else if (topic.sources.length > 1) topicNode(meta, "span", "topic-overlap", "台美同榜");
+  for (const source of topic.sources) topicNode(meta, "span", "", topicMetrics(source));
+  topicNode(copy, "h2", "title", topic.title);
+  topicNode(copy, "p", "summary", topic.event);
+  for (const [label, body] of [["熱議原因", topic.reason], ["可能影響", topic.impact]]) {
+    const line = topicNode(copy, "p", "summary");
+    topicNode(line, "strong", "", label);
+    line.append(body);
+  }
+  renderAnalysis(copy, topic.analysis);
+  const links = topicNode(card, "div", "topic-links");
+  const linked = new Set();
+  for (const row of topic.sources) {
+    if (row.article && !linked.has(row.article)) {
+      topicLink(links, "原始報導", row.article, "action");
+      linked.add(row.article);
     }
-    const links = topicNode(card, "div", "topic-links");
-    for (const row of topic.sources) {
-      const action = row.source === "GitHub" ? "原始專案" : "原始討論";
-      topicLink(links, row.source + " · " + action, row.url, "action");
+    if (regionNames[row.source]) {
+      topicLink(links, regionNames[row.source] + " · 即時榜", row.url, "action");
+      continue;
     }
-  });
+    const action = row.source === "GitHub" ? "原始專案" : "原始討論";
+    topicLink(links, row.source + " · " + action, row.url, "action");
+  }
+  return card;
 }
 
 function render() {

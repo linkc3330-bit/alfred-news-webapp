@@ -1201,195 +1201,733 @@
     }
   ],
   "trending": {
-    "checked_at": "2026-12-26T04:17:52.652710+00:00",
+    "checked_at": "2026-12-26T05:15:06.735007+00:00",
     "topics": [
       {
-        "title": "Freenet 1.0 讓使用者共同託管網路應用",
-        "event": "Freenet 發布 1.0 版，應用程式由參與者的裝置共同提供頻寬、儲存與運算資源。",
-        "reason": "當服務不再依賴開發者的伺服器，如何維持穩定運作、由誰掌控應用，成了關鍵問題。",
-        "impact": "開發團隊可評估用分散式架構降低集中託管的依賴，但仍須考量節點可用性。",
+        "title": "Freenet 1.0 發布：無伺服器去中心化應用",
+        "event": "Freenet 1.0 正式發布，宣稱可讓開發者透過瀏覽器或原生 API 建構無伺服器、即時的去中心化應用，且應用創作者不具備對使用者的固有控制權。",
+        "reason": "去中心化應用平臺能否在匿名性與可用性上提供足夠誘因，是值得檢視的技術問題。",
+        "impact": "開發者可評估以 Freenet API 取代自建伺服器，但匿名性強度與瀏覽器相容性仍待驗證。",
         "sources": [
           {
             "source": "Hacker News",
             "url": "https://news.ycombinator.com/item?id=51052051",
-            "points": 841,
-            "comments": 281,
-            "rank": 1
+            "rank": 1,
+            "points": 880,
+            "comments": 298,
+            "article": "https://freenet.org/about/news/freenet-1-0/"
           }
         ],
-        "score": 1
+        "score": 1.0,
+        "platforms": 1,
+        "analysis": {
+          "profile": "tech-news",
+          "importance": 7.0,
+          "basis": "屬重大版本發布且具架構新意，但僅有專案自述，缺乏獨立測試與效能資料。",
+          "background": "傳統網站依賴由特定方擁有與付費的伺服器，Freenet 則以去中心化網路承載應用，讓使用者透過瀏覽器或 API 存取。",
+          "focus": "需觀察匿名性設計的實際強度、API 穩定性，以及瀏覽器端連線失敗等可用性問題是否改善。",
+          "discussion": "留言質疑若缺乏強匿名性則與現有網路相比無明顯優勢，也有人指出此專案與早期 Freenet 不同，並回報註冊與聊天連線曾出現瀏覽器錯誤。"
+        }
       },
       {
-        "title": "dsh-Go：手機執行與遙控 AI 代理",
-        "event": "開源專案 dsh-Go 把 DeepSeek Harness、Claude Code、Codex 等代理帶到手機，並可遙控電腦。",
-        "reason": "手機本機執行與遠端遙控兩種模式的實用性及資安風險，是值得評估的重點。",
-        "impact": "常在外奔走的開發者可在手機上檢視或接手代理任務。",
+        "title": "dsh-Go：手機上的程式代理客戶端",
+        "event": "開源客戶端讓 DeepSeek Harness 等程式代理在手機本機執行，或透過 SSH 遙控電腦，並以同一介面切換多種代理。",
+        "reason": "把多個代理統一在單一介面並支援行動端，是實用整合，但屬工具彙整而非技術突破。",
+        "impact": "需要在手機或遠端操作程式代理的開發者；支援多平臺與多代理可降低切換成本。",
         "sources": [
           {
             "source": "GitHub",
             "url": "https://github.com/ccch1mneyyy/dsh-Go",
-            "stars": 2375,
-            "rank": 1
+            "rank": 1,
+            "stars": 2375
           }
         ],
-        "score": 1
+        "score": 1.0,
+        "platforms": 1,
+        "analysis": {
+          "profile": "tech-blog",
+          "importance": 4.0,
+          "basis": "僅有專案自述與功能清單，無效能資料、架構細節或使用者驗證；跨平臺支援範圍為作者宣稱。",
+          "background": "程式代理工具分散在不同廠商與介面，開發者常需在電腦前操作，行動情境下難以接續工作。",
+          "focus": "多代理共用介面與 SSH 遙控的實際穩定性，以及 API 金鑰跨代理共用時的安全與相容性。"
+        }
       },
       {
-        "title": "使用者通報在個人 NixOS 筆電發現後門",
-        "event": "有人發文描述在 NixOS 筆電上發現後門的經過，引來大量回覆。",
-        "reason": "後門是如何進入這台筆電的？個案本身不足以判斷是否涉及整個發行版。",
-        "impact": "NixOS 使用者可能因此重新檢視自身系統的套件來源與更新流程。",
+        "title": "IU高雄演唱會全面開賣",
+        "event": "IU《A Known Person》高雄場今午全面開賣，2月13、14日在世運主場館連唱兩場。",
+        "reason": "實名制與每人限購兩張如何影響搶票公平與黃牛防制，值得討論。",
+        "impact": "UAENA會員與一般購票者受售票時程、票價及實名規範影響。",
+        "sources": [
+          {
+            "source": "Google Trends TW",
+            "url": "https://trends.google.com/trending?geo=TW&hl=zh-TW",
+            "rank": 1,
+            "keyword": "拓元",
+            "traffic": 20000,
+            "started": "2026-12-25T19:10:00-08:00",
+            "article": "https://www.storm.mg/lifestyle/11194006"
+          }
+        ],
+        "score": 1.0,
+        "platforms": 1,
+        "analysis": {
+          "profile": "general",
+          "importance": 3.0,
+          "basis": "僅見售票資訊與規範，未見售票結果或爭議，屬娛樂賽事。",
+          "background": "會員已於25日優先購，26日中午全面開賣，票價2,980至7,980元，全場實名制。",
+          "focus": "觀察全面開賣後是否售罄、實名制執行與退票規範是否引發爭議。"
+        }
+      },
+      {
+        "title": "Anya Taylor-Joy 主演的三集迷你影集再受關注",
+        "event": "報導推薦Anya Taylor-Joy主演的三集迷你影集，稱其從頭到尾表現出色。",
+        "reason": "屬娛樂作品推薦，對公共事務影響有限。",
+        "impact": "影迷與串流平臺觀眾的觀影選擇受影響。",
+        "sources": [
+          {
+            "source": "Google Trends US",
+            "url": "https://trends.google.com/trending?geo=US&hl=zh-TW",
+            "rank": 1,
+            "keyword": "anya taylor-joy",
+            "traffic": 2000,
+            "started": "2026-12-25T21:00:00-08:00",
+            "article": "https://collider.com/anya-taylor-joy-miniaturist-thrilling-miniseries-perfect-start-to-finish/"
+          }
+        ],
+        "score": 1.0,
+        "platforms": 1,
+        "analysis": {
+          "profile": "general",
+          "importance": 2.0,
+          "basis": "僅見娛樂推薦與演員作品回顧，無收視、獎項或產業影響資料。",
+          "background": "報導回顧其從《女巫》到《後翼棄兵》等作品，並提及2026年多項演出。",
+          "focus": "觀察該迷你影集收視評價與後續獎季反應。"
+        }
+      },
+      {
+        "title": "NixOS 筆電發現後門的討論",
+        "event": "一則論壇貼文稱在 NixOS 筆電上發現後門，但討論指出該惡意程式為靜態連結的 Go 二進位檔，與 Nix 或 NixOS 本身關聯有限。",
+        "reason": "事件凸顯惡意軟體歸因與系統安全討論中，容易將使用者安裝行為誤判為發行版漏洞。",
+        "impact": "Linux 使用者應留意以管線執行遠端指令碼等安裝習慣，而非僅歸咎於特定發行版。",
         "sources": [
           {
             "source": "Hacker News",
             "url": "https://news.ycombinator.com/item?id=51050196",
-            "points": 541,
-            "comments": 429,
-            "rank": 2
+            "rank": 2,
+            "points": 545,
+            "comments": 439,
+            "article": "https://discourse.nixos.org/t/found-a-backdoor-on-my-nixos-laptop-disguised-as-a-nix-update-service/80793"
           }
         ],
-        "score": 0.5
+        "score": 0.5,
+        "platforms": 1,
+        "analysis": {
+          "profile": "tech-news",
+          "importance": 4.0,
+          "basis": "屬個案安全事件且原始證據僅有 VirusTotal 連結，技術細節主要來自留言推測。",
+          "background": "NixOS 以宣告式設定管理系統，但使用者仍可能自行安裝外部軟體，使惡意程式得以進入系統。",
+          "focus": "需確認惡意程式的實際來源與感染途徑，才能判斷是否涉及 NixOS 套件供應鏈。",
+          "discussion": "留言認為使用者可能因執行遠端指令碼而受害，並強調靜態連結的 Go 二進位檔可感染任何 Linux 系統，不應直接推論 NixOS 不安全。"
+        }
       },
       {
-        "title": "ui-ux-pro-max-skill：AI 設計技能包",
-        "event": "開源技能包提供建構專業 UI/UX 的 AI 設計知識，宣稱支援多個平臺。",
-        "reason": "討論焦點是把設計判斷結構化成可呼叫技能，能否拉高代理產出的介面品質。",
-        "impact": "前端與設計團隊可評估用技能包減少介面細節的反覆來回修改。",
+        "title": "《蒙面歌王》新季與主題夜",
+        "event": "《蒙面歌王》將於2027年1月6日回歸，1月13日推出《海灘救護隊》主題夜，第15季新增15套角色服裝並移師新澤西。",
+        "reason": "節目改版與主題夜安排是否維持收視，是娛樂產業的觀察點。",
+        "impact": "美國觀眾與節目製作團隊受播出檔期、主題夜及新場地影響。",
+        "sources": [
+          {
+            "source": "Google Trends US",
+            "url": "https://trends.google.com/trending?geo=US&hl=zh-TW",
+            "rank": 2,
+            "keyword": "masked singer",
+            "traffic": 1000,
+            "started": "2026-12-25T20:30:00-08:00",
+            "article": "https://karlobag.eu/en/entertainment/the-masked-singer-season-15-baywatch-night-new-costumes-and-a-move-from-la-to-ne-s581e/"
+          }
+        ],
+        "score": 0.5,
+        "platforms": 1,
+        "analysis": {
+          "profile": "general",
+          "importance": 3.0,
+          "basis": "僅有節目宣傳摘要，未見收視或製作成效資料。",
+          "background": "音樂競賽節目以神秘角色與主題夜維持話題，新季調整服裝與錄製地點。",
+          "focus": "觀察新季首播與主題夜的收視及觀眾反應。"
+        }
+      },
+      {
+        "title": "ui-ux-pro-max-skill：AI 設計系統生成",
+        "event": "專案提供 AI 技能，依專案需求生成完整設計系統，並涵蓋標題、長 token、徽章等常見介面問題的指引。",
+        "reason": "把設計系統生成包裝成 AI 技能，價值取決於產出品質，但現有材料多為自述與示範。",
+        "impact": "想快速建立 UI/UX 規範的前端與設計團隊；實際效益需看生成結果是否可維護。",
         "sources": [
           {
             "source": "GitHub",
             "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-            "stars": 1962,
-            "rank": 2
+            "rank": 2,
+            "stars": 1962
           }
         ],
-        "score": 0.5
+        "score": 0.5,
+        "platforms": 1,
+        "analysis": {
+          "profile": "tech-blog",
+          "importance": 3.0,
+          "basis": "證據為專案說明與作者自述，明言視覺素材非基準測試，缺乏可比較的品質或效能資料。",
+          "background": "設計系統需處理標題層級、長文字、徽章與微互動等細節，團隊常缺乏一致規範而重複決策。",
+          "focus": "生成設計系統在真實專案中的可維護性，以及是否真能減少常見介面失敗。"
+        }
       },
       {
-        "title": "Grug Brained Developer 再獲討論",
-        "event": "2022 年一篇以反諷筆法談軟體工程陷阱的文章〈The Grug Brained Developer〉再次被貼出。",
-        "reason": "討論聚焦它對過度設計與抽象化的批評，在當下開發情境中是否仍切中要害。",
-        "impact": "開發者可藉此反思工程決策中複雜度與可維護性的取捨。",
+        "title": "《The Grug Brained Developer》再掀討論：程式為何越寫越複雜？",
+        "event": "這篇 2022 年的文章再次登上 Hacker News。作者用自嘲的語氣，主張從簡單的改動開始，別太早把設計抽象化。",
+        "reason": "把「複雜度」拆成可操作的判斷原則，是少見的工程思維整理，但屬經驗法則而非實證研究。",
+        "impact": "初階與中階開發者可用來檢視程式碼與設計決策；團隊可據此討論何時該拒絕抽象化。",
         "sources": [
           {
             "source": "Hacker News",
             "url": "https://news.ycombinator.com/item?id=51049398",
-            "points": 600,
-            "comments": 197,
-            "rank": 3
+            "rank": 3,
+            "points": 611,
+            "comments": 198,
+            "article": "https://grugbrain.dev/"
           }
         ],
-        "score": 0.3333
+        "score": 0.3333,
+        "platforms": 1,
+        "analysis": {
+          "profile": "tech-blog",
+          "importance": 7.0,
+          "basis": "內容為作者多年經驗與原則性主張，缺乏量化證據或案例比較；留言多為認同，未提供反例。",
+          "background": "大型程式碼庫常因層層疊加的抽象與增量修改而難以理解，開發者需要判斷何時該停止增加複雜度。",
+          "focus": "原則能否在真實程式碼審查中落地，以及「簡單增量」與必要抽象之間的界線如何界定。",
+          "discussion": "有人贊同減少複雜度，也有人提出反例：每次只做一個簡單的小改動，最後也可能堆出難以維護的程式。"
+        }
       },
       {
-        "title": "reverse-api-engineer：網站反推成 API 使用者端",
-        "event": "專案主打從網站產生具型別的 API 用戶端，支援 Claude Code、Codex 與 Cursor 等工具。",
-        "reason": "它降低串接無公開 API 服務的門檻，但同時牽涉網站條款與逆向工程界線。",
-        "impact": "需整合外部資料的開發者能省下摸索時間，但得自行留意合法性。",
+        "title": "reverse-api-engineer：把網站轉成型別化 API",
+        "event": "工具讓代理瀏覽網站並擷取實際使用的端點，產出型別化客戶端，取代手動開 DevTools 複製 cURL。",
+        "reason": "自動化逆向擷取端點並生成型別客戶端，能省去重複手工，但正確性與網站變動的維護成本未說明。",
+        "impact": "需要整合無公開 API 網站的開發者；舊平臺如 Intel macOS 與 32 位元 Windows 已不支援。",
         "sources": [
           {
             "source": "GitHub",
             "url": "https://github.com/kalil0321/reverse-api-engineer",
-            "stars": 1504,
-            "rank": 3
+            "rank": 3,
+            "stars": 1504
           }
         ],
-        "score": 0.3333
+        "score": 0.3333,
+        "platforms": 1,
+        "analysis": {
+          "profile": "tech-blog",
+          "importance": 4.0,
+          "basis": "僅有專案自述與一個示範案例，無準確率、維護性或安全性評估；平臺限制為作者說明。",
+          "background": "許多網站沒有公開 API，開發者只能手動檢視網路請求、複製 cURL 再拼湊客戶端，耗時且易錯。",
+          "focus": "擷取端點的準確度與網站改版後的失效處理，以及認證與反爬機制下的可用性。"
+        }
       },
       {
-        "title": "Ask HN：今年讀了哪些小說？",
-        "event": "Hacker News 上有人提問，邀開發者分享自己今年讀過的小說作品。",
-        "reason": "從技術社群的閱讀清單，可以看到開發者在專業書籍之外對哪些題材感興趣。",
-        "impact": "想找下一本小說的讀者，可從回覆中比較推薦理由。",
+        "title": "勇士對金塊傷病報告",
+        "event": "勇士公布對金塊的賽前傷病報告，目前取得的摘要未列出個別球員的出賽狀態。",
+        "reason": "傷病名單會影響輪換與比賽結果，但現有資訊不足以判斷具體影響。",
+        "impact": "勇士球員出賽安排與球迷觀賽預期可能受影響。",
         "sources": [
           {
-            "source": "Hacker News",
-            "url": "https://news.ycombinator.com/item?id=51053147",
-            "points": 239,
-            "comments": 431,
-            "rank": 4
+            "source": "Google Trends TW",
+            "url": "https://trends.google.com/trending?geo=TW&hl=zh-TW",
+            "rank": 3,
+            "keyword": "warriors vs nuggets",
+            "traffic": 500,
+            "started": "2026-12-25T19:40:00-08:00",
+            "article": "https://sports.yahoo.com/nba/articles/golden-state-warriors-announce-injury-074459033.html"
           }
         ],
-        "score": 0.25
+        "score": 0.3333,
+        "platforms": 1,
+        "analysis": {
+          "profile": "general",
+          "importance": 2.0,
+          "basis": "僅有標題，無傷病名單、出賽狀態或比賽結果，資訊有限。",
+          "background": "NBA例行賽前球隊通常公佈傷病報告，列明球員出賽狀態。",
+          "focus": "觀察正式傷病名單與賽前出賽狀態更新。"
+        }
       },
       {
-        "title": "t3code：跨裝置控制編碼代理",
-        "event": "pingdotgg 推出 t3code，主打從任何電腦或手機操控 Claude Code、Codex 等工具。",
-        "reason": "與 dsh-Go 方向相近，顯示編碼代理的遠端控制需求正被多組人馬實作。",
-        "impact": "同時使用多臺裝置或想遠端接手代理任務的人多一個選項可比較。",
+        "title": "約基奇完成三分打",
+        "event": "ESPN 公開約基奇在比賽中投籃命中並獲得加罰的片段。",
+        "reason": "單一精彩球僅屬賽事片段，缺乏比賽結果與影響。",
+        "impact": "主要影響關注該場比賽的球迷。",
+        "sources": [
+          {
+            "source": "Google Trends US",
+            "url": "https://trends.google.com/trending?geo=US&hl=zh-TW",
+            "rank": 3,
+            "keyword": "jokic",
+            "traffic": 1000,
+            "started": "2026-12-25T20:30:00-08:00",
+            "article": "https://www.espn.com/video/clip/_/id/50882153/nikola-jokic-gets-1-fall"
+          }
+        ],
+        "score": 0.3333,
+        "platforms": 1,
+        "analysis": {
+          "profile": "general",
+          "importance": 2.0,
+          "basis": "僅有標題與混雜新聞摘要，未提供比分、對手或賽事階段。",
+          "background": "三分打指投籃命中並造成犯規後追加罰球，是籃球比賽中的得分方式。",
+          "focus": "需確認比賽結果及該球對勝負的實際影響。"
+        }
+      },
+      {
+        "title": "達發光通訊與寬頻業務成長",
+        "event": "達發稱第四季受光通訊、乙太網路、寬頻及高階藍芽音訊出貨成長與漲價效益帶動，營收連兩月年增逾五成。",
+        "reason": "公司預估2027年光通訊營收可達2026年的三倍，但屬依現有產能推估，尚待實際出貨驗證。",
+        "impact": "若光通訊與寬頻產品如期放量，達發及聯發科集團的網通晶片供應鏈可望受惠。",
+        "sources": [
+          {
+            "source": "Google Trends TW",
+            "url": "https://trends.google.com/trending?geo=TW&hl=zh-TW",
+            "rank": 4,
+            "keyword": "光通訊",
+            "traffic": 200,
+            "started": "2026-12-25T20:30:00-08:00",
+            "article": "https://money.udn.com/money/story/5607/9960604"
+          }
+        ],
+        "score": 0.25,
+        "platforms": 1,
+        "analysis": {
+          "profile": "finance-news",
+          "importance": 5.0,
+          "basis": "具體營收成長與產品進度具參考價值，但多為公司展望與目標，且未提供絕對營收金額。",
+          "background": "達發為聯發科旗下IC設計公司，有線網通與無線邊緣AI兩大事業群各佔營收約五成。",
+          "focus": "觀察100G DSP出貨放量、50G/100G TIA供應及2027年光通訊營收是否達公司推估。"
+        }
+      },
+      {
+        "title": "T3 Code：遠端控制程式代理",
+        "event": "T3 Code 在本機執行 Claude Code、Codex 等代理，提供統一介面，讓使用者在桌機開始工作後用手機核准下一步。",
+        "reason": "跨裝置接續代理工作流程是實際需求，但屬介面整合，技術深度有限。",
+        "impact": "需在離開電腦後仍能審核代理動作的開發者；支援多種代理與 ACP 生態。",
         "sources": [
           {
             "source": "GitHub",
             "url": "https://github.com/pingdotgg/t3code",
-            "stars": 1281,
-            "rank": 4
+            "rank": 4,
+            "stars": 1281
           }
         ],
-        "score": 0.25
+        "score": 0.25,
+        "platforms": 1,
+        "analysis": {
+          "profile": "tech-blog",
+          "importance": 4.0,
+          "basis": "證據為專案自述與功能清單，無延遲、安全性或實際使用資料；遠端存取細節未在材料中說明。",
+          "background": "程式代理多在本機執行，離開座位後難以審核其下一步動作，工作流程因此中斷。",
+          "focus": "遠端核准流程的延遲與安全邊界，以及多代理共用介面時的行為一致性。"
+        }
       },
       {
-        "title": "選擇退出模型訓練後，Claude 對話如何使用？",
-        "event": "提問者依隱私政策條文質疑：退出訓練後，輸入輸出是否仍用於建構 RL 環境。",
-        "reason": "焦點在「退出訓練」與「改進服務」的界線，以及 RL 環境該算訓練還是研究。",
-        "impact": "使用 Claude 的開發者與企業可能重新檢視帳號設定與資料處理政策。",
+        "title": "帕迪·皮姆布利特與阿爾曼口水戰",
+        "event": "皮姆布利特稱因社群媒體爭執而討厭阿爾曼·查魯基揚，並表示對其厭惡程度接近伊利亞·託普里亞。",
+        "reason": "選手公開對立可能影響未來配對與賽事宣傳，但目前僅是訪談說法。",
+        "impact": "輕量級選手、賽事安排與關注UFC的觀眾可能受影響。",
+        "sources": [
+          {
+            "source": "Google Trends US",
+            "url": "https://trends.google.com/trending?geo=US&hl=zh-TW",
+            "rank": 4,
+            "keyword": "paddy pimblett",
+            "traffic": 500,
+            "started": "2026-12-25T20:40:00-08:00",
+            "article": "https://www.si.com/fannation/mma/news/ufc-s-paddy-pimblett-has-a-new-rival-he-hates-more-than-ilia-topuria"
+          }
+        ],
+        "score": 0.25,
+        "platforms": 1,
+        "analysis": {
+          "profile": "general",
+          "importance": 3.0,
+          "basis": "僅有訪談摘要，未見官方配對或衝突細節。",
+          "background": "UFC選手常透過社群媒體與訪談製造對立，為潛在比賽累積話題。",
+          "focus": "觀察UFC是否安排兩人對戰，以及雙方是否持續公開交鋒。"
+        }
+      },
+      {
+        "title": "Hacker News 討論 2026 年讀過的小說",
+        "event": "Hacker News 使用者詢問 2026 年讀過的小說，留言分享《Dungeon Crawler Carl》、沙林傑與派屈克·歐布萊恩等作品。",
+        "reason": "屬小眾閱讀交流，能反映科技社群閱讀偏好，但無公共政策或重大民生影響。",
+        "impact": "影響參與討論的讀者選書與書單交流，對出版市場的實際影響未見資料。",
+        "sources": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51053147",
+            "rank": 4,
+            "points": 267,
+            "comments": 476
+          }
+        ],
+        "score": 0.25,
+        "platforms": 1,
+        "analysis": {
+          "profile": "general",
+          "importance": 2.0,
+          "basis": "為單一論壇討論串，留言僅呈現個人閱讀經驗，不能推論整體閱讀趨勢。",
+          "background": "Hacker News 的 Ask HN 常以年度閱讀為題，讓使用者交換小說與非虛構書單。",
+          "focus": "可觀察後續留言是否形成具體書單或重複推薦，但無法據此判斷市場變化。",
+          "discussion": "留言分別推薦《Dungeon Crawler Carl》、沙林傑《Franny and Zooey》與歐布萊恩《The Mauritius Command》，呈現型別小說與文學經典的不同閱讀取向。"
+        }
+      },
+      {
+        "title": "李四川就職拚新北大巨蛋",
+        "event": "新北市長李四川就職，提出八年內興建新北大巨蛋等建設藍圖。",
+        "reason": "大巨蛋選址、預算與期程如何落實，涉及重大公共建設與地方發展。",
+        "impact": "新北市民、樹林與板橋等地居民及雙北產業廊帶相關業者受影響。",
+        "sources": [
+          {
+            "source": "Google Trends TW",
+            "url": "https://trends.google.com/trending?geo=TW&hl=zh-TW",
+            "rank": 5,
+            "keyword": "大巨蛋",
+            "traffic": 200,
+            "started": "2026-12-25T20:20:00-08:00",
+            "article": "https://udn.com/news/story/125082/9962854"
+          }
+        ],
+        "score": 0.2,
+        "platforms": 1,
+        "analysis": {
+          "profile": "general",
+          "importance": 7.0,
+          "basis": "屬重大地方建設政策宣示，但尚無預算、環評或核定進度等具體證據。",
+          "background": "新北市長提出南有大巨蛋、北有科學城，並串聯雙北AI產業廊帶與軌道建設。",
+          "focus": "觀察新北大巨蛋計畫核定、選址評估與預算編列進度。"
+        }
+      },
+      {
+        "title": "Anthropic 是否用退出訓練的資料建 RL 環境",
+        "event": "提問者比對 Anthropic 隱私政策條款，詢問使用者選擇退出模型訓練後，其輸入輸出是否仍被用於建構強化學習環境。",
+        "reason": "退出訓練的資料是否仍可用於研究或環境建構，涉及隱私承諾的實際範圍。",
+        "impact": "選擇退出訓練的使用者需釐清政策中「研究」與「模型訓練」的界線，才能判斷資料用途。",
         "sources": [
           {
             "source": "Hacker News",
             "url": "https://news.ycombinator.com/item?id=51050528",
-            "points": 273,
-            "comments": 183,
-            "rank": 5
+            "rank": 5,
+            "points": 280,
+            "comments": 185
           }
         ],
-        "score": 0.2
+        "score": 0.2,
+        "platforms": 1,
+        "analysis": {
+          "profile": "tech-news",
+          "importance": 5.0,
+          "basis": "屬政策解讀與提問，尚無官方答覆或獨立證據，留言多為推測。",
+          "background": "Anthropic 政策一方面允許以輸入輸出訓練模型（可退出），另一方面保留用於改善服務與研究（不含模型訓練）的用途。",
+          "focus": "需觀察 Anthropic 是否明確說明退出後資料能否用於 RL 環境建構，以及政策條款的界線。",
+          "discussion": "留言對退出後資料是否仍被內部使用存疑，也有人認為即使退出，模型訓練通常不會直接使用個別輸入。"
+        }
       },
       {
-        "title": "Horizon：自架 AI 新聞雷達",
-        "event": "Horizon 以 AI 生成中英文每日新聞簡報，打造專屬的新聞雷達。",
-        "reason": "討論重點在資訊來源如何選取、摘要品質如何把關，以及自架的成本。",
-        "impact": "想減少資訊過載的人可用它建立個人化新聞摘要流程。",
+        "title": "Horizon：自建 AI 新聞雷達",
+        "event": "開源專案 Horizon 收集、過濾並去重多來源新聞，依內容型別套用不同評分規則，產出中英文每日簡報。",
+        "reason": "把「資訊過載」拆成收集、去重、依用途評分三段，並以處理設定檔區分突發新聞與工程深讀，值得看其設計取捨。",
+        "impact": "想自建個人資訊管線的讀者；但專案自述未提供準確率、延遲或成本等實測資料。",
         "sources": [
           {
             "source": "GitHub",
             "url": "https://github.com/Thysrael/Horizon",
-            "stars": 950,
-            "rank": 5
+            "rank": 5,
+            "stars": 950
           }
         ],
-        "score": 0.2
+        "score": 0.2,
+        "platforms": 1,
+        "analysis": {
+          "profile": "tech-blog",
+          "importance": 4.0,
+          "basis": "僅有 GitHub 專案自述，無獨立測試或使用者回饋；功能描述具體但屬自我宣稱，故評為淺層。",
+          "background": "新聞散落於訂閱源、論壇與時間軸，注意力有限，需要自動收集、過濾與去重。",
+          "focus": "不同處理設定檔的評分規則是否真能區分突發新聞與工程深讀，以及去重與過濾的準確度。"
+        }
       },
       {
-        "title": "Inference Cooperative 推論合作社",
-        "event": "名為 Inference Cooperative 的專案出現在 Hacker News 討論中。",
-        "reason": "討論焦點在推論算力如何集結或共享，以及這種模式的成本與可行性。",
-        "impact": "想自行執行模型的團隊可能多一種取得推論算力的思路。",
+        "title": "《海灘救護隊》重啟版將上線",
+        "event": "由原創作者參與、Matt Nix擔任主創的《海灘救護隊》重啟版將於兩週後推出，Stephen Amell飾演Hasselhoff角色的兒子。",
+        "reason": "經典影集重啟能否吸引新舊觀眾，值得觀察。",
+        "impact": "串流觀眾、原版粉絲及參與演員與製作團隊受影響。",
+        "sources": [
+          {
+            "source": "Google Trends US",
+            "url": "https://trends.google.com/trending?geo=US&hl=zh-TW",
+            "rank": 5,
+            "keyword": "stephen amell",
+            "traffic": 500,
+            "started": "2026-12-25T20:40:00-08:00",
+            "article": "https://collider.com/fox-baywatch-reboot-release-date-january-2027/"
+          }
+        ],
+        "score": 0.2,
+        "platforms": 1,
+        "analysis": {
+          "profile": "general",
+          "importance": 3.0,
+          "basis": "僅有宣傳報導，未提供平臺、評價或收視資料。",
+          "background": "重啟版延續原版家族設定，並加入第三代角色，以熟悉IP吸引觀眾。",
+          "focus": "觀察上線後的觀眾評價與是否續訂。"
+        }
+      },
+      {
+        "title": "蔣萬安重申做完市長任期",
+        "event": "蔣萬安表示會做完臺北市長任期，請外界不必再將他列入2028可能人選。",
+        "reason": "首都市長是否投入總統大選，牽動2028政治佈局與市政延續。",
+        "impact": "臺北市民與關注2028選舉的政黨支持者受影響。",
+        "sources": [
+          {
+            "source": "Google Trends TW",
+            "url": "https://trends.google.com/trending?geo=TW&hl=zh-TW",
+            "rank": 6,
+            "keyword": "蔣萬安",
+            "traffic": 100,
+            "started": "2026-12-25T20:20:00-08:00",
+            "article": "https://news.ltn.com.tw/news/politics/breakingnews/5684245"
+          }
+        ],
+        "score": 0.1667,
+        "platforms": 1,
+        "analysis": {
+          "profile": "general",
+          "importance": 5.0,
+          "basis": "僅有標題與一句表態，未見完整談話或後續政治效應。",
+          "background": "地方首長任期與總統選舉時程重疊，常引發是否參選的討論。",
+          "focus": "觀察蔣萬安後續是否維持不參選表態，以及各黨2028佈局變化。"
+        }
+      },
+      {
+        "title": "Inference Cooperative：會員治理的 AI 推論服務",
+        "event": "Inference Cooperative 推出會員治理的 AI 推論服務，會員按浮動費率繳費，換取共享基礎設施上的聊天與 API 存取。",
+        "reason": "以合作社模式提供 AI 推論，能否在成本與治理上形成實際替代方案，值得觀察。",
+        "impact": "開發者與使用者可評估此類共享推論服務的費用與治理透明度，但服務規模與模型選擇仍有限。",
         "sources": [
           {
             "source": "Hacker News",
             "url": "https://news.ycombinator.com/item?id=51050669",
-            "points": 314,
-            "comments": 111,
-            "rank": 6
+            "rank": 6,
+            "points": 326,
+            "comments": 117,
+            "article": "https://docs.inference.coop/"
           }
         ],
-        "score": 0.1667
+        "score": 0.1667,
+        "platforms": 1,
+        "analysis": {
+          "profile": "tech-news",
+          "importance": 4.0,
+          "basis": "屬新服務介紹，缺乏效能、成本與治理機制的具體資料，留言多為概念討論。",
+          "background": "AI 推論通常由商業雲端提供，此專案改以會員付費與共同治理的共享基礎設施運作，並由非營利組織提供財務贊助。",
+          "focus": "需觀察實際推論成本、可用模型與會員治理決策是否透明，以及服務能否持續運作。",
+          "discussion": "留言質疑此模式是否真正具備合作社的生產資料所有權，也有人偏好分散式模型分享，創辦人則在場回應提問。"
+        }
       },
       {
-        "title": "demolab：Gemini 示範專案技能集",
-        "event": "Gemini 團隊開源建置與重現 Gemini 模型示範所用的技能、提示與指令碼。",
-        "reason": "官方公開示範專案的組裝方式，讓外界看見模型應用的實際管線。",
-        "impact": "想復刻 Gemini 示範應用的開發者有了官方參考素材。",
+        "title": "Gemini 團隊開源 DemoLab 技能庫",
+        "event": "Google Gemini 團隊釋出用於建構與重現模型示範的技能、提示與指令碼，可安裝於多種 AI 程式助理。",
+        "reason": "以「技能」按需注入設計與工作流程指引，避免每次提示都塞滿內容，是代理工具鏈的實務做法。",
+        "impact": "使用 AI 程式助理開發前端與互動示範的工程師；實際效果仍待獨立驗證。",
         "sources": [
           {
             "source": "GitHub",
             "url": "https://github.com/google-gemini/demolab",
-            "stars": 870,
-            "rank": 6
+            "rank": 6,
+            "stars": 870
           }
         ],
-        "score": 0.1667
+        "score": 0.1667,
+        "platforms": 1,
+        "analysis": {
+          "profile": "tech-blog",
+          "importance": 4.0,
+          "basis": "僅有專案說明，稱技能由 Gemini 團隊建置與測試，但未提供測試方法或成效資料，屬工具發布層級。",
+          "background": "AI 程式助理常需在提示中重複放入設計方向與工作流程，容易使提示膨脹。",
+          "focus": "技能按需載入能否穩定提升產出品質，以及跨不同助理與套件管理器的相容性。"
+        }
+      },
+      {
+        "title": "珍妮·麥卡錫談聖誕傳統",
+        "event": "珍妮·麥卡錫在節目中表示聖誕節一定要吃火雞、馬鈴薯泥和玉米，並談及對拆禮物的彈性。",
+        "reason": "屬名人生活分享，公共影響有限。",
+        "impact": "主要影響節目聽眾與名人粉絲。",
+        "sources": [
+          {
+            "source": "Google Trends US",
+            "url": "https://trends.google.com/trending?geo=US&hl=zh-TW",
+            "rank": 6,
+            "keyword": "jenny mccarthy",
+            "traffic": 500,
+            "started": "2026-12-25T20:30:00-08:00",
+            "article": "https://www.aol.com/articles/jenny-mccarthy-reveals-christmas-tradition-163038000.html"
+          }
+        ],
+        "score": 0.1667,
+        "platforms": 1,
+        "analysis": {
+          "profile": "general",
+          "importance": 1.0,
+          "basis": "僅有節目訪談摘要，無政策、產業或重大事件資訊。",
+          "background": "節日飲食與家庭傳統常成為談話節目話題，用以呈現個人生活。",
+          "focus": "無明確後續事件可觀察。"
+        }
+      },
+      {
+        "title": "Christian Braun 對湖人投進三分球",
+        "event": "ESPN 公開 Christian Braun 對洛杉磯湖人投進三分球的比賽片段。",
+        "reason": "僅有標題與混雜摘要，無法確認比賽日期、比分或該球對戰局的作用。",
+        "impact": "主要涉及關注 NBA 金塊與湖人賽事的球迷，對一般公共事務影響有限。",
+        "sources": [
+          {
+            "source": "Google Trends US",
+            "url": "https://trends.google.com/trending?geo=US&hl=zh-TW",
+            "rank": 8,
+            "keyword": "christian braun",
+            "traffic": 500,
+            "started": "2026-12-25T20:30:00-08:00",
+            "article": "https://www.espn.com/video/clip/_/id/50834707/christian-braun-hits-trey-vs-los-angeles-lakers"
+          }
+        ],
+        "score": 0.125,
+        "platforms": 1,
+        "analysis": {
+          "profile": "general",
+          "importance": 2.0,
+          "basis": "屬單一球員賽事片段，且證據僅為熱搜標題與無關摘要，缺乏可核實細節。",
+          "background": "NBA 例行賽或季後賽的單一投籃常因精彩片段成為搜尋焦點，但熱搜不等於賽事重要性。",
+          "focus": "可觀察後續是否有完整比賽報導或官方資料，以確認該球是否影響勝負。"
+        }
+      },
+      {
+        "title": "Anderson Cooper 與 Andy Cohen 跨年節目十週年",
+        "event": "娛樂報導回顧 Anderson Cooper 與 Andy Cohen 主持跨年直播十週年，並附帶多則 SNL 相關內容。",
+        "reason": "屬娛樂節目週年回顧，缺乏公共政策或民生影響，且摘要混雜其他娛樂話題。",
+        "impact": "主要影響跨年節目觀眾與娛樂媒體讀者，對社會運作影響有限。",
+        "sources": [
+          {
+            "source": "Google Trends US",
+            "url": "https://trends.google.com/trending?geo=US&hl=zh-TW",
+            "rank": 9,
+            "keyword": "anderson cooper",
+            "traffic": 200,
+            "started": "2026-12-25T20:50:00-08:00",
+            "article": "https://www.cinemablend.com/television/anderson-cooper-andy-cohen-total-snacks-10th-new-years-live-anniversary-pics"
+          }
+        ],
+        "score": 0.1111,
+        "platforms": 1,
+        "analysis": {
+          "profile": "general",
+          "importance": 1.0,
+          "basis": "僅有娛樂標題與混雜摘要，無收視、節目安排或公共影響資料。",
+          "background": "美國跨年直播節目常以主持人搭檔與年度回顧作為宣傳重點，週年報導屬娛樂新聞。",
+          "focus": "可觀察節目是否公佈新一屆主持安排或收視表現，但現有資料不足以判斷。"
+        }
       }
     ],
+    "morning_analysis": {
+      "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss": {
+        "profile": "finance-news",
+        "importance": 8.0,
+        "basis": "屬重大政策變化，影響範圍涵蓋AI晶片供應鏈與多國企業；但法案尚未生效，實際執行細節未明。",
+        "background": "美國近年持續收緊對中國的先進晶片與製造裝置出口，新法案進一步加入位置追蹤要求。",
+        "focus": "觀察川普是否簽署、主管機關如何訂定許可與追蹤細則，以及中國是否採取反制。",
+        "coverage": [
+          {
+            "source": "Reuters",
+            "title": "川普將簽法案限制中國取得 AI 晶片；北京揚言報復 - 路透",
+            "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5"
+          }
+        ]
+      },
+      "https://www.bbc.co.uk/news/articles/cqlyyvv34eydo?at_medium=RSS&at_campaign=rss": {
+        "profile": "general",
+        "importance": 8.0,
+        "basis": "BBC 報導提供停火到期、攻擊與初步傷亡資訊，但未給飛彈數量、攔截結果或後續傷亡。",
+        "background": "這次聖誕停火只約定兩天。烏方表示，停火到期一個多小時後就再度遭到飛彈攻擊。",
+        "focus": "可觀察後續是否再有飛彈或無人機攻擊、傷亡與能源設施受損通報，以判斷停火是否實質失效。"
+      },
+      "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning": {
+        "profile": "finance-news",
+        "importance": 6.0,
+        "basis": "涉及大型車廠在關鍵市場的競爭力，但報導未提供具體銷量、市佔或財務資料，影響程度難以量化。",
+        "background": "中國是全球最大電動車市場，本土車廠在軟體與電動化速度上具優勢，對外資車廠形成壓力。",
+        "focus": "觀察福斯在中國的電動車銷量、市佔率及軟體開發進度是否改善。"
+      },
+      "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss": {
+        "profile": "general",
+        "importance": 7.0,
+        "basis": "BBC 報導描述封鎖與軍事暗示，但未提供封鎖生效細節、油品流量或具體軍事部署。",
+        "background": "石油封鎖會透過燃料與進口物資短缺傳導至交通、發電與民生供應，軍事緊張則增加航運與保險風險。",
+        "focus": "可觀察古巴燃料與物資短缺是否惡化、航運是否調整，以及美方是否公佈更具體軍事或制裁措施。"
+      },
+      "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss": {
+        "profile": "general",
+        "importance": 7.0,
+        "basis": "單一報導描述大規模停電與航班延誤，影響範圍明確，但未提供風暴持續時間與後續復電進度。",
+        "background": "冬季風暴以強風、降雪與降雨影響供電與航空運作，節慶期間旅客量大，使停電與航班異動的連鎖影響更明顯。",
+        "focus": "觀察風暴是否持續、復電進度與航班恢復情況，以及是否擴及零售與物流配送。"
+      },
+      "https://www.bbc.co.uk/news/articles/c3rrr5gdreveo?at_medium=RSS&at_campaign=rss": {
+        "profile": "tech-news",
+        "importance": 6.0,
+        "basis": "屬具體勞資與 AI 應用爭議，但報導未提供合約條款細節或 AI 實際使用範圍。",
+        "background": "德國影視本地化高度依賴配音，串流平臺的新合約使配音員擔憂聲音被用於 AI 生成。",
+        "focus": "需觀察 Netflix 是否實際以 AI 生成配音、合約是否取得聲音授權，以及停工是否促成條款調整。"
+      },
+      "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/": {
+        "profile": "tech-news",
+        "importance": 6.0,
+        "basis": "涉及AI安全治理與人才流動，具產業意義；但報導未提供具體技術風險、公司回應或獨立驗證，影響評估屬推測。",
+        "background": "AI安全吹哨者通常指揭露模型風險或內部治理問題的員工；此類離職與警告可能促使公司調整安全審查流程。",
+        "focus": "後續可觀察是否有公司公開回應、監管機構介入，或更多具名研究員說明具體風險。"
+      },
+      "https://techcrunch.com/2026/12/25/meet-the-new-european-unicorns-of-2026/": {
+        "profile": "finance-news",
+        "importance": 5.0,
+        "basis": "提供具體年度數量，但未列估值、融資規模或與往年比較，對整體經濟的影響有限。",
+        "background": "獨角獸指估值達10億美元以上的未上市新創公司，其數量常被用來衡量創投活躍度。",
+        "focus": "觀察這些新獨角獸的後續融資、估值是否維持，以及歐洲創投退出管道是否改善。"
+      },
+      "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth": {
+        "profile": "finance-news",
+        "importance": 3.0,
+        "basis": "屬評論觀點而非具體事件或資料，未提供輝達治理或接班安排的實質新資訊。",
+        "background": "關鍵人物風險指企業營運或價值高度依賴特定個人，一旦該人離開或出事可能造成重大影響。",
+        "focus": "觀察輝達是否揭露接班規劃或治理改善措施，以及投資人是否將其納入評價。"
+      },
+      "https://www.bbc.co.uk/news/articles/c9m2201g30l7o?at_medium=RSS&at_campaign=rss": {
+        "profile": "general",
+        "importance": 6.0,
+        "basis": "單一報導引述王室文告，屬公開表態而非具體政策，實際監管影響仍待觀察。",
+        "background": "聖誕文告是王室年度公開談話，查爾斯三世藉此談及科技白熱化下AI的潛在善與傷害，屬倫理層面的提醒。",
+        "focus": "觀察英國及大英國協是否據此推進AI倫理或監管討論，以及是否出現具體政策提案。"
+      },
+      "https://www.bbc.co.uk/news/articles/crp331wp7gnlo?at_medium=RSS&at_campaign=rss": {
+        "profile": "general",
+        "importance": 5.0,
+        "basis": "單一報導描述教宗呼籲，屬道德倡議，未提供援助規模或政策回應。",
+        "background": "教宗在聖誕祝福中將基督誕生稱為「覺醒呼籲」，並點名加薩、烏克蘭與蘇丹的兒童處境，屬宗教領袖的人道倡議。",
+        "focus": "觀察相關捐助資源是否增加，以及衝突地區人道援助與停火討論是否出現具體進展。"
+      },
+      "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss": {
+        "profile": "general",
+        "importance": 5.0,
+        "basis": "單一報導描述城市發展願景與長期挑戰，未提供投資金額或具體計畫細節。",
+        "background": "尼亞加拉瀑布市人口約11.7萬，瀑布每年吸引超過1300萬遊客，城市希望藉大型娛樂投資延長旅客停留與消費。",
+        "focus": "觀察大型娛樂投資是否落地、旅客停留與消費是否提升，以及市政財政能否承受回報不足的風險。"
+      }
+    },
+    "version": 2,
     "unavailable": [
       "Reddit"
     ]

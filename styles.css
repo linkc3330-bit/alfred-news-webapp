@@ -471,43 +471,172 @@ a {
 
 .topic-tools {
   grid-column: 1 / -1;
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 6px 14px;
-  color: var(--muted);
+  display: grid;
+  gap: 6px;
+  color: #c6d4d0;
   font-size: 12px;
   line-height: 1.6;
+  container-type: inline-size;
 }
 
-.topic-tools button {
-  color: inherit;
+.topic-filters {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.topic-filter {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  align-items: center;
+  gap: 2px 4px;
+  padding: 10px 12px;
+  min-height: 68px;
+  color: var(--text);
+  background: #1a2927;
+  border: 1px solid #4a605c;
+  border-radius: 5px;
+  cursor: pointer;
+  text-align: left;
+  line-height: 1.35;
+}
+
+.filter-name {
+  font-size: 15px;
+  font-weight: 800;
+}
+
+.filter-description {
+  grid-column: 1 / -1;
+  color: #b3c6c1;
+}
+
+.filter-count {
+  min-width: 26px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 800;
+  text-align: center;
+  line-height: 22px;
+  color: #dcf2e8;
+  background: #344b46;
+  border-radius: 4px;
+}
+
+.topic-filter:enabled:hover {
+  border-color: #a0ecd2;
+}
+
+.topic-filter[aria-pressed="true"] {
+  color: #0a2e25;
+  background: #a8e9cf;
+  border-color: #a8e9cf;
+}
+
+.topic-filter[aria-pressed="true"] .filter-description {
+  color: #275747;
+}
+
+.topic-filter[aria-pressed="true"] .filter-count {
+  background: #103e33;
+  color: #fff;
+}
+
+.topic-filter:disabled {
+  cursor: default;
+  border-style: dashed;
+  background: transparent;
+  color: #a5b4b1;
+}
+
+.topic-filter:disabled .filter-count {
   background: none;
-  border: 0;
-  border-bottom: 2px solid transparent;
+}
+
+.topic-filter:disabled .filter-description {
+  color: #e8bd88;
+}
+
+.topic-tools :focus-visible {
+  outline: 2px solid #ffe4ae;
+  outline-offset: 2px;
+}
+
+.topic-options {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 2px 14px;
   min-height: 36px;
-  padding: 0;
+}
+
+.topic-sort {
+  background: #162825;
+  color: var(--text);
   font-weight: 700;
+  min-height: 36px;
+  padding: 0 6px;
+  border: 1px solid var(--line);
+  border-radius: 4px;
   cursor: pointer;
 }
 
-.topic-tools button[aria-pressed="true"] {
-  color: #9fe7c7;
-  border-bottom-color: currentColor;
-}
-
-.topic-tools details {
+.topic-options details[open] {
   flex-basis: 100%;
+  order: 1;
+  max-width: 70ch;
 }
 
 .topic-tools summary {
   cursor: pointer;
   width: fit-content;
+  line-height: 36px;
 }
 
 .topic-tools a {
-  color: var(--text);
+  margin-left: auto;
+  line-height: 36px;
+  color: #c6d4d0;
   text-underline-offset: 3px;
+}
+
+@container (max-width: 1050px) {
+  .topic-filters {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@container (max-width: 539px) {
+  .topic-filters {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .topic-filter {
+    min-height: 62px;
+    padding: 8px 10px;
+  }
+
+  .filter-name {
+    font-size: 14px;
+  }
+
+  .topic-options {
+    column-gap: 10px;
+  }
+}
+
+@container (max-width: 328px) {
+  .topic-filter {
+    padding: 7px;
+  }
+
+  .filter-name {
+    font-size: 13px;
+  }
+
+  .filter-count {
+    min-width: 21px;
+  }
 }
 
 .topic {
@@ -518,7 +647,63 @@ a {
 .topic .card-meta {
   color: #9fe7c7;
   flex-wrap: wrap;
+  align-items: center;
+  font-size: 12px;
   line-height: 1.5;
+}
+
+.topic-position {
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+
+.topic-overlap {
+  color: #ffd298;
+}
+
+.analysis {
+  border-top: 1px solid var(--line-soft);
+  margin: 12px 0 4px;
+  line-height: 1.65;
+  font-size: 14px;
+  color: #d5dfdc;
+  overflow-wrap: anywhere;
+}
+
+.analysis summary {
+  color: #a8e9cf;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 44px;
+  cursor: pointer;
+}
+
+.analysis summary span {
+  float: right;
+  color: #cedad6;
+  font-weight: 600;
+  font-size: 12px;
+}
+
+.analysis h4 {
+  margin: 10px 0 2px;
+  font-size: 13px;
+  color: #f1d2a6;
+}
+
+.analysis p {
+  margin: 0 0 8px;
+}
+
+.analysis a {
+  display: block;
+  margin: 10px 0;
+  color: #a8e9cf;
+  text-underline-offset: 3px;
+}
+
+.cards:has(.analysis) {
+  align-items: start;
 }
 
 .topic .summary {
