@@ -111,7 +111,48 @@ function toggleSavedCode(code, shouldNotify = true) {
   render();
 }
 
+function renderMorning() {
+  cardsEl.replaceChildren();
+  countEl.textContent = "每日晨報 · 12 則";
+  emptyEl.hidden = true;
+  persistSaved();
+  state.digest.morning.forEach((story, index) => {
+    const card = document.createElement("article");
+    card.className = "card";
+    const copy = document.createElement("div");
+    card.append(copy);
+    function line(tag, className, text) {
+      const node = document.createElement(tag);
+      node.className = className;
+      node.textContent = text;
+      copy.append(node);
+      return node;
+    }
+    if (index === 0 || index === 3) {
+      const heading = document.createElement("h2");
+      heading.className = "title";
+      heading.style.gridColumn = "1 / -1";
+      heading.textContent = index ? "更多要聞" : "今日三大重點";
+      cardsEl.append(heading);
+    }
+    if (!index) card.style.gridColumn = "1 / -1";
+    line("div", "card-meta", `${index + 1} · ${story.category} · ${formatDateTime(story.published)}`);
+    line("h3", "title", story.title);
+    line("p", "summary", "事件｜" + story.event);
+    line("p", "summary", "影響分析｜" + story.impact);
+    const link = document.createElement("a");
+    link.className = "action";
+    link.textContent = "原始來源 · " + story.source;
+    if (/^https:\/\//i.test(story.url)) link.href = story.url;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    card.append(link);
+    cardsEl.append(card);
+  });
+}
+
 function render() {
+  if (state.activeTab === "morning") return renderMorning();
   const items = filteredItems();
   cardsEl.innerHTML = "";
   countEl.textContent = `${items.length} ${items.length === 1 ? "story" : "stories"}`;
@@ -193,6 +234,27 @@ async function loadDigestForDate(date = null) {
   const path = date ? `./history/${date}.json` : "./latest_digest.json";
   try {
     const digest = await fetchDigest(path);
+    const tabs = document.querySelector(".tabs");
+    const first = !state.digest.generated_at;
+    const enabled = Array.isArray(digest.morning) && digest.morning.length === 12;
+    let morning = tabs.querySelector('[data-tab="morning"]');
+    if (enabled && !morning) {
+      morning = document.createElement("button");
+      morning.className = "tab";
+      morning.dataset.tab = "morning";
+      morning.textContent = "晨報";
+      morning.onclick = () => {
+        state.activeTab = "morning";
+        tabs.querySelectorAll(".tab").forEach(t => t.classList.toggle("is-active", t === morning));
+        render();
+      };
+      tabs.prepend(morning);
+    }
+    if (!enabled) morning?.remove();
+    tabs.style.gridTemplateColumns = enabled ? "repeat(6,minmax(0,1fr))" : "";
+    if (first && enabled) state.activeTab = "morning";
+    if (!enabled && state.activeTab === "morning") state.activeTab = "business_tech";
+    tabs.querySelectorAll(".tab").forEach(t => t.classList.toggle("is-active", t.dataset.tab === state.activeTab));
     state.digest = digest;
     state.selectedDate = date;
     historyStatusEl.textContent = date ? `Snapshot ${date}` : "Latest first";

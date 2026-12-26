@@ -420,6 +420,9 @@ a {
 }
 
 .tab {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  padding-inline: 2px;
   min-height: 34px;
   border: 0;
   border-right: 1px solid var(--line-soft);
