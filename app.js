@@ -2,6 +2,7 @@ const tg = window.Telegram?.WebApp;
 
 const state = {
   activeTab: "business_tech",
+  topicFilter: "",
   digest: { items: [] },
   historyDates: [],
   selectedDate: null,
@@ -151,7 +152,105 @@ function renderMorning() {
   });
 }
 
+const topicLinks = {
+  "Hacker News": /^https:\/\/news\.ycombinator\.com\/item\?id=\d+$/,
+  GitHub: /^https:\/\/github\.com\/[\w-]+\/(?!\.{1,2}$)[\w.-]+$/,
+  Reddit: /^https:\/\/(?:www\.)?reddit\.com\/r\/\w+\/comments\/[a-zA-Z0-9]+(?:\/[\w-]*)*\/?$/,
+};
+
+function topicNode(parent, tag, className, text = "") {
+  const el = document.createElement(tag);
+  el.className = className;
+  el.textContent = text;
+  parent.append(el);
+  return el;
+}
+
+function topicLink(parent, label, href, className = "") {
+  const el = topicNode(parent, "a", className, label);
+  el.href = href;
+  el.target = "_blank";
+  el.rel = "noopener noreferrer";
+}
+
+function topicMetrics(row) {
+  const fields = [row.source];
+  const number = value => value.toLocaleString("zh-TW");
+  if (Number.isInteger(row.stars)) fields.push(`今日 +${number(row.stars)} 星`);
+  if (Number.isInteger(row.points)) fields.push(`${number(row.points)} 分`);
+  if (Number.isInteger(row.comments)) fields.push(`${number(row.comments)} 則留言`);
+  return fields.join(" · ");
+}
+
+function renderTrending() {
+  cardsEl.replaceChildren();
+  emptyEl.hidden = true;
+  persistSaved();
+  const snapshot = state.digest.trending;
+  const topics = (snapshot?.topics || []).map(topic => ({
+    ...topic,
+    sources: topic.sources.filter(s => topicLinks[s.source]?.test?.(s.url)),
+  })).filter(topic => topic.sources.length);
+  const tools = topicNode(cardsEl, "div", "topic-tools");
+  if (!topics.length) {
+    countEl.textContent = "熱門話題";
+    tools.textContent = state.selectedDate ? "這天沒有保存熱門話題。" : "本期尚無可驗證的熱門話題。";
+    return;
+  }
+  historyStatusEl.textContent = formatDateTime(snapshot.checked_at) + " 更新";
+  const byPlatform = new Map([["", topics]]);
+  for (const platform of Object.keys(topicLinks)) {
+    const rank = topic => topic.sources.find(s => s.source === platform)?.rank;
+    const matches = topics.filter(rank).sort((a, b) => rank(a) - rank(b));
+    if (matches.length) byPlatform.set(platform, matches);
+  }
+  if (!byPlatform.has(state.topicFilter)) state.topicFilter = "";
+  for (const [key, list] of byPlatform) {
+    const button = topicNode(tools, "button", "", `${key || "全部"} ${list.length}`);
+    button.type = "button";
+    button.setAttribute("aria-pressed", String(key === state.topicFilter));
+    button.onclick = () => {
+      state.topicFilter = key;
+      renderTrending();
+      cardsEl.scrollTop = 0;
+    };
+  }
+  if (snapshot.unavailable?.length) {
+    const status = topicNode(tools, "span", "", snapshot.unavailable.join("、") + " 暫無資料");
+    if (snapshot.unavailable.includes("Reddit")) {
+      status.append(" · ", document.querySelector("#redditFallback").content.cloneNode(true));
+    }
+  }
+  const details = topicNode(tools, "details", "");
+  topicNode(details, "summary", "", "熱度怎麼算？");
+  details.append("從近 24 小時的社群貼文與 GitHub 每日榜選取候選。Hacker News 與 Reddit 按積分加留言數排序，缺數字時沿用來源順序；GitHub 按今日新增星數排序。每站最多取前 6 名，同一事件只列一次，綜合熱度為各站名次倒數相加。");
+
+  const selected = byPlatform.get(state.topicFilter);
+  countEl.textContent = `熱門話題 · ${selected.length} 則`;
+  selected.forEach((topic, index) => {
+    const card = topicNode(cardsEl, "article", "card topic");
+    const copy = topicNode(card, "div", "");
+    const meta = topicNode(copy, "div", "card-meta");
+    topicNode(meta, "span", "", `#${index + 1}`);
+    for (const source of topic.sources) topicNode(meta, "span", "", topicMetrics(source));
+    topicNode(copy, "h2", "title", topic.title);
+    topicNode(copy, "p", "summary", topic.event);
+    for (const [label, body] of [["熱議原因", topic.reason], ["可能影響", topic.impact]]) {
+      const line = topicNode(copy, "p", "summary");
+      topicNode(line, "strong", "", label);
+      line.append(body);
+    }
+    const links = topicNode(card, "div", "topic-links");
+    for (const row of topic.sources) {
+      const action = row.source === "GitHub" ? "原始專案" : "原始討論";
+      topicLink(links, row.source + " · " + action, row.url, "action");
+    }
+  });
+}
+
 function render() {
+  historyStatusEl.textContent = state.selectedDate ? `Snapshot ${state.selectedDate}` : "Latest first";
+  if (state.activeTab === "trending") return renderTrending();
   if (state.activeTab === "morning") return renderMorning();
   const items = filteredItems();
   cardsEl.innerHTML = "";
@@ -245,21 +344,25 @@ async function loadDigestForDate(date = null) {
       morning.textContent = "晨報";
       morning.onclick = () => {
         state.activeTab = "morning";
+        cardsEl.scrollTop = 0;
         tabs.querySelectorAll(".tab").forEach(t => t.classList.toggle("is-active", t === morning));
         render();
       };
       tabs.prepend(morning);
     }
     if (!enabled) morning?.remove();
-    tabs.style.gridTemplateColumns = enabled ? "repeat(6,minmax(0,1fr))" : "";
-    if (first && enabled) state.activeTab = "morning";
+    if (first && location.hash === "#trending") state.activeTab = "trending";
+    else if (first && enabled) state.activeTab = "morning";
     if (!enabled && state.activeTab === "morning") state.activeTab = "business_tech";
     tabs.querySelectorAll(".tab").forEach(t => t.classList.toggle("is-active", t.dataset.tab === state.activeTab));
     state.digest = digest;
     state.selectedDate = date;
-    historyStatusEl.textContent = date ? `Snapshot ${date}` : "Latest first";
+    cardsEl.scrollTop = 0;
     renderHistoryDates();
     render();
+    if (first && state.activeTab === "trending" && document.body.classList.contains("tg-mobile")) {
+      tabs.scrollIntoView({ block: "start" });
+    }
   } catch (error) {
     if (date) {
       historyStatusEl.textContent = `Snapshot ${date} unavailable`;
@@ -272,6 +375,7 @@ async function loadDigestForDate(date = null) {
 document.querySelectorAll(".tab").forEach((tab) => {
   tab.addEventListener("click", () => {
     state.activeTab = tab.dataset.tab;
+    cardsEl.scrollTop = 0;
     document.querySelectorAll(".tab").forEach((item) => item.classList.remove("is-active"));
     tab.classList.add("is-active");
     render();
@@ -303,7 +407,7 @@ updateClock();
 setInterval(updateClock, 30000);
 
 Promise.all([loadHistoryIndex(), loadDigestForDate(null)]).catch(() => {
+  render();
   historyStatusEl.textContent = "Current dashboard unavailable";
   countEl.textContent = "Data not ready";
-  render();
 });

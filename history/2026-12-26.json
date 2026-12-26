@@ -1199,5 +1199,199 @@
       "event": "加拿大尼亞加拉瀑布市希望把瀑布區打造成北方拉斯維加斯，但報導指其賭注面臨長期挑戰；該市人口約11.7萬，瀑布每年吸引超過1300萬遊客。",
       "impact": "若大型娛樂投資未能吸引足夠客流與消費，當地市政財政、旅遊業者與居民可能承擔過度開發與回報不足的風險。"
     }
-  ]
+  ],
+  "trending": {
+    "checked_at": "2026-12-26T04:17:52.652710+00:00",
+    "topics": [
+      {
+        "title": "Freenet 1.0 讓使用者共同託管網路應用",
+        "event": "Freenet 發布 1.0 版，應用程式由參與者的裝置共同提供頻寬、儲存與運算資源。",
+        "reason": "當服務不再依賴開發者的伺服器，如何維持穩定運作、由誰掌控應用，成了關鍵問題。",
+        "impact": "開發團隊可評估用分散式架構降低集中託管的依賴，但仍須考量節點可用性。",
+        "sources": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51052051",
+            "points": 841,
+            "comments": 281,
+            "rank": 1
+          }
+        ],
+        "score": 1
+      },
+      {
+        "title": "dsh-Go：手機執行與遙控 AI 代理",
+        "event": "開源專案 dsh-Go 把 DeepSeek Harness、Claude Code、Codex 等代理帶到手機，並可遙控電腦。",
+        "reason": "手機本機執行與遠端遙控兩種模式的實用性及資安風險，是值得評估的重點。",
+        "impact": "常在外奔走的開發者可在手機上檢視或接手代理任務。",
+        "sources": [
+          {
+            "source": "GitHub",
+            "url": "https://github.com/ccch1mneyyy/dsh-Go",
+            "stars": 2375,
+            "rank": 1
+          }
+        ],
+        "score": 1
+      },
+      {
+        "title": "使用者通報在個人 NixOS 筆電發現後門",
+        "event": "有人發文描述在 NixOS 筆電上發現後門的經過，引來大量回覆。",
+        "reason": "後門是如何進入這台筆電的？個案本身不足以判斷是否涉及整個發行版。",
+        "impact": "NixOS 使用者可能因此重新檢視自身系統的套件來源與更新流程。",
+        "sources": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51050196",
+            "points": 541,
+            "comments": 429,
+            "rank": 2
+          }
+        ],
+        "score": 0.5
+      },
+      {
+        "title": "ui-ux-pro-max-skill：AI 設計技能包",
+        "event": "開源技能包提供建構專業 UI/UX 的 AI 設計知識，宣稱支援多個平臺。",
+        "reason": "討論焦點是把設計判斷結構化成可呼叫技能，能否拉高代理產出的介面品質。",
+        "impact": "前端與設計團隊可評估用技能包減少介面細節的反覆來回修改。",
+        "sources": [
+          {
+            "source": "GitHub",
+            "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+            "stars": 1962,
+            "rank": 2
+          }
+        ],
+        "score": 0.5
+      },
+      {
+        "title": "Grug Brained Developer 再獲討論",
+        "event": "2022 年一篇以反諷筆法談軟體工程陷阱的文章〈The Grug Brained Developer〉再次被貼出。",
+        "reason": "討論聚焦它對過度設計與抽象化的批評，在當下開發情境中是否仍切中要害。",
+        "impact": "開發者可藉此反思工程決策中複雜度與可維護性的取捨。",
+        "sources": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51049398",
+            "points": 600,
+            "comments": 197,
+            "rank": 3
+          }
+        ],
+        "score": 0.3333
+      },
+      {
+        "title": "reverse-api-engineer：網站反推成 API 使用者端",
+        "event": "專案主打從網站產生具型別的 API 用戶端，支援 Claude Code、Codex 與 Cursor 等工具。",
+        "reason": "它降低串接無公開 API 服務的門檻，但同時牽涉網站條款與逆向工程界線。",
+        "impact": "需整合外部資料的開發者能省下摸索時間，但得自行留意合法性。",
+        "sources": [
+          {
+            "source": "GitHub",
+            "url": "https://github.com/kalil0321/reverse-api-engineer",
+            "stars": 1504,
+            "rank": 3
+          }
+        ],
+        "score": 0.3333
+      },
+      {
+        "title": "Ask HN：今年讀了哪些小說？",
+        "event": "Hacker News 上有人提問，邀開發者分享自己今年讀過的小說作品。",
+        "reason": "從技術社群的閱讀清單，可以看到開發者在專業書籍之外對哪些題材感興趣。",
+        "impact": "想找下一本小說的讀者，可從回覆中比較推薦理由。",
+        "sources": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51053147",
+            "points": 239,
+            "comments": 431,
+            "rank": 4
+          }
+        ],
+        "score": 0.25
+      },
+      {
+        "title": "t3code：跨裝置控制編碼代理",
+        "event": "pingdotgg 推出 t3code，主打從任何電腦或手機操控 Claude Code、Codex 等工具。",
+        "reason": "與 dsh-Go 方向相近，顯示編碼代理的遠端控制需求正被多組人馬實作。",
+        "impact": "同時使用多臺裝置或想遠端接手代理任務的人多一個選項可比較。",
+        "sources": [
+          {
+            "source": "GitHub",
+            "url": "https://github.com/pingdotgg/t3code",
+            "stars": 1281,
+            "rank": 4
+          }
+        ],
+        "score": 0.25
+      },
+      {
+        "title": "選擇退出模型訓練後，Claude 對話如何使用？",
+        "event": "提問者依隱私政策條文質疑：退出訓練後，輸入輸出是否仍用於建構 RL 環境。",
+        "reason": "焦點在「退出訓練」與「改進服務」的界線，以及 RL 環境該算訓練還是研究。",
+        "impact": "使用 Claude 的開發者與企業可能重新檢視帳號設定與資料處理政策。",
+        "sources": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51050528",
+            "points": 273,
+            "comments": 183,
+            "rank": 5
+          }
+        ],
+        "score": 0.2
+      },
+      {
+        "title": "Horizon：自架 AI 新聞雷達",
+        "event": "Horizon 以 AI 生成中英文每日新聞簡報，打造專屬的新聞雷達。",
+        "reason": "討論重點在資訊來源如何選取、摘要品質如何把關，以及自架的成本。",
+        "impact": "想減少資訊過載的人可用它建立個人化新聞摘要流程。",
+        "sources": [
+          {
+            "source": "GitHub",
+            "url": "https://github.com/Thysrael/Horizon",
+            "stars": 950,
+            "rank": 5
+          }
+        ],
+        "score": 0.2
+      },
+      {
+        "title": "Inference Cooperative 推論合作社",
+        "event": "名為 Inference Cooperative 的專案出現在 Hacker News 討論中。",
+        "reason": "討論焦點在推論算力如何集結或共享，以及這種模式的成本與可行性。",
+        "impact": "想自行執行模型的團隊可能多一種取得推論算力的思路。",
+        "sources": [
+          {
+            "source": "Hacker News",
+            "url": "https://news.ycombinator.com/item?id=51050669",
+            "points": 314,
+            "comments": 111,
+            "rank": 6
+          }
+        ],
+        "score": 0.1667
+      },
+      {
+        "title": "demolab：Gemini 示範專案技能集",
+        "event": "Gemini 團隊開源建置與重現 Gemini 模型示範所用的技能、提示與指令碼。",
+        "reason": "官方公開示範專案的組裝方式，讓外界看見模型應用的實際管線。",
+        "impact": "想復刻 Gemini 示範應用的開發者有了官方參考素材。",
+        "sources": [
+          {
+            "source": "GitHub",
+            "url": "https://github.com/google-gemini/demolab",
+            "stars": 870,
+            "rank": 6
+          }
+        ],
+        "score": 0.1667
+      }
+    ],
+    "unavailable": [
+      "Reddit"
+    ]
+  }
 }

@@ -414,7 +414,9 @@ a {
 
 .tabs {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  scroll-margin-top: 62px;
+  grid-auto-flow: column;
+  grid-auto-columns: minmax(0, 1fr);
   border: 1px solid var(--line-soft);
   overflow: hidden;
 }
@@ -442,6 +444,99 @@ a {
   color: var(--text);
   background: rgba(238, 245, 241, 0.14);
   box-shadow: inset 0 -1px 0 rgba(238, 245, 241, 0.74);
+}
+
+@media (max-width: 1099px) {
+  .tabs {
+    grid-auto-flow: row;
+    grid-template-columns: repeat(12, minmax(0, 1fr));
+    row-gap: 1px;
+  }
+
+  .tab {
+    grid-column: span 4;
+    min-height: 38px;
+    font-size: 10px;
+    overflow-wrap: normal;
+  }
+
+  .tabs:has([data-tab="morning"]) .tab:nth-child(-n+4) {
+    grid-column: span 3;
+  }
+
+  .tab:nth-last-child(-n+3) {
+    border-top: 1px solid var(--line-soft);
+  }
+}
+
+.topic-tools {
+  grid-column: 1 / -1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.topic-tools button {
+  color: inherit;
+  background: none;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  min-height: 36px;
+  padding: 0;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.topic-tools button[aria-pressed="true"] {
+  color: #9fe7c7;
+  border-bottom-color: currentColor;
+}
+
+.topic-tools details {
+  flex-basis: 100%;
+}
+
+.topic-tools summary {
+  cursor: pointer;
+  width: fit-content;
+}
+
+.topic-tools a {
+  color: var(--text);
+  text-underline-offset: 3px;
+}
+
+.topic {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.topic .card-meta {
+  color: #9fe7c7;
+  flex-wrap: wrap;
+  line-height: 1.5;
+}
+
+.topic .summary {
+  margin: 9px 0;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.topic .summary strong {
+  color: var(--text);
+  margin-right: 8px;
+}
+
+.topic-links {
+  display: grid;
+  gap: 6px;
+  grid-template-columns: repeat(auto-fit, minmax(min(138px, 100%), 1fr));
+  margin-top: 8px;
 }
 
 .panel-meta {
@@ -673,6 +768,7 @@ a {
     align-content: start;
     overflow: auto;
     padding-right: 4px;
+    padding-bottom: 68px;
   }
 
   .card {

@@ -4,7 +4,7 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
     <title>Alfred_news</title>
-    <link rel="stylesheet" href="./styles.css?v=horizon1" />
+    <link rel="stylesheet" href="./styles.css?v=horizon2" />
     <script src="https://telegram.org/js/telegram-web-app.js"></script>
   </head>
   <body data-platform="unknown">
@@ -60,6 +60,7 @@
 
         <section class="news-panel" aria-label="News dashboard">
           <div class="tabs" role="tablist" aria-label="News sections">
+            <button class="tab" type="button" data-tab="trending">熱門話題</button>
             <button class="tab is-active" type="button" data-tab="business_tech">Business</button>
             <button class="tab" type="button" data-tab="breaking">Breaking</button>
             <button class="tab" type="button" data-tab="ai_intelligence">AI Intelligence</button>
@@ -73,6 +74,9 @@
           </div>
 
           <section class="cards" id="cards" aria-label="News list"></section>
+          <template id="redditFallback">
+            <a href="https://www.reddit.com/r/technology/top/?t=day" target="_blank" rel="noopener noreferrer">查看 Reddit 科技榜</a>
+          </template>
           <section class="empty-state" id="emptyState" hidden>
             <h2>No stories here</h2>
             <p>Refresh after the next digest or save articles from the list.</p>
@@ -92,6 +96,6 @@
     </main>
 
     <script src="./time-format.js?v=202607271206"></script>
-    <script src="./app.js?v=horizon1"></script>
+    <script src="./app.js?v=horizon2"></script>
   </body>
 </html>
