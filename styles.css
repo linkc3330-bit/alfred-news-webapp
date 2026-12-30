@@ -858,7 +858,8 @@ a {
 }
 
 .bottom-reader button {
-  height: 40px;
+  height: 44px;
+  min-width: 44px;
   border: 0;
   background: transparent;
   color: rgba(238, 245, 241, 0.86);
@@ -953,7 +954,7 @@ a {
     align-content: start;
     overflow: auto;
     padding-right: 4px;
-    padding-bottom: 68px;
+    padding-bottom: 72px;
   }
 
   .card {
@@ -985,4 +986,34 @@ a {
 
 body.tg-desktop .screen {
   width: 100%;
+}
+
+.morning-filters {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  gap: 4px;
+}
+.morning-filter {
+  min-width: 0;
+  min-height: 44px;
+  padding: 4px 0;
+  background: transparent;
+  color: var(--text);
+  border: 1px solid var(--line-soft);
+  font: 700 13px var(--font-ui);
+}
+.morning-filter[aria-pressed="true"] {
+  background: var(--text);
+  color: #091411;
+}
+.morning-filter:disabled { color: var(--muted); }
+.source-missing { display: grid; place-items: center; color: var(--soft); font-size: 13px; }
+.cards, .card, .card > div, .morning-filters { min-width: 0; overflow-wrap: anywhere; }
+.card-meta { flex-wrap: wrap; }
+@media (max-width: 899px) {
+  .cards { grid-template-columns: minmax(0, 1fr); }
+  .morning-filters { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .morning-filter:first-child { grid-row: span 2; }
+  .tab, .action { min-height: 44px; overflow-wrap: anywhere; font-size: 12px; }
 }

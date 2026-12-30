@@ -3,6 +3,7 @@ const tg = window.Telegram?.WebApp;
 const state = {
   activeTab: "business_tech",
   topicFilter: "",
+  morningFilter: "",
   digest: { items: [] },
   historyDates: [],
   selectedDate: null,
@@ -112,12 +113,53 @@ function toggleSavedCode(code, shouldNotify = true) {
   render();
 }
 
+const morningCategories = ["國際", "財經", "科技", "產業", "政治", "社會"];
+const publishers = new Map([
+  ["www.bbc.com", "BBC"], ["www.bbc.co.uk", "BBC"], ["www.cnbc.com", "CNBC"],
+  ["techcrunch.com", "TechCrunch"], ["www.theverge.com", "The Verge"],
+]);
+
+function articleURL(value, source, morning = false) {
+  if (typeof value !== "string" || !source?.trim?.() ||
+      !/^https:\/\/[^/?#@]+\/[^?#]+/i.test(value) || /[\s\\<>"\x00-\x1f\x7f]/.test(value)) return "";
+  try {
+    const url = new URL(value);
+    const path = decodeURIComponent(value.split(/[?#]/)[0].split("/").slice(3).join("/"));
+    if (!path.replaceAll("/", "").trim() || /[\x00-\x1f\\\x7f]/.test(path) ||
+        path.split("/").some(p => p === "." || p === "..") ||
+        url.port || url.username || url.password) return "";
+    if (morning && (publishers.get(url.hostname) !== source ||
+        !value.startsWith("https://" + url.hostname + "/"))) return "";
+    return value;
+  } catch { return ""; }
+}
+
 function renderMorning() {
   cardsEl.replaceChildren();
-  countEl.textContent = "每日晨報 · 12 則";
+  const stories = state.digest.morning;
+  const filters = topicNode(cardsEl, "div", "morning-filters");
+  filters.setAttribute("role", "group");
+  filters.setAttribute("aria-label", "晨報分類");
+  for (const category of ["", ...morningCategories]) {
+    const button = topicNode(filters, "button", "morning-filter", category || "全部");
+    button.type = "button";
+    button.dataset.category = category;
+    button.disabled = !!category && !stories.some(s => s.category === category);
+    button.setAttribute("aria-pressed", String(state.morningFilter === category));
+    button.onclick = () => {
+      state.morningFilter = category;
+      renderMorning();
+      cardsEl.scrollTop = 0;
+      cardsEl.querySelector('.morning-filter[aria-pressed="true"]').focus({ preventScroll: true });
+    };
+  }
+  const selected = state.morningFilter;
+  const count = stories.filter(s => !selected || s.category === selected).length;
+  countEl.textContent = (selected || "每日晨報") + " · " + count + " 則";
   emptyEl.hidden = true;
   persistSaved();
-  state.digest.morning.forEach((story, index) => {
+  stories.forEach((story, index) => {
+    if (selected && selected !== story.category) return;
     const card = document.createElement("article");
     card.className = "card";
     const copy = document.createElement("div");
@@ -129,26 +171,25 @@ function renderMorning() {
       copy.append(node);
       return node;
     }
-    if (index === 0 || index === 3) {
+    if (!selected && (index === 0 || index === 3)) {
       const heading = document.createElement("h2");
       heading.className = "title";
       heading.style.gridColumn = "1 / -1";
       heading.textContent = index ? "更多要聞" : "今日三大重點";
       cardsEl.append(heading);
     }
-    if (!index) card.style.gridColumn = "1 / -1";
-    line("div", "card-meta", `${index + 1} · ${story.category} · ${formatDateTime(story.published)}`);
+    if (!selected && !index) card.style.gridColumn = "1 / -1";
+    line("div", "card-meta", `${index + 1} · ${story.category} · ${formatDateTime(String(story.published || ""))}`);
     line("h3", "title", story.title);
     line("p", "summary", "事件｜" + story.event);
     line("p", "summary", "影響分析｜" + story.impact);
-    renderAnalysis(copy, state.digest.trending?.morning_analysis?.[story.url]);
-    const link = document.createElement("a");
-    link.className = "action";
-    link.textContent = "原始來源 · " + story.source;
-    if (/^https:\/\//i.test(story.url)) link.href = story.url;
-    link.target = "_blank";
-    link.rel = "noopener noreferrer";
-    card.append(link);
+    const href = articleURL(story.url, story.source, true);
+    if (href) {
+      renderAnalysis(copy, state.digest.trending?.morning_analysis?.[href]);
+      topicLink(card, "原始來源 · " + story.source, href, "action");
+    } else {
+      topicNode(card, "span", "source-missing", "原始來源暫缺");
+    }
     cardsEl.append(card);
   });
 }
@@ -362,24 +403,22 @@ function render() {
     const saved = state.saved.has(item.code);
     const card = document.createElement("article");
     card.className = "card";
-    card.innerHTML = `
-      <div class="card-copy">
-        <div class="card-meta">
-          <span>${item.source || "Unknown source"}</span>
-          <span>${formatDateTime(item.published_at)}</span>
-        </div>
-        <h2 class="title">
-          <a href="${item.link || "#"}" target="_blank" rel="noopener">${displayTitle(item)}</a>
-        </h2>
-        <p class="summary">${item.summary || "Open the article for the full report."}</p>
-      </div>
-      <div class="actions">
-        <a class="action" href="${item.link || "#"}" target="_blank" rel="noopener">Open article</a>
-        <button class="action primary ${saved ? "is-saved" : ""}" type="button" data-code="${item.code}">
-          ${saved ? "Saved" : "Save"}
-        </button>
-      </div>
-    `;
+    const copy = topicNode(card, "div", "card-copy");
+    const meta = topicNode(copy, "div", "card-meta");
+    topicNode(meta, "span", "", item.source || "來源暫缺");
+    topicNode(meta, "span", "", formatDateTime(String(item.published_at || "")));
+    const title = topicNode(copy, "h2", "title");
+    const href = articleURL(item.link, item.source);
+    if (href) topicLink(title, displayTitle(item), href);
+    else title.textContent = displayTitle(item);
+    topicNode(copy, "p", "summary", item.summary || "");
+    const actions = topicNode(card, "div", "actions");
+    if (href) topicLink(actions, "閱讀原文", href, "action");
+    else topicNode(actions, "span", "source-missing", "原始來源暫缺");
+    const save = topicNode(actions, "button", "action primary" + (saved ? " is-saved" : ""),
+      saved ? "已收藏" : "收藏");
+    save.type = "button";
+    save.dataset.code = item.code;
     cardsEl.appendChild(card);
   }
 
@@ -435,7 +474,10 @@ async function loadDigestForDate(date = null) {
     const digest = await fetchDigest(path);
     const tabs = document.querySelector(".tabs");
     const first = !state.digest.generated_at;
-    const enabled = Array.isArray(digest.morning) && digest.morning.length === 12;
+    state.morningFilter = "";
+    const enabled = Array.isArray(digest.morning) && digest.morning.length === 12 &&
+      digest.morning.every(s => ["title", "category", "event", "impact"].every(
+        key => typeof s?.[key] === "string" && s[key].trim()));
     let morning = tabs.querySelector('[data-tab="morning"]');
     if (enabled && !morning) {
       morning = document.createElement("button");
